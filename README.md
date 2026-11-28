@@ -45,6 +45,7 @@ Low cortisol, high vibes. These projects welcome AI and have **no flags on recor
 |---|---|---|
 | [Aider](https://aider.chat) ([source](https://github.com/Aider-AI/aider)) | Developer tools | <img src="badges/ai-features.svg" alt="AI features" height="20"> <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> |
 | [AmbleGPT](https://github.com/mhaowork/amblegpt) ([source](https://github.com/mhaowork/amblegpt)) | Security cameras | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
+| [Blueman](https://blueman-project.github.io/blueman/) ([source](https://github.com/blueman-project/blueman)) | Networking | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> |
 | [Bun](https://bun.sh) ([source](https://github.com/oven-sh/bun)) | Web frameworks and runtimes | <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
 | [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ([source](https://github.com/homeassistant-ai/ha-mcp)) | Home automation | <img src="badges/ai-features.svg" alt="AI features" height="20"> <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
 | [Home Assistant](https://www.home-assistant.io) ([source](https://github.com/home-assistant/core)) | Home automation | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
@@ -55,22 +56,27 @@ Low cortisol, high vibes. These projects welcome AI and have **no flags on recor
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) ([source](https://github.com/ggml-org/llama.cpp)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> |
 | [llamafile](https://github.com/mozilla-ai/llamafile) ([source](https://github.com/mozilla-ai/llamafile)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 | [LocalAI](https://localai.io) ([source](https://github.com/mudler/LocalAI)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
+| [MidnightBSD](https://www.midnightbsd.org) ([source](https://github.com/MidnightBSD/src)) | Operating systems | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> |
 | [Next.js](https://nextjs.org) ([source](https://github.com/vercel/next.js)) | Web frameworks and runtimes | <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
 | [Nextcloud](https://nextcloud.com) ([source](https://github.com/nextcloud/server)) | Productivity and file sync | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 | [Ollama](https://ollama.com) ([source](https://github.com/ollama/ollama)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 | [Open WebUI](https://openwebui.com) ([source](https://github.com/open-webui/open-webui)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
+| [OpenBSD](https://www.openbsd.org) ([source](https://github.com/openbsd/src)) | Operating systems | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> |
 | [openpilot](https://comma.ai/openpilot) ([source](https://github.com/commaai/openpilot)) | Automotive | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 | [Spook](https://spook.boo) ([source](https://github.com/frenck/spook)) | Home automation | <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
 | [Svelte](https://svelte.dev) ([source](https://github.com/sveltejs/svelte)) | Web frameworks and runtimes | <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
 | [textgen (oobabooga)](https://github.com/oobabooga/textgen) ([source](https://github.com/oobabooga/textgen)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 | [ToneWatch](https://github.com/JustBeanie/tonewatch) ([source](https://github.com/JustBeanie/tonewatch)) | Radio | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
+| [wifitui](https://github.com/shazow/wifitui) ([source](https://github.com/shazow/wifitui)) | Networking | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> |
 | [Zed](https://zed.dev) ([source](https://github.com/zed-industries/zed)) | Editors | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 
 ## High cortisol
 
 Projects with 2 or more different stress flags. Approach with a cup of chamomile. Computed from the flags below, never set by hand.
 
-_Nothing here. Mellow is pleased._
+| Project | Category | Flags | Alternatives |
+|---|---|---|---|
+| [Servo](https://servo.org) ([source](https://github.com/servo/servo)) | Browsers | <img src="badges/bans-ai.svg" alt="Bans AI contributions" height="20"> <img src="badges/state-funded.svg" alt="State funded" height="20"> <img src="badges/high-cortisol.svg" alt="High cortisol" height="20"> | Help wanted |
 
 ## Welcomes AI
 
@@ -117,13 +123,18 @@ _Nothing here. Mellow is pleased._
 
 | Project | Tags | Evidence | Flags |
 |---|---|---|---|
+| [Blueman](https://blueman-project.github.io/blueman/) ([source](https://github.com/blueman-project/blueman)) | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> | [1](https://github.com/blueman-project/blueman/commit/96ffff566ccafa315e66f14bf705fa701dd08a1e "Merged commit with a Co-authored-by: Claude trailer") |  |
 | [curl](https://curl.se) ([source](https://github.com/curl/curl)) | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> | [1](https://github.com/curl/curl/blob/master/docs/CONTRIBUTE.md "On AI use: code written with AI help can be accepted; AI use in security reports must be disclosed") | <img src="badges/state-funded.svg" alt="State funded" height="20"> |
+| [wifitui](https://github.com/shazow/wifitui) ([source](https://github.com/shazow/wifitui)) | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> | [1](https://github.com/shazow/wifitui/commit/c009bbe69d36cf211ca048abec3f1e5f01c62125 "Merged commit co-authored by the Google Jules AI agent") [2](https://github.com/shazow/wifitui/commit/1a13baba1ba9ab21031e94913bf16bac24f8570f "Second merged commit co-authored by Google Jules") |  |
 
 ### Operating systems
 
 | Project | Tags | Evidence | Flags |
 |---|---|---|---|
+| [FreeBSD](https://www.freebsd.org) ([source](https://github.com/freebsd/freebsd-src)) | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> | [1](https://github.com/freebsd/freebsd-src/commit/6495dafd58b94a44fc9bc966ef47d6bc6916f5b9 "Merged commit with a Co-authored-by: Claude trailer") [2](https://github.com/freebsd/freebsd-src/commit/1644e2ffd2640fa3e2c191ceaf048a5fc8399493 "Merged commit with an Assisted-by: Gemini trailer") [3](https://github.com/freebsd/freebsd-src/commit/943a05528494b2f4585541089606796476fb229e "Merged fix credited Reported-by: GitHub Copilot") | <img src="badges/state-funded.svg" alt="State funded" height="20"> |
 | [Linux kernel](https://www.kernel.org) ([source](https://git.kernel.org)) | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> | [1](https://docs.kernel.org/process/generated-content.html "Guidelines for tool-generated content: allowed, with transparency expected") |  |
+| [MidnightBSD](https://www.midnightbsd.org) ([source](https://github.com/MidnightBSD/src)) | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> | [1](https://github.com/MidnightBSD/src/blob/master/AI_POLICY.md "AI contribution policy: AI tools allowed with per-area limits; C/C++ must be manually audited, mksh off limits") |  |
+| [OpenBSD](https://www.openbsd.org) ([source](https://github.com/openbsd/src)) | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> | [1](https://github.com/openbsd/src/commit/9c2b8e445a0bdfafdd6148b1760f00aa5429627b "Merged commit made with the assistance of Claude Code") |  |
 
 ### Photos and media
 
@@ -170,16 +181,26 @@ Their project, their rules. These have a written policy rejecting AI-assisted co
 | Project | Category | Policy | Alternatives |
 |---|---|---|---|
 | [Asahi Linux](https://asahilinux.org) ([source](https://github.com/AsahiLinux)) | Operating systems | [1](https://asahilinux.org/llm-policy/ "Generative AI policy: material contributions using generative AI are broadly forbidden") | Help wanted |
+| [bluetui](https://github.com/pythops/bluetui) ([source](https://github.com/pythops/bluetui)) | Networking | [1](https://github.com/pythops/bluetui/blob/master/Readme.md "Contributing: strict no LLM") | Help wanted |
+| [Cartero](https://cartero.danirod.es/) ([source](https://github.com/danirod/cartero)) | Developer tools | [1](https://github.com/danirod/cartero/blob/trunk/README.md "README: usage of generative AI is prohibited for contributions") | Help wanted |
+| [CoffeeBSD](https://codeberg.org/NerdNextDoor/CoffeeBSD) ([source](https://codeberg.org/NerdNextDoor/CoffeeBSD)) | Operating systems | [1](https://codeberg.org/NerdNextDoor/CoffeeBSD/commit/275a4620098c3c120b7a5219b356234b913cd2e2 "Commit adding the project's stance: AI is not allowed in CoffeeBSD") | Help wanted |
+| [DNS Inspector](https://github.com/dns-inspector/dns-inspector) ([source](https://github.com/dns-inspector/dns-inspector)) | Networking | [1](https://github.com/dns-inspector/dns-inspector/blob/app-store/.github/CONTRIBUTING.md#ai-generated-content "Contributing: content made with LLM or prompt-based AI tools is forbidden, including issues and security reports") | Help wanted |
+| [dnsfunnel](https://skarnet.org/software/dnsfunnel/) ([source](https://git.skarnet.org/cgit/dnsfunnel/)) | Networking | [1](https://git.skarnet.org/cgit/dnsfunnel/tree/CONTRIBUTING "AI policy: contributions generated by LLMs are not accepted") | Help wanted |
 | [Fractal](https://gitlab.gnome.org/World/fractal) ([source](https://gitlab.gnome.org/World/fractal)) | Messaging | [1](https://gitlab.gnome.org/World/fractal/-/blob/main/CONTRIBUTING.md "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project") | Help wanted |
 | [Gentoo](https://www.gentoo.org) | Operating systems | [1](https://wiki.gentoo.org/wiki/Project:Council/AI_policy "Council policy (2024-04-14): contributions made with AI assistance are forbidden") | Help wanted |
 | [Glycin](https://gitlab.gnome.org/GNOME/glycin) ([source](https://gitlab.gnome.org/GNOME/glycin)) | Libraries | [1](https://gitlab.gnome.org/GNOME/glycin/-/blob/main/CONTRIBUTING.md "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project") | Help wanted |
 | [GNOME Calendar](https://apps.gnome.org/Calendar/) ([source](https://gitlab.gnome.org/GNOME/gnome-calendar)) | Productivity and file sync | [1](https://gitlab.gnome.org/GNOME/gnome-calendar/-/blob/main/CONTRIBUTING.md "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project") | Help wanted |
 | [GNOME Software](https://apps.gnome.org/Software/) ([source](https://gitlab.gnome.org/GNOME/gnome-software)) | App stores | [1](https://gitlab.gnome.org/GNOME/gnome-software/-/blob/main/README.md "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project") | Help wanted |
+| [HyperbolaBSD](https://www.hyperbola.info/) | Operating systems | [1](https://wiki.hyperbola.info/doku.php?id=en:philosophy:reject_machinelearning "Official philosophy page rejecting machine learning and LLM use") | Help wanted |
+| [impala](https://github.com/pythops/impala) ([source](https://github.com/pythops/impala)) | Networking | [1](https://github.com/pythops/impala/blob/main/Readme.md "Contributing: strict no LLM") | Help wanted |
 | [libadwaita](https://gnome.pages.gitlab.gnome.org/libadwaita/) ([source](https://gitlab.gnome.org/GNOME/libadwaita)) | Libraries | [1](https://gitlab.gnome.org/GNOME/libadwaita/-/blob/main/CONTRIBUTING.md "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project") | Help wanted |
 | [libmanette](https://gitlab.gnome.org/GNOME/libmanette) ([source](https://gitlab.gnome.org/GNOME/libmanette)) | Libraries | [1](https://gitlab.gnome.org/GNOME/libmanette/-/blob/main/CONTRIBUTING.md "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project") | Help wanted |
+| [Miasma](https://github.com/austin-weeks/miasma) ([source](https://github.com/austin-weeks/miasma)) | Security | [1](https://github.com/austin-weeks/miasma/blob/main/CONTRIBUTING.md "Contributing: AI-generated contributions are not allowed") | Help wanted |
+| [oryx](https://github.com/pythops/oryx) ([source](https://github.com/pythops/oryx)) | Networking | [1](https://github.com/pythops/oryx/blob/main/Readme.md#-contributing "Contributing: strict no LLM") | Help wanted |
 | [postmarketOS](https://postmarketos.org) ([source](https://gitlab.postmarketos.org/postmarketOS)) | Operating systems | [1](https://docs.nura.eco/policies-and-processes/development/ai-policy.html "AI policy: generative AI tools forbidden; AI-created contributions not accepted") | Help wanted |
 | [QEMU](https://www.qemu.org) ([source](https://gitlab.com/qemu-project/qemu)) | Virtualization | [1](https://www.qemu.org/docs/master/devel/code-provenance.html "Code provenance: declines contributions believed to include AI-generated content") | Help wanted |
 | [Servo](https://servo.org) ([source](https://github.com/servo/servo)) | Browsers | [1](https://book.servo.org/policy/ai-usage.html "AI usage policy: LLM-generated content not allowed in issues, PRs, code, or docs") | Help wanted |
+| [tipidee](https://skarnet.org/software/tipidee/) ([source](https://git.skarnet.org/cgit/tipidee/)) | Web servers | [1](https://git.skarnet.org/cgit/tipidee/tree/CONTRIBUTING "AI policy: contributions generated by LLMs are not accepted") | Help wanted |
 
 ## State funded
 
@@ -190,12 +211,14 @@ Who pays for a project is public record and worth knowing. This section records 
 | [CPython](https://www.python.org) ([source](https://github.com/python/cpython)) | Programming languages | Sovereign Tech Agency (Germany), via the PSF | [1](https://www.sovereign.tech/tech/python-software-foundation "Sovereign Tech Agency grant to the PSF for securing CPython and PyPI, EUR 86,000, 2025-2026") |  | Help wanted |
 | [curl](https://curl.se) ([source](https://github.com/curl/curl)) | Networking | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/curl "Sovereign Tech Agency investment, EUR 195,000, 2022-2023") |  | Help wanted |
 | [F-Droid](https://f-droid.org) ([source](https://gitlab.com/fdroid)) | App stores | Open Technology Fund (US); NLnet / EU Next Generation Internet | [1](https://www.opentech.fund/projects-we-support/supported-projects/f-droid-sustainability/ "Open Technology Fund support, USD 396,044 to date, 2025") [2](https://nlnet.nl/project/F-Droid-App "NLnet grant from the EU Next Generation Internet programme, 2025-2026") |  | Help wanted |
+| [FreeBSD](https://www.freebsd.org) ([source](https://github.com/freebsd/freebsd-src)) | Operating systems | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/freebsd "Sovereign Tech Agency investment, EUR 686,400 (past)") |  | Help wanted |
 | [GNOME](https://www.gnome.org) ([source](https://gitlab.gnome.org/GNOME)) | Desktop environments | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/gnome "Sovereign Tech Agency investment, EUR 1,000,000, 2023-2024") |  | Help wanted |
 | [GoToSocial](https://gotosocial.org) ([source](https://codeberg.org/superseriousbusiness/gotosocial)) | Social media | NLnet / EU Next Generation Internet; Swiss SERI | [1](https://nlnet.nl/project/GoToSocial/ "NGI0 Entrust grant (EU Commission NGI programme), 2022-10 to 2026-01; README states EUR 50,000") [2](https://nlnet.nl/project/GoToSocial-scale "Second NGI0 Entrust grant, 2023-10 to 2026-01; README states a further EUR 50,000") [3](https://nlnet.nl/project/GoToSocial-1.0 "NGI0 Commons Fund grant from 2025-10, with additional funding from the Swiss SERI") |  | Help wanted |
 | [Let's Encrypt](https://letsencrypt.org) ([source](https://github.com/letsencrypt)) | Networking | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/lets-encrypt "Sovereign Tech Agency investment, EUR 402,800, 2025-2026") |  | Help wanted |
 | [OpenSSH](https://www.openssh.com/) | Networking | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/openssh "Sovereign Tech Agency investment, EUR 200,000, 2022-2023") |  | Help wanted |
 | [PHP](https://www.php.net) ([source](https://github.com/php/php-src)) | Programming languages | Sovereign Tech Agency (Germany), via the PHP Foundation | [1](https://www.sovereign.tech/tech/php-2025 "Sovereign Tech Agency work commissioned via the PHP Foundation, EUR 223,680, 2025-2026") |  | Help wanted |
 | [Rust](https://www.rust-lang.org) ([source](https://github.com/rust-lang/rust)) | Programming languages | Sovereign Tech Agency (Germany), via the Rust Foundation | [1](https://www.sovereign.tech/tech/rust-foundation "Sovereign Tech Agency investment in the Rust Foundation, EUR 826,957, 2025-2027") |  | Help wanted |
+| [Servo](https://servo.org) ([source](https://github.com/servo/servo)) | Browsers | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/servo "Sovereign Tech Agency investment, EUR 545,400 (current)") |  | Help wanted |
 | [systemd](https://systemd.io/) ([source](https://github.com/systemd/systemd)) | Operating systems | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/systemd-2025 "Sovereign Tech Agency investment, EUR 399,840, 2025-2026") |  | Help wanted |
 | [Tor Project](https://www.torproject.org) ([source](https://gitlab.torproject.org)) | Privacy | US Department of State (DRL); Open Technology Fund (US) | [1](https://www.torproject.org/about/sponsors/ "Tor's own sponsors page lists the US State Department (DRL) and the Open Technology Fund") |  | Help wanted |
 
