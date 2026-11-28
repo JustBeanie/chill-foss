@@ -14,7 +14,9 @@ So contributors who use AI tools know before they spend time on a patch that wil
 
 ## Why track funding?
 
-We flag state funding because public grants usually support specific work, which can influence what a project prioritizes. The flag identifies the funder and cites the funding record. Any claim about specific grant conditions or changes driven by a funder needs a primary source. [High-cortisol threshold](#what-are-chill-projects-and-high-cortisol)
+We flag state funding because governments and state-backed bodies fund work that serves their policy goals. Public grants usually support specific work, which can influence what a project prioritizes. The catalog names the funder and cites the funding record. Any claim about a specific grant condition or funder-driven change needs a primary source.
+
+Private-sector and individual funding arrangements vary widely in their terms and how much influence they give the funder. The catalog treats them as informational. [High-cortisol threshold](#what-are-chill-projects-and-high-cortisol)
 
 ## Why flag political statements?
 
