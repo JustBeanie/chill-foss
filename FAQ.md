@@ -6,7 +6,7 @@ Any free or open source project with a primary source for its license can be lis
 
 ## Is this a response to the "AI-free" lists?
 
-Those lists helped inspire the use of evidence links. chill-foss also records funding, project policies, and conduct alongside AI features and tooling. Projects with a neutral stance on AI are eligible for the Chill badge.
+Partly. Those lists inspired us to link each entry to evidence. chill-foss quickly became a way to find free and open source projects where it’s low-stress to contribute and participate. We researched the entries independently.
 
 ## Why flag projects that ban AI?
 
