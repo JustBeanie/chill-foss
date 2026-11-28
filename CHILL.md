@@ -26,7 +26,7 @@ Welcoming AI doesn't mean anything goes. AI makes it cheap to produce a huge dif
 
 **In practice:**
 - AI-assisted contributions are welcome. Disclosure is optional.
-- **Keep it reviewable.** One focused change per PR. If it's large, split it or open an issue first to agree on the plan. Maintainers may close drive-by mega-PRs without a full review.
+- **Keep it reviewable.** One focused change per PR. If it's large, split it or open an issue first to agree on the plan. It's not chill to blindside a maintainer, or their AI agent, with a giant PR. Maintainers may close drive-by mega-PRs without a full review.
 - **It has to make sense.** The contributor can explain every change and why it's needed. No invented APIs, no unrelated churn, no reformatting files you didn't need to touch, no tests weakened to make them pass.
 - **Name your red flags, and stop there.** Concrete signs are fair grounds for rejecting low-effort AI output: large amounts of unnecessary code, inconsistent style, APIs that don't exist, comments left over from prompting. Don't add a catch-all like "or other signs of AI". A rule that can't be checked can't be followed, and that's how good-faith contributors get burned.
 - **No unreviewed bot traffic.** Automated PRs, issues, and comments need a human who has read them and stands behind them.
@@ -120,6 +120,7 @@ A few limits keep reviews sane:
 
 - One focused change per pull request. For anything large, open an issue
   first so we can agree on the approach, then send it in reviewable pieces.
+- Don't blindside the maintainers, or their AI agents, with a giant PR.
 - Be ready to explain every change and why it's needed.
 - Don't touch unrelated code, reformat files you didn't change, or weaken
   tests to make them pass.
