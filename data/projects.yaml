@@ -4658,3 +4658,17 @@ projects:
         url: https://github.com/haiwen/seadroid/blob/master/AGENTS.md
         note: "The official Seafile Android client publishes AGENTS.md with build, testing, and review instructions"
         checked: 2026-11-27
+  - name: Element X (Android)
+    url: https://f-droid.org/en/packages/io.element.android.x/
+    repo: https://github.com/element-hq/element-x-android
+    category: Communication
+    tags: [llm-friendly-docs, ai-tooling]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/element-hq/element-x-android/blob/develop/AGENTS.md
+        note: "The Android client publishes AGENTS.md for contributors using coding agents"
+        checked: 2026-11-27
+      - tag: ai-tooling
+        url: https://github.com/element-hq/element-x-android/commit/a52f626c480ef9fc813b70c7caf84e435ea7799a
+        note: "A commit that lets users change single-choice poll votes credits Claude as a co-author"
+        checked: 2026-11-27
