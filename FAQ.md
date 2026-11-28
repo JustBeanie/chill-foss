@@ -34,7 +34,7 @@ A written AI rule that can reject your work on grounds it never defines: "other 
 
 ## What are "chill projects" and "high cortisol"?
 
-Chill projects welcome AI and have no flags on record, and they wear the **cortisol: low** badge. High cortisol is the opposite end: two or more flags. Both are computed from the data, so they can't drift out of sync with the evidence.
+Chill projects have at least one positive AI tag and zero flags, and they wear the **cortisol: low** badge. Projects with two or more flags get the **cortisol: high** badge. Both are computed from the data.
 
 ## Who's the capybara?
 
@@ -42,11 +42,17 @@ That's **Mellow**, the resident capybara. Mellow sits in warm water, keeps PRs s
 
 ## Does a project need to agree to be listed?
 
-No. Everything here comes from public, primary sources. If a project thinks an entry is wrong, open an issue or a PR with a better source and we'll fix it.
+No. Everything here comes from public, primary sources. Anyone can challenge an entry through the [corrections policy](CONTRIBUTING.md#corrections-policy).
+
+## How do I report wrong or outdated information?
+
+Name the project and the claim you want us to check. Send a primary source if you have one. The [corrections policy](CONTRIBUTING.md#corrections-policy) explains how to report the issue and how maintainers handle it.
 
 ## How do I get my project removed or unflagged?
 
-Open a PR linking to the source that shows the tag no longer applies. See [Removing a flag](CONTRIBUTING.md#removing-a-flag).
+**To remove a flag**, open a PR linking to the primary source that shows the flag no longer applies, or report it through the corrections policy. [Removing a flag](CONTRIBUTING.md#removing-a-flag)
+
+**To remove the listing**, ask a project maintainer to request removal. The project must meet the Chill threshold of at least one positive AI tag and zero flags. [Removing a project](CONTRIBUTING.md#removing-a-project)
 
 ## Can I use AI to contribute?
 

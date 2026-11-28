@@ -22,6 +22,8 @@ Running a project yourself? The **[Low-Cortisol Project Standard](CHILL.md)** is
 
 Every entry links to a primary source: a policy file, a docs page, release notes, or a funder's grant listing. No screenshots, no vibes, no drama about individual people. Staying chill means getting the facts right.
 
+Found an inaccurate or outdated entry? See the [corrections policy](CONTRIBUTING.md#corrections-policy).
+
 ## Tags
 
 | Badge | Meaning |

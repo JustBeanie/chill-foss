@@ -49,6 +49,26 @@ Browse the catalog and source files in the [GitHub mirror](https://github.com/Ju
 
 CI runs the same validation. A PR with a stale README or a missing evidence link will fail.
 
+## Corrections policy
+
+### Report an error
+
+Anyone can report an inaccurate or outdated entry. Open an issue in the canonical repository titled `Correction: <project>`. A pull request is welcome if you already have a fix.
+
+- Name the project and point to the exact claim, badge, link, or alternative.
+- Explain what is wrong and suggest a correction if you know one.
+- Include a primary source and any relevant date or version when available. You can report a broken link or a suspected error without finding a replacement source.
+
+If the report includes private information, contact a maintainer directly and keep those details out of public issues and pull requests.
+
+### Review and publish a correction
+
+Maintainers check the disputed entry against its cited evidence, current primary sources, and the [evidence rules](#evidence-rules). Use current sources for current policies and date historical claims. When sources conflict, keep only the claim the evidence can support. Correct or remove unsupported claims promptly, including flags that no longer apply.
+
+Update `data/projects.yaml`, refresh the `checked:` date for evidence you verify, and regenerate the README. Review entries that link to the corrected project as an alternative when the correction affects its eligibility or suitability.
+
+For a material correction, explain what changed and why in the pull request. If there is a report thread, reply with the outcome and link to the merged change or the evidence supporting the existing entry. Reopen the report when new primary evidence changes the conclusion.
+
 ## Evidence rules
 
 Every tag on an entry needs at least one evidence link, and every link must be a **primary source**:
@@ -174,7 +194,13 @@ The generator adds the `high-cortisol` badge to any project with two or more dif
 
 ## Removing a flag
 
-When a project changes its policy, open a `Remove` or `Update` PR linking to the new policy. A flag comes off as soon as the source no longer supports it. Old evidence is not a reason to keep a flag.
+Use the [corrections policy](#corrections-policy) to report a flag that no longer applies. Include the new policy or other primary source when available.
+
+## Removing a project
+
+We remove a listing only when a maintainer of the listed project requests removal and the project meets the [Chill criteria](FAQ.md#what-are-chill-projects-and-high-cortisol). That means at least one positive AI tag and zero flags. A maintainer can request removal in the canonical repository using the title `Removal request: <project>`.
+
+If the request identifies an inaccurate flag, apply the corrections policy before checking whether the project meets the removal threshold.
 
 ## Tone
 
