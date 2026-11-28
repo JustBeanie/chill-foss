@@ -2,6 +2,30 @@
 
 Thanks for helping. This list is useful only if every line of it holds up, so the rules are mostly about evidence.
 
+## Why the rules exist
+
+Every rule here is for keeping cortisol low: for the people reading the list, for the projects on it, and for whoever reviews your PR. A list that gets one thing wrong turns into a fight. A fight is the opposite of chill. So:
+
+| Rule | Why it keeps cortisol low |
+|---|---|
+| **Primary sources only** | A link to the project's own policy ends the argument before it starts. Screenshots, rumours and "everyone knows" start arguments. |
+| **Every claim is archived** | Pages change and posts get deleted. An archived copy means nobody has to argue later about what a page used to say. |
+| **Flags describe projects, never people** | Naming individuals turns a list into a pile-on. We're here to help people choose software, not to target anyone. |
+| **Any cause, any side** for politics | A rule that only catches one side is just more politics. Applying it evenly is what makes it credible. |
+| **Community spaces count for less than the repo** | A project's README is a deliberate statement. Its forum is a crowd. What a project allows there still says something, so it counts, but for less. |
+| **Personal social media counts for half** (hostile maintainers only) | People say things off-duty. It can back up a pattern seen in the project's own spaces, but it can't carry a flag on its own. |
+| **2+ incidents from 2+ different people** for hostile maintainers | One bad day or one grudge isn't a pattern. Requiring independent reporters keeps this flag from becoming a weapon. |
+| **Discretion isn't vagueness** | Projects need "we may close anything" to fight spam. We only flag discretion when it's used arbitrarily against real people, and that takes proof. |
+| **Vague rules get flagged, strict ones don't** | A clear ban is something you can plan around. A rule you can't see coming ("other indications of AI") is the most stressful kind. |
+| **State funding is a fact, not an accusation** | Who pays is public record. We record it so you can decide what it means. We don't decide for you. |
+| **Alternatives must be unflagged list entries** | Suggesting a replacement that has its own problems just moves the stress somewhere else. |
+| **Computed sections (Chill, High cortisol)** | Nobody hand-picks the winners and losers. The data decides, so the labels can't drift from the evidence. |
+| **Flags come off when the source changes** | Projects can change. Holding old evidence against them forever isn't chill. |
+| **One project per PR, nothing you can't explain** | Reviewers are people too. Small, clear PRs get merged fast. Mega-dumps get closed. |
+| **AI-assisted contributions welcome** | We judge the work, not the tools. We'd be a strange list otherwise. |
+
+If a rule ever feels like it's raising cortisol instead of lowering it, open an issue. That's a bug in the rules.
+
 ## AI-assisted contributions are welcome
 
 Use whatever tools you like to research, draft, or write your pull request. You don't need to disclose it. You are still responsible for what you submit: check every link yourself and make sure every claim says what the source says.

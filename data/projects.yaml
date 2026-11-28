@@ -127,12 +127,17 @@ projects:
     url: https://nextcloud.com
     repo: https://github.com/nextcloud/server
     category: Productivity and file sync
-    tags: [ai-features]
+    tags: [ai-features, state-funded]
+    funder: "NLnet / EU Next Generation Internet"
     evidence:
       - tag: ai-features
         url: https://docs.nextcloud.com/server/latest/admin_manual/ai/index.html
         note: "Admin manual AI section, including Nextcloud Assistant"
         checked: 2026-11-27
+      - tag: state-funded
+        url: https://nlnet.nl/project/NextCloudSearch/
+        note: "NLnet grant 'Nextcloud' (full-text search), NGI0 Discovery Fund (EU NGI programme), 2019-10 to 2022-10"
+        checked: 2026-11-28
   - name: Svelte
     url: https://svelte.dev
     repo: https://github.com/sveltejs/svelte
@@ -686,4 +691,210 @@ projects:
       - tag: ai-tooling
         url: https://github.com/shazow/wifitui/commit/1a13baba1ba9ab21031e94913bf16bac24f8570f
         note: Second merged commit co-authored by Google Jules
+        checked: 2026-11-28
+  - name: BigBlueButton
+    url: https://bigbluebutton.org
+    repo: https://github.com/bigbluebutton/bigbluebutton
+    category: Communication
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/BigBlueButton/
+        note: "NLnet grant 'BigBlueButton server-side plugins', NGI0 Commons Fund (EU NGI programme), from 2025-04"
+        checked: 2026-11-28
+  - name: ejabberd
+    url: https://www.ejabberd.im
+    repo: https://github.com/processone/ejabberd
+    category: Messaging
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/ejabberd-invites/
+        note: "NLnet grant 'Ejabberd Great Invitations', NGI0 Commons Fund (EU NGI programme), from 2025-08"
+        checked: 2026-11-28
+  - name: Garage
+    url: https://garagehq.deuxfleurs.fr
+    repo: https://git.deuxfleurs.fr/Deuxfleurs/garage
+    category: Backup and storage
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/Garage/
+        note: "NLnet grant 'Garage', NGI0 Entrust Fund (EU NGI programme), 2023-02 to 2026-01"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/Garage-AdminUI/
+        note: "NLnet grant 'Garage Administration UI', NGI0 Commons Fund (EU NGI programme), from 2024-08"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/Garage-Performance/
+        note: "NLnet grant 'Garage reliability and performance', NGI0 Commons Fund (EU NGI programme), from 2026-04"
+        checked: 2026-11-28
+  - name: Gitea
+    url: https://about.gitea.com
+    repo: https://github.com/go-gitea/gitea
+    category: Developer tools
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/Gitea/
+        note: "NLnet grant 'Federated software forges with Gitea', NGI0 Discovery Fund (EU NGI programme), 2021-12 to 2022-10"
+        checked: 2026-11-28
+  - name: Jitsi Meet
+    url: https://jitsi.org/jitsi-meet/
+    repo: https://github.com/jitsi/jitsi-meet
+    category: Communication
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/JitsiMeet-E2E/
+        note: "NLnet grant 'End-To-End Encryption for Jitsi Meet', NGI0 PET Fund (EU NGI programme), 2020-08 to 2022-10"
+        checked: 2026-11-28
+  - name: Mastodon
+    url: https://joinmastodon.org
+    repo: https://github.com/mastodon/mastodon
+    category: Social media
+    tags: [state-funded]
+    funder: "NLnet / EU Next Generation Internet; Sovereign Tech Agency (Germany)"
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/Mastodon/
+        note: "NLnet grant 'Mastodon - groups, filtering, moderation', NGI0 Discovery Fund (EU NGI programme), 2021-12 to 2022-10"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/Mastodon-for-institutions/
+        note: "NLnet grant 'Mastodon for institutions', NGI0 Commons Fund (EU NGI programme), from 2025-06"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/mastodon
+        note: "Sovereign Tech Agency investment, EUR 614,454.15 (current)"
+        checked: 2026-11-28
+  - name: Mautic
+    url: https://mautic.org
+    repo: https://github.com/mautic/mautic
+    category: Email
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/Mautic-CampaignLibrary/
+        note: "NLnet grant 'Mautic Portability Phase 2', NGI0 Commons Fund (EU NGI programme), from 2025-10"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/Mautic-privacy/
+        note: "NLnet grant 'Mautic Privacy Project', NGI0 Commons Fund (EU NGI programme), from 2026-08"
+        checked: 2026-11-28
+  - name: Meilisearch
+    url: https://www.meilisearch.com
+    repo: https://github.com/meilisearch/meilisearch
+    category: Search
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/MeiliSearch/
+        note: "NLnet grant 'MeiliSearch', NGI0 Discovery Fund (EU NGI programme), 2020-04 to 2022-10"
+        checked: 2026-11-28
+  - name: mitmproxy
+    url: https://mitmproxy.org
+    repo: https://github.com/mitmproxy/mitmproxy
+    category: Security
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/mitmproxy/
+        note: "NLnet grant 'mitmproxy', NGI0 Entrust Fund (EU NGI programme), 2023-04 to 2025-04"
+        checked: 2026-11-28
+  - name: NodeBB
+    url: https://nodebb.org
+    repo: https://github.com/NodeBB/NodeBB
+    category: Communication
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/NodeBB/
+        note: "NLnet grant 'NodeBB', NGI0 Core Fund (EU NGI programme), from 2023-10"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/NodeBB-collections/
+        note: "NLnet grant 'NodeBB context discovery', NGI0 Commons Fund (EU NGI programme), from 2025-06"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/NodeBB-groups/
+        note: "NLnet grant 'NodeBB Groups', NGI0 Commons Fund (EU NGI programme), from 2026-06"
+        checked: 2026-11-28
+  - name: OpenVPN
+    url: https://openvpn.net/community/
+    repo: https://github.com/OpenVPN/openvpn
+    category: VPN
+    tags: [state-funded]
+    funder: Open Technology Fund (US)
+    evidence:
+      - tag: state-funded
+        url: https://www.opentech.fund/projects-we-support/supported-projects/openvpn/
+        note: "OTF: OpenVPN Community Maintenance and Sustainability, USD 452,524 to date (2023)"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://www.opentech.fund/projects-we-support/supported-projects/increasing-resiliency-of-openvpn-deployments/
+        note: "OTF: Increasing Resiliency of OpenVPN Deployments, USD 390,000 (2023)"
+        checked: 2026-11-28
+  - name: PeerTube
+    url: https://joinpeertube.org
+    repo: https://github.com/Chocobozzz/PeerTube
+    category: Photos and media
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/PeerTube/
+        note: "NLnet grant 'PeerTube', NGI0 Discovery Fund (EU NGI programme), 2021-02 to 2022-10"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/Peertube-Transcode/
+        note: "NLnet grant 'PeerTube - Remote Transcoding', NGI0 Entrust Fund (EU NGI programme), 2022-10 to 2024-01"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/PeerTube-mobile/
+        note: "NLnet grant 'Popularizing PeerTube', NGI0 Entrust Fund (EU NGI programme), 2023-10 to 2025-07"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/PeerTube-for-Institutions/
+        note: "NLnet grant 'PeerTube for Institutions', NGI0 Commons Fund (EU NGI programme), from 2025-04"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/PeerTube-Scalability/
+        note: "NLnet grant 'PeerTube Scalability', NGI0 Commons Fund (EU NGI programme), from 2026-06"
+        checked: 2026-11-28
+  - name: solidtime
+    url: https://www.solidtime.io
+    repo: https://github.com/solidtime-io/solidtime
+    category: Time tracking
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/Solidtime/
+        note: "NLnet grant 'solidtime', NGI0 Commons Fund (EU NGI programme), from 2025-06"
+        checked: 2026-11-28
+  - name: Stalwart
+    url: https://stalw.art
+    repo: https://github.com/stalwartlabs/stalwart
+    category: Email
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/Stalwart/
+        note: "NLnet grant 'Stalwart Mail Server', NGI0 Entrust Fund (EU NGI programme), 2022-12 to 2023-12"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/Stalwart-Collaboration/
+        note: "NLnet grant 'Stalwart Collaboration Server', NGI0 Core Fund (EU NGI programme), 2024-12 to 2026-05"
         checked: 2026-11-28
