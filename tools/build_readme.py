@@ -457,7 +457,7 @@ def render(projects: list[dict]) -> str:
     for category in sorted({p["category"] for p in welcome}, key=str.casefold):
         out.append(f"### {category}\n")
         out.append("| Project | Labels | Evidence |")
-        out.append("|---|---|---|---|")
+        out.append("|---|---|---|")
         for p in sorted((p for p in welcome if p["category"] == category), key=key):
             tags = [t for t in p["tags"] if t in POSITIVE]
             out.append(
@@ -603,6 +603,17 @@ def order_sections(text: str) -> str:
     return head + "".join(ordered)
 
 
+def table_errors(text: str) -> list[str]:
+    """Each Markdown table header must have as many columns as its separator row."""
+    errs, lines = [], text.splitlines()
+    for i, line in enumerate(lines[:-1]):
+        if line.startswith("| ") and re.fullmatch(r"\|(?:-{3,}\|)+", lines[i + 1]):
+            cols = lines[i + 1].count("|")
+            if line.count("|") - line.count("\\|") != cols:
+                errs.append(f"README line {i + 1}: header has a different number of columns than its separator")
+    return errs
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="check the catalog and README without writing")
@@ -637,6 +648,11 @@ def main() -> int:
     head, rest = readme.split(BEGIN, 1)
     _, tail = rest.split(END, 1)
     new = f"{head}{BEGIN}\n\n{render(projects)}\n{END}{tail}"
+    bad_tables = table_errors(new)
+    if bad_tables:
+        for e in bad_tables:
+            print(f"error: {e}", file=sys.stderr)
+        return 1
 
     if args.check:
         if new != readme:
