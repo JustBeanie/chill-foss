@@ -32,11 +32,27 @@ FLAGS = {
     "political-statement": "Political statement",
     "hostile-maintainers": "Hostile maintainers",
 }
-# Tags that need stronger proof: at least this many evidence items with distinct URLs.
-PROOF_MIN = {"hostile-maintainers": 2}
 TAGS = {**POSITIVE, **FLAGS}
+
+# Evidence sources:
+#   project   - the project's repo, website, docs, release notes, official announcements (default)
+#   community - project-run spaces: forum/Discourse, official chat, mailing list, official social accounts
+#   social    - individual maintainers' personal social media
+SOURCES = {"project": "", "community": "💬", "social": "📱"}
+# Per-tag weight of each source, and the total weight a tag needs. Tags not listed accept
+# project evidence only, and need one item. Each URL counts once.
+WEIGHTS = {
+    "ai-tooling": ({"project": 1, "community": 1}, 1),
+    "political-statement": ({"project": 1, "community": 0.5}, 1),
+    "hostile-maintainers": ({"project": 1, "community": 1, "social": 0.5}, 2),
+}
+DEFAULT_WEIGHT = ({"project": 1}, 1)
 ENTRY_KEYS = {"name", "url", "repo", "category", "tags", "evidence", "funder", "note", "alternatives"}
 EVIDENCE_KEYS = {"tag", "url", "note", "checked"}
+EVIDENCE_OPTIONAL = {"source", "archive"}
+# Tags whose evidence must carry an `archive:` snapshot URL (pages likely to change or vanish).
+ARCHIVE_REQUIRED = {"political-statement", "hostile-maintainers"}
+ARCHIVE_RE = re.compile(r"^https://(web\.archive\.org/web/\d{8,14}/|archive\.(?:ph|today|is)/)\S+$")
 URL_RE = re.compile(r"^https?://\S+$")
 
 
@@ -123,8 +139,17 @@ def validate(data) -> tuple[list[dict], list[str]]:
             if not isinstance(e, dict):
                 errors.append(f"{ew}: must be a mapping")
                 continue
-            for key in sorted(set(e) - EVIDENCE_KEYS):
+            for key in sorted(set(e) - EVIDENCE_KEYS - EVIDENCE_OPTIONAL):
                 errors.append(f"{ew}: unknown key `{key}`")
+            if e.get("archive") and not ARCHIVE_RE.match(str(e["archive"])):
+                errors.append(f"{ew}: `archive` must be a web.archive.org/web/<timestamp>/ or archive.ph URL")
+            if e.get("tag") in ARCHIVE_REQUIRED and not e.get("archive"):
+                errors.append(f"{ew}: `{e['tag']}` evidence needs an `archive` snapshot URL")
+            src = e.get("source", "project")
+            if src not in SOURCES:
+                errors.append(f"{ew}: `source` must be one of {', '.join(SOURCES)}")
+            elif e.get("tag") in TAGS and src not in WEIGHTS.get(e["tag"], DEFAULT_WEIGHT)[0]:
+                errors.append(f"{ew}: `{src}` evidence is not accepted for `{e['tag']}`")
             for key in EVIDENCE_KEYS:
                 if not e.get(key):
                     errors.append(f"{ew}: missing `{key}`")
@@ -142,19 +167,35 @@ def validate(data) -> tuple[list[dict], list[str]]:
         for t in tags:
             if t in TAGS and t not in covered:
                 errors.append(f"{where}: tag `{t}` has no evidence")
-        for t, need in PROOF_MIN.items():
-            if t in tags:
-                urls = {e.get("url") for e in evidence if isinstance(e, dict) and e.get("tag") == t}
-                if len(urls) < need:
-                    errors.append(f"{where}: `{t}` needs at least {need} evidence links with different URLs")
+        for t in tags:
+            if t not in TAGS:
+                continue
+            weights, need = WEIGHTS.get(t, DEFAULT_WEIGHT)
+            best: dict[str, float] = {}
+            for e in evidence:
+                if isinstance(e, dict) and e.get("tag") == t and e.get("url"):
+                    w = weights.get(e.get("source", "project"), 0)
+                    best[e["url"]] = max(best.get(e["url"], 0), w)
+            total = sum(best.values())
+            if covered and t in covered and total < need:
+                errors.append(
+                    f"{where}: `{t}` evidence weighs {total:g}, needs {need:g} "
+                    f"(weights: {', '.join(f'{s} {w:g}' for s, w in weights.items())}; each URL counts once)"
+                )
     return projects, errors
 
 
 def evidence_links(p: dict, tags: set[str]) -> str:
-    links = [
-        f"[{n}]({e['url']} \"{cell(e['note']).replace(chr(34), '')}\")"
-        for n, e in enumerate((e for e in p["evidence"] if e["tag"] in tags), 1)
-    ]
+    links = []
+    for n, e in enumerate((e for e in p["evidence"] if e["tag"] in tags), 1):
+        src = e.get("source", "project")
+        title = cell(e["note"]).replace(chr(34), "")
+        if src != "project":
+            title = f"{src}: {title}"
+        link = f"[{SOURCES[src]}{n}]({e['url']} \"{title}\")"
+        if e.get("archive"):
+            link += f"<sup>[🗄]({e['archive']} \"Archived copy\")</sup>"
+        links.append(link)
     return " ".join(links)
 
 
@@ -272,9 +313,10 @@ def render(projects: list[dict]) -> str:
     out.append("## Hostile maintainers\n")
     out.append(
         "Nothing spikes cortisol like getting flamed for a good-faith PR. These projects have a "
-        f"documented pattern of hostility toward contributors in their own spaces, backed by at "
-        f"least {PROOF_MIN['hostile-maintainers']} separate primary links. Personal social media "
-        "never counts. See the [FAQ](FAQ.md#what-counts-as-hostile-maintainers).\n"
+        "documented pattern of hostility toward contributors, with proof weighing at least "
+        f"{WEIGHTS['hostile-maintainers'][1]:g}: project and community spaces count 1 each, "
+        "maintainers' personal social media (📱) counts ½. Every proof is archived. See the "
+        "[FAQ](FAQ.md#what-counts-as-hostile-maintainers).\n"
     )
     if hostile:
         out.append("| Project | Category | Proof | Alternatives |")

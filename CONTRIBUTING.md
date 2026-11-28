@@ -36,12 +36,37 @@ Every tag on an entry needs at least one evidence link, and every link must be a
 | `llm-friendly-docs` | A direct link to the file (`llms.txt`, `AGENTS.md`, `CLAUDE.md`, ...) |
 | `bans-ai` | The written policy itself: the policy file, a governance or council decision, or an official mailing-list announcement |
 | `state-funded` | The project's own sponsor or funding page, or the funder's published grant listing that names the project |
-| `political-statement` | The page on the project's own site or repo where the statement appears (README, homepage banner, release notes) |
-| `hostile-maintainers` | **Two or more** links to the project's own issue tracker, PR reviews, mailing list, forum, or official posts. See [below](#what-hostile-maintainers-means) |
+| `political-statement` | The project's own site or repo (README, homepage banner, release notes), or its community spaces at lower weight. See [Evidence weight](#evidence-weight) |
+| `hostile-maintainers` | The project's own spaces, or maintainers' personal social media at lower weight. See [Evidence weight](#evidence-weight) |
+
+### Evidence weight
+
+Each evidence item can say where it comes from with `source:`:
+
+| `source` | What it is |
+|---|---|
+| `project` (default) | The project's repo, website, docs, release notes, or official announcements |
+| `community` | Spaces the project runs: forum or Discourse, official chat, mailing list, official social accounts |
+| `social` | A maintainer's personal social media |
+
+Most tags accept `project` evidence only. Three take other sources at different weights. Each URL counts once, and a tag needs its total:
+
+| Tag | project | community | social | Needs |
+|---|---|---|---|---|
+| `ai-tooling` | 1 | 1 | — | 1 |
+| `political-statement` | 1 | ½ | — | 1 |
+| `hostile-maintainers` | 1 | 1 | ½ | 2 |
+
+The README marks community links with 💬 and social links with 📱, so readers can see what a flag rests on.
+
+### Archive your proof
+
+Add `archive:` with a [Wayback Machine](https://web.archive.org/save) or archive.ph snapshot URL taken when you checked the page. It's **required** for `political-statement` and `hostile-maintainers`, since those pages are the likeliest to be edited or deleted, and recommended for everything else. CI rejects a flag that's missing one.
 
 Not acceptable as evidence:
 
-- Social-media posts, screenshots, or chat logs
+- Screenshots or chat logs (link the original and archive it instead)
+- Social-media posts, except where the weight table allows them
 - "The code looks AI-generated" or any other inference
 - News articles, unless they link to and accurately quote a primary source (link the primary source instead)
 - Anything about an individual's life outside the project (for `hostile-maintainers`, only conduct in the project's own spaces counts)
@@ -58,10 +83,11 @@ Use the flag when a government or a state-backed body (a national agency, a stat
 
 ## What `political-statement` means
 
-Use the flag when the project's **own** website, README, repo banner, or release notes carry a political message unrelated to the software. The cause doesn't matter: social movements, party politics, a war, or protestware all count, from any side. These don't count:
+Use the flag when a political message unrelated to the software appears on the project's **own** website, README, repo banner, or release notes, or in the community spaces it runs: an official forum or chat, the mailing list, or its official social accounts. The repo and site count fully. Community spaces count for half, so it takes two separate posts there. A project that allows this in its own spaces is telling you what it's willing to host. The cause doesn't matter: social movements, party politics, a war, or protestware all count, from any side. These don't count:
 
 - A standard Code of Conduct, a non-discrimination line, or a license choice
 - What an individual maintainer posts on personal accounts
+- A single member's post in a community space that moderators didn't endorse or pin (community evidence should be official posts, pinned or featured content, or something the project's own accounts shared)
 - Funding or sponsorship policies (these may belong under `state-funded` instead)
 
 The statement has to be there now. When it comes down, the flag comes off.
@@ -72,10 +98,9 @@ Use the flag when a project's maintainers, acting for the project, show a **patt
 
 This flag has a higher bar than the others:
 
-- **At least two separate primary links** (the validator enforces this), showing a pattern rather than one bad day.
-- Links must point to the **project's own spaces**: its issue tracker, PR reviews, mailing list, forum, or an official post or policy. Personal social-media accounts never count.
+- Proof must weigh **at least 2** (the validator enforces this), showing a pattern rather than one bad day. Links in the project's own spaces (issue tracker, PR reviews, mailing list, forum, official posts) count 1 each. A maintainer's personal social media counts ½, so it can back up a pattern but never carry it alone.
+- Every proof needs an `archive:` snapshot.
 - Notes describe what happened, not who did it. **Don't name individuals** in the entry.
-- Use archived links (for example web.archive.org) when the original might be edited or deleted. Include the original URL in the note.
 - The flag comes off when the project's spaces show the behavior has stopped, for example after a change of maintainers or a new conduct policy that's actually enforced.
 
 PRs adding this flag get extra review and may be held until a second person has checked the proof.

@@ -10,8 +10,8 @@ Some projects have decided differently. That's fine, it's their project. I just 
 
 - 🚫 **Bans AI contributions:** a written policy rejects all AI-assisted work. Good to know before you spend a weekend on a patch.
 - 🏛️ **State funded:** a government or state-backed body pays the bills. Public record, and worth knowing who's paying.
-- 😤 **Hostile maintainers:** a documented pattern of flaming contributors in the project's own spaces. Needs at least two separate proofs, never personal social media.
-- 📢 **Politics in the repo:** a political message on the project's own site or README that has nothing to do with the software. Any cause, any side. I'm here for the code.
+- 😤 **Hostile maintainers:** a documented pattern of flaming contributors. Proof from the project's own spaces counts fully. Maintainers' personal social media counts, but for less, and is marked 📱.
+- 📢 **Politics in the repo:** a political message that has nothing to do with the software. On the project's own site or README it counts fully. In its community spaces (forum, official chat, official social accounts) it counts for less and is marked 💬, because what a project allows there says something too. Any cause, any side. I'm here for the code.
 
 Two or more flags earn the **high cortisol** badge. Zero flags and a welcoming attitude earn a spot in **Chill projects**, which is where to start.
 
@@ -201,7 +201,7 @@ Who pays for a project is public record and worth knowing. This section records 
 
 ## Hostile maintainers
 
-Nothing spikes cortisol like getting flamed for a good-faith PR. These projects have a documented pattern of hostility toward contributors in their own spaces, backed by at least 2 separate primary links. Personal social media never counts. See the [FAQ](FAQ.md#what-counts-as-hostile-maintainers).
+Nothing spikes cortisol like getting flamed for a good-faith PR. These projects have a documented pattern of hostility toward contributors, with proof weighing at least 2: project and community spaces count 1 each, maintainers' personal social media (📱) counts ½. Every proof is archived. See the [FAQ](FAQ.md#what-counts-as-hostile-maintainers).
 
 _Nothing here. Mellow is pleased._
 
