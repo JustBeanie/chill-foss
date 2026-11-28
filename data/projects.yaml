@@ -4512,3 +4512,18 @@ projects:
         url: https://github.com/owncast/owncast/blob/develop/AGENTS.md
         note: "The repository publishes AGENTS.md with project commands and conventions"
         checked: 2026-11-27
+  - name: Bonfire
+    url: "https://bonfirenetworks.org"
+    repo: "https://github.com/bonfire-networks"
+    category: Social media
+    tags: [state-funded, funding-open]
+    funder: "NLnet / EU Next Generation Internet"
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/Bonfire-FederatedGroups/
+        note: "EU-backed NGI0 Entrust grant for federated groups, 2022-10 to 2025-02"
+        checked: 2026-11-27
+      - tag: funding-open
+        url: https://opencollective.com/bonfire-networks
+        note: "Open Collective offers public one-time or recurring contributions"
+        checked: 2026-11-27
