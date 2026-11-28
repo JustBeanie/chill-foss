@@ -81,7 +81,7 @@ def badge(tag: str) -> str:
 
 
 def is_chill(p: dict) -> bool:
-    return bool(set(p["tags"]) & POSITIVE.keys()) and not set(p["tags"]) & FLAGS.keys()
+    return FLAGS.keys().isdisjoint(p["tags"])
 
 
 def all_badges(p: dict) -> str:
@@ -261,15 +261,13 @@ def render(projects: list[dict]) -> str:
     )
     out.append("## Chill projects\n")
     out.append(
-        "Low cortisol, high vibes. These projects welcome AI and have **no flags on record**: no "
-        "AI ban, no state funding found, no politics in the repo. \"None found\" isn't proof, so "
-        "if you have a source, open a PR.\n"
+        "Free and open source projects with **zero flags on record**. Projects with a neutral "
+        "stance on AI qualify.\n"
     )
     if chill:
         out.append("| Project | Category | Labels |")
         out.append("|---|---|---|")
         for p in chill:
-            tags = [t for t in p["tags"] if t in POSITIVE]
             out.append(f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} |")
     else:
         out.append("_Nothing listed yet. Mellow is waiting patiently._")

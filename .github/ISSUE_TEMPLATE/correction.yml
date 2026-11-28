@@ -1,0 +1,28 @@
+name: Catalog correction
+description: Report inaccurate or outdated information in a chill-foss entry.
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Anyone can report an error. Keep private information out of the issue.
+        See the [corrections policy](https://github.com/JustBeanie/chill-foss/blob/main/CONTRIBUTING.md#corrections-policy).
+  - type: input
+    id: project
+    attributes:
+      label: Project name
+      description: Use the name shown in the catalog.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What needs correcting?
+      description: Identify the exact claim, badge, link, or alternative. Explain what looks wrong and suggest an update if you know one.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Primary sources
+      description: Share an upstream policy, grant record, or other primary source and include any relevant date or version. Leave this blank if you have no replacement source.
