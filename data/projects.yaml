@@ -1336,12 +1336,8 @@ projects:
     url: https://www.openoffice.org
     repo: https://github.com/apache/openoffice
     category: Office suites
-    tags: [ai-tooling]
-    evidence:
-      - tag: ai-tooling
-        url: https://github.com/apache/openoffice/commit/f0df89bf03d66847bccc23fc0891443108567ec4
-        note: Merged commit co-authored by Claude
-        checked: 2026-11-28
+    tags: []
+    evidence: []
   - name: darktable
     url: https://www.darktable.org
     repo: https://github.com/darktable-org/darktable
@@ -1977,12 +1973,8 @@ projects:
     url: https://www.clamav.net/
     repo: https://github.com/Cisco-Talos/clamav
     category: Email
-    tags: [ai-tooling]
-    evidence:
-      - tag: ai-tooling
-        url: https://github.com/Cisco-Talos/clamav/commit/ecc47713ef769ceee08be32cd540effa47bc051d
-        note: "Merged commit with an AI trailer (Co-Authored-By: Claude <noreply@anthropic.com); 1 of the last 100 commits carry one"
-        checked: 2026-11-28
+    tags: []
+    evidence: []
   - name: CloudQuery
     url: https://cloudquery.io
     repo: https://github.com/cloudquery/cloudquery
@@ -2496,12 +2488,8 @@ projects:
     url: https://go2rtc.org
     repo: https://github.com/AlexxIT/go2rtc
     category: Home automation
-    tags: [ai-tooling]
-    evidence:
-      - tag: ai-tooling
-        url: https://github.com/AlexxIT/go2rtc/commit/2b13375ba4db66c5503d0d079f427e4f57703e2b
-        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com); 1 of the last 100 commits carry one"
-        checked: 2026-11-28
+    tags: []
+    evidence: []
   - name: Grafana
     url: https://grafana.com
     repo: https://github.com/grafana/grafana
@@ -3081,12 +3069,8 @@ projects:
     url: https://mailinabox.email/
     repo: https://github.com/mail-in-a-box/mailinabox
     category: Email
-    tags: [ai-tooling]
-    evidence:
-      - tag: ai-tooling
-        url: https://github.com/mail-in-a-box/mailinabox/commit/fbb137dd96834e7b3d3c6b5648c373da2b953555
-        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 4.8 <noreply@anthropic.com); 1 of the last 100 commits carry one"
-        checked: 2026-11-28
+    tags: []
+    evidence: []
   - name: Mailpit
     url: https://mailpit.axllent.org
     repo: https://github.com/axllent/mailpit
@@ -3439,12 +3423,8 @@ projects:
     url: http://nodered.org
     repo: https://github.com/node-red/node-red
     category: IoT
-    tags: [ai-tooling]
-    evidence:
-      - tag: ai-tooling
-        url: https://github.com/node-red/node-red/commit/0aa6c49b5164f086e8ee1ab9fc9e7fa82cdcbc83
-        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
-        checked: 2026-11-28
+    tags: []
+    evidence: []
   - name: ntfy
     url: https://ntfy.sh
     repo: https://github.com/binwiederhier/ntfy
@@ -3513,12 +3493,8 @@ projects:
     url: https://github.com/omnivore-app/omnivore
     repo: https://github.com/omnivore-app/omnivore
     category: Bookmarks
-    tags: [ai-tooling]
-    evidence:
-      - tag: ai-tooling
-        url: https://github.com/omnivore-app/omnivore/commit/806c5dc8bf1895cc04ae5aacee8547dc6a0db1f5
-        note: "Merged commit with an AI trailer (Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com); 1 of the last 100 commits carry one"
-        checked: 2026-11-28
+    tags: []
+    evidence: []
   - name: Open Notebook
     url: https://www.open-notebook.ai
     repo: https://github.com/lfnovo/open-notebook
@@ -3925,12 +3901,8 @@ projects:
     url: https://restic.net
     repo: https://github.com/restic/restic
     category: Backup and storage
-    tags: [ai-tooling]
-    evidence:
-      - tag: ai-tooling
-        url: https://github.com/restic/restic/commit/bba1b6808237bd4c1f72cc02a341dc72926dda3e
-        note: "Merged commit with an AI trailer (Assisted-by: claude-sonnet-5-5 (via Claude Code)); 1 of the last 100 commits carry one"
-        checked: 2026-11-28
+    tags: []
+    evidence: []
   - name: RomM
     url: https://romm.app
     repo: https://github.com/rommapp/romm
@@ -4059,12 +4031,8 @@ projects:
     url: https://github.com/prometheus/snmp_exporter
     repo: https://github.com/prometheus/snmp_exporter
     category: Monitoring
-    tags: [ai-tooling]
-    evidence:
-      - tag: ai-tooling
-        url: https://github.com/prometheus/snmp_exporter/commit/07ac1ec09aedbbe377df0c2cafa36f3d5aca6362
-        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
-        checked: 2026-11-28
+    tags: []
+    evidence: []
   - name: Sonarr
     url: https://sonarr.tv
     repo: https://github.com/Sonarr/Sonarr
@@ -4649,12 +4617,8 @@ projects:
     url: https://github.com/bmax121/APatch
     repo: https://github.com/bmax121/APatch
     category: Android root tools
-    tags: [ai-tooling]
-    evidence:
-      - tag: ai-tooling
-        url: https://github.com/bmax121/APatch/commit/05984a675a5effb171e49fa028d049f3e1243a1c
-        note: "Merged commit with an AI trailer (Co-authored-by: Copilot Autofix powered by AI…); 1 of the last 100 commits carry one"
-        checked: 2026-11-28
+    tags: []
+    evidence: []
   - name: AuthPass
     url: https://authpass.app/
     repo: https://github.com/authpass/authpass
