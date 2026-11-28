@@ -30,7 +30,7 @@ Routine moderation can catch good-faith contributors by mistake. Review the cont
 
 ## How long does a hostile-maintainers flag stay active?
 
-Six months for two verified incidents, or twelve months for three or more in the documented pattern. Count from the latest verified incident. A flag can come off sooner when evidence shows the pattern or its connection to the project has ended. [Flag expiry rules](CONTRIBUTING.md#when-the-flag-expires)
+One year from the date the flag was added. If a new report comes in while the flag is active and another distinct incident is verified, the year restarts from the date the report was submitted. A flag can come off sooner when evidence shows the pattern or its connection to the project has ended. [Flag expiry rules](CONTRIBUTING.md#when-the-flag-expires)
 
 ## What's a vague AI policy?
 
