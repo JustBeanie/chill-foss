@@ -15,6 +15,7 @@ The catalog tracks these **stress flags**.
 - 🏛️ **State funded:** a government or state-backed body has funded the project. Public grants serve the funder’s policy goals and can shape which work a project prioritizes.
 - 😤 **Hostile maintainers:** a documented pattern of flaming contributors, or shutting them out arbitrarily, AI or not. It takes multiple incidents from multiple different people. Proof from the project's own spaces counts fully. Maintainers' personal social media counts, but for less, and is marked 📱.
 - 📢 **Politics in the repo:** a political message that has nothing to do with the software. On the project's own site or README it counts fully. In its community spaces (forum, official chat, official social accounts) it counts for less and is marked 💬, because what a project allows there says something too. Any cause, any side. I'm here for the code.
+- 🔁 **Readded:** the project returned after an approved removal request. The listing keeps this flag, and removal is available once.
 
 Private-sector and individual funding are informational because the terms and influence of those arrangements vary widely.
 
@@ -42,6 +43,7 @@ Found an inaccurate or outdated entry? See the [corrections policy](CONTRIBUTING
 | <img src="badges/state-funded.svg" alt="State funded" height="20"> | Receives grants from a government or state-backed body |
 | <img src="badges/political-statement.svg" alt="Political statement" height="20"> | The project's own site, README, or release notes carry a political message unrelated to the software |
 | <img src="badges/hostile-maintainers.svg" alt="Hostile maintainers" height="20"> | A documented pattern of hostility toward contributors in the project's own spaces, with at least 2 separate primary links |
+| <img src="badges/readded.svg" alt="Readded" height="20"> | Returned after an approved removal request. Counts toward High cortisol |
 | <img src="badges/low-cortisol.svg" alt="Low cortisol" height="20"> | Free and open source project with zero flags on record. Computed |
 | <img src="badges/high-cortisol.svg" alt="High cortisol" height="20"> | Two or more of the flags above. Computed, never set by hand |
 
@@ -184,6 +186,12 @@ The table names the public funders and links to the evidence. See [why state fun
 | [Tor Project](https://www.torproject.org) ([source](https://gitlab.torproject.org)) | Privacy | <img src="badges/state-funded.svg" alt="State funded" height="20"> | US Department of State (DRL); Open Technology Fund (US) | [1](https://www.torproject.org/about/sponsors/ "Tor's own sponsors page lists the US State Department (DRL) and the Open Technology Fund") |  | Help wanted |
 | [Tusky](https://codeberg.org/tusky/Tusky) ([source](https://codeberg.org/tusky/Tusky)) | Social media | <img src="badges/bans-ai.svg" alt="Bans AI contributions" height="20"> <img src="badges/state-funded.svg" alt="State funded" height="20"> <img src="badges/high-cortisol.svg" alt="High cortisol" height="20"> | NLnet / EU Next Generation Internet | [1](https://nlnet.nl/project/Tusky/ "NLnet grant 'Tusky', NGI0 Core Fund (EU NGI program), from 2024-12") |  | [Fedilab](https://fedilab.app) |
 | [uutils coreutils](https://uutils.org) ([source](https://github.com/uutils/coreutils)) | System tools | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> <img src="badges/state-funded.svg" alt="State funded" height="20"> | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/coreutils "Sovereign Tech Agency investment in uutils coreutils, EUR 99,060 (2023)") |  | Help wanted |
+
+## Readded projects
+
+These projects returned to the catalog after an approved removal request.
+
+_Nothing here. Mellow is pleased._
 
 ## Alternatives
 

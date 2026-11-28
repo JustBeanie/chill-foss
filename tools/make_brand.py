@@ -31,6 +31,7 @@ TAG_BADGES = {
     "state-funded": ("funding", "state", "#D9A441"),
     "political-statement": ("politics", "in repo", "#8E6C8A"),
     "hostile-maintainers": ("maintainers", "hostile", "#8B3A52"),
+    "readded": ("listing", "readded", "#A56565"),
     "high-cortisol": ("cortisol", "high", "#2B2B2B"),
     "funding-open": ("funding", "open", "#3E7F8C"),
     "funding-limited": ("funding", "limited", "#7A5C99"),

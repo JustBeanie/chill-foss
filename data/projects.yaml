@@ -9,11 +9,14 @@
 #     tags: [ai-features]                # see README "Tags"
 #     funder: Body name                  # required with state-funded, forbidden without
 #     note: Short factual note           # optional, shown in the funding table
+#     removal_request: https://github.com/JustBeanie/chill-foss/issues/123  # optional for renamed relisted projects
 #     evidence:                          # at least one per tag
 #       - tag: ai-features
 #         url: https://primary-source
 #         note: What the link shows, in one line
 #         checked: 2026-11-27
+# Append each approved removal here with `name`, `url`, optional `repo`, and `request` (the GitHub issue).
+removals: []
 projects:
   - name: Ollama
     url: https://ollama.com
