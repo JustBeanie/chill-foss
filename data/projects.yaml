@@ -304,6 +304,7 @@ projects:
     repo: https://github.com/AsahiLinux
     category: Operating systems
     tags: [bans-ai]
+    alternatives: [Omarchy]
     evidence:
       - tag: bans-ai
         url: https://asahilinux.org/llm-policy/
