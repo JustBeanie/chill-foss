@@ -4474,6 +4474,7 @@ projects:
     category: Social media
     tags: [state-funded, funding-open, ai-tooling]
     funder: "NLnet / EU Next Generation Internet"
+    alternatives: [Pixelix, Fedilab]
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Pixelfed/
