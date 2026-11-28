@@ -4012,7 +4012,7 @@ projects:
     repo: https://codeberg.org/ChiPass/ChiPass
     category: Passwords
     tags: [bans-ai]
-    alternatives: [KeePassXC, KeePassDX]
+    alternatives: [KeePassXC]
     evidence:
       - tag: bans-ai
         url: https://codeberg.org/ChiPass/ChiPass/src/branch/main/CONTRIBUTING.md
