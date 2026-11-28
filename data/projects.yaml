@@ -5564,5 +5564,9 @@ projects:
   - name: Timer Panel Card
     url: https://github.com/JustBeanie/timer-panel-card
     category: Home automation
-    tags: []
-    evidence: []
+    tags: [funding-open]
+    evidence:
+      - tag: funding-open
+        url: https://github.com/JustBeanie/timer-panel-card/blob/f04131a9e0984f67920776beeb82eb0d561a58a6/README.md
+        note: The project README links to its public Buy Me a Coffee page
+        checked: 2026-11-28
