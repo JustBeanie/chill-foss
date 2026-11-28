@@ -728,6 +728,7 @@ projects:
     category: Operating systems
     tags: [ai-tooling, state-funded]
     funder: Sovereign Tech Agency (Germany)
+    alternatives: [OpenBSD, MidnightBSD]
     evidence:
       - tag: ai-tooling
         url: https://github.com/freebsd/freebsd-src/commit/6495dafd58b94a44fc9bc966ef47d6bc6916f5b9
