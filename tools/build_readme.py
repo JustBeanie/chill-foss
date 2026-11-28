@@ -410,7 +410,20 @@ def render(projects: list[dict]) -> str:
     else:
         out.append(EMPTY)
     out.append("")
-    return "\n".join(out)
+    return order_sections("\n".join(out))
+
+
+# Warnings first (high cortisol leads), then the good stuff.
+SECTION_ORDER = ["High cortisol", "Bans AI contributions", "Vague AI rules", "Hostile maintainers",
+                 "Politics in the repo", "State funded", "Chill projects", "Welcomes AI"]
+
+
+def order_sections(text: str) -> str:
+    parts = re.split(r"(?m)^(?=## )", text)
+    head = parts[0] if not parts[0].startswith("## ") else ""
+    sections = {p.splitlines()[0][3:].strip(): p for p in parts if p.startswith("## ")}
+    ordered = [sections.pop(t) for t in SECTION_ORDER if t in sections] + list(sections.values())
+    return head + "".join(ordered)
 
 
 def main() -> int:
