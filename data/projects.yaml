@@ -4342,7 +4342,7 @@ projects:
     repo: https://github.com/ihateblueb/snowdrop
     category: Social media
     tags: [bans-ai]
-    alternatives: [IceCubesApp]
+    alternatives: [Fedilab, IceCubesApp]
     evidence:
       - tag: bans-ai
         url: https://github.com/ihateblueb/snowdrop/blob/master/CONTRIBUTING.md
