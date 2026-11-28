@@ -1,6 +1,10 @@
 <p align="center"><img src="brand/banner.svg" alt="chill-foss: FOSS that won't raise your cortisol" width="760"></p>
 
-<p align="center"><a href="CHILL.md"><img src="badges/low-cortisol.svg" alt="cortisol: low"></a></p>
+<p align="center">
+  <a href="CHILL.md"><img src="badges/low-cortisol.svg" alt="cortisol: low" height="20"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0-6B8F71" alt="License: CC0" height="20"></a>
+  <a href="https://www.buymeacoffee.com/JustBeanie"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-JustBeanie-FFDD00?logo=buymeacoffee" alt="Buy Me a Coffee" height="20"></a>
+</p>
 
 <p align="center"><em>"Just trying to write some code and keep my cortisol low." ☕</em><br>— Mellow, resident capybara</p>
 
@@ -1078,6 +1082,12 @@ Free and open source projects with **zero flags on record**. Projects with a neu
 ## Contributing
 
 Additions, corrections, and removals are welcome, and so are AI-assisted contributions. Bring sources, not stress. Every rule exists to keep things low-cortisol, and [CONTRIBUTING.md](CONTRIBUTING.md#why-the-rules-exist) explains why each one is there. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [FAQ](FAQ.md).
+
+## Keep Mellow caffeinated
+
+chill-foss is a side project, run for fun. If it saved you a stressful afternoon, a coffee keeps it going. ☕
+
+<a href="https://www.buymeacoffee.com/JustBeanie"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" width="180"></a>
 
 ## License
 
