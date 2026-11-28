@@ -22,7 +22,7 @@ Every rule here is for keeping cortisol low: for the people reading the list, fo
 | **Alternatives must be unflagged list entries** | Suggesting a replacement that has its own problems just moves the stress somewhere else. |
 | **Computed sections (Chill, High cortisol)** | Nobody hand-picks the winners and losers. The data decides, so the labels can't drift from the evidence. |
 | **Flags come off when the source changes** | Projects can change. Holding old evidence against them forever isn't chill. |
-| **One project per PR, nothing you can't explain** | Reviewers are people too. Small, clear PRs get merged fast. Mega-dumps get closed. |
+| **One project per PR, nothing you can't explain** | Review takes time, and we sometimes use AI agents that cost money to run. Keep PRs small and explain your changes. Bulk submissions may be closed. |
 | **AI-assisted contributions welcome** | We judge the work, not the tools. We'd be a strange list otherwise. |
 
 If a rule ever feels like it's raising cortisol instead of lowering it, open an issue. That's a bug in the rules.
