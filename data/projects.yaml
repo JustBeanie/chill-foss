@@ -107,12 +107,24 @@ projects:
     url: https://www.home-assistant.io
     repo: https://github.com/home-assistant/core
     category: Home automation
-    tags: [ai-features]
+    tags: [ai-features, ai-policy-permissive, ai-tooling, llm-friendly-docs]
     evidence:
       - tag: ai-features
         url: https://www.home-assistant.io/integrations/openai_conversation/
         note: LLM conversation agents and AI tasks for voice and automations
         checked: 2026-11-27
+      - tag: ai-policy-permissive
+        url: https://github.com/home-assistant/core/blob/dev/AI_POLICY.md
+        note: "Open Home Foundation AI policy: AI tools welcome as an aid; you must fully understand what you submit"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/home-assistant/core/commit/1c7496bfafedd14c551ae6816f3ae2a701817598
+        note: "Merged commit co-authored by Claude; 25 of the last 100 carry AI trailers"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/home-assistant/core/blob/dev/AGENTS.md
+        note: Ships AGENTS.md plus Claude and Gemini config
+        checked: 2026-11-28
   - name: Immich
     url: https://immich.app
     repo: https://github.com/immich-app/immich
@@ -987,4 +999,195 @@ projects:
       - tag: ai-policy-permissive
         url: https://github.com/LadybirdBrowser/ladybird/blob/master/Documentation/CodePolicy.md#on-usage-of-ai-and-llms
         note: "Code policy: AI assistance is usually fine if the output meets project standards and doesn't replace understanding"
+        checked: 2026-11-28
+  - name: Vim
+    url: https://www.vim.org
+    repo: https://github.com/vim/vim
+    category: Editors
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/vim/vim/blob/master/CONTRIBUTING.md
+        note: "Contributing: AI-assisted contributions accepted; you're responsible for them and must disclose AI use with an Assisted-by trailer"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/vim/vim/commit/6c201ec5d890c649ada74bd1c1975fdf65a54d7f
+        note: "Merged commit with an Assisted-by: Claude Code trailer; 69 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/vim/vim/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: GNU Emacs
+    url: https://www.gnu.org/software/emacs/
+    repo: https://git.savannah.gnu.org/cgit/emacs.git
+    category: Editors
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://github.com/emacs-mirror/emacs/blob/master/AGENTS.md
+        note: "The repo's AGENTS.md (added 2026-08-04) states there is a policy prohibiting LLM-generated contributions and tells agents not to generate code"
+        checked: 2026-11-28
+  - name: "Pop!_OS and COSMIC"
+    url: https://system76.com/pop/
+    repo: https://github.com/pop-os/cosmic-epoch
+    category: Desktop environments
+    tags: [ai-tooling, bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://github.com/pop-os/cosmic-epoch/blob/master/.github/PULL_REQUEST_TEMPLATE.md
+        note: "PR template requires confirming no LLM-generated content in code, comments, or descriptions"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/pop-os/cosmic-comp/commit/569cfa6442571c8d384a296a58f09b8956ad4616
+        note: Merged cosmic-comp commit co-authored by Claude
+        checked: 2026-11-28
+  - name: ESPHome
+    url: https://esphome.io
+    repo: https://github.com/esphome/esphome
+    category: Home automation
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/esphome/esphome/commit/738ccefc1c43ef8a7c3b3d3191378ddf57b92e18
+        note: Merged commit co-authored by Claude
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/esphome/esphome/blob/dev/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md and Copilot instructions"
+        checked: 2026-11-28
+  - name: Music Assistant
+    url: https://music-assistant.io
+    repo: https://github.com/music-assistant/server
+    category: Media server
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/music-assistant/.github/blob/main/AI_POLICY.md
+        note: "Open Home Foundation AI policy: AI tools supported; you must review and understand what you submit"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/music-assistant/server/commit/9488073a751593d31be1947982699a24ba4c58e8
+        note: Merged commit co-authored by Claude
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/music-assistant/server/blob/dev/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md and Copilot instructions"
+        checked: 2026-11-28
+  - name: HACS
+    url: https://hacs.xyz
+    repo: https://github.com/hacs/integration
+    category: Home automation
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/hacs/integration/commit/a15e87ec0d1c82e58f1ddbaf17669d3eaa261eb8
+        note: "Merged commit co-authored by Claude; 28 of the last 100 carry AI trailers"
+        checked: 2026-11-28
+  - name: Z-Wave JS
+    url: https://zwave-js.github.io/zwave-js/
+    repo: https://github.com/zwave-js/zwave-js
+    category: Home automation
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/zwave-js/zwave-js/blob/master/AI_POLICY.md
+        note: "AI policy: AI tools supported; unreviewed AI-generated content not accepted"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/zwave-js/zwave-js/commit/028ede211165c87a1804fec055560b803f51626a
+        note: Merged commit co-authored by Claude
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/zwave-js/zwave-js/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md and Copilot instructions"
+        checked: 2026-11-28
+  - name: zigpy
+    url: https://github.com/zigpy/zigpy
+    repo: https://github.com/zigpy/zigpy
+    category: Home automation
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/zigpy/zigpy/commit/c81f1581d8cdcf4022b849fecdb3e924369d0740
+        note: Merged commit co-authored by GitHub Copilot
+        checked: 2026-11-28
+  - name: matter.js
+    url: https://github.com/matter-js/matter.js
+    repo: https://github.com/matter-js/matter.js
+    category: Home automation
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/matter-js/matter.js/blob/main/AI_POLICY.md
+        note: "Open Home Foundation AI policy: AI tools supported with personal review and understanding"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/matter-js/matter.js/commit/db91886cbe742f28d2d6ae513dfc33988436bf02
+        note: "Merged commit co-authored by Claude; 68 of the last 100 carry AI trailers"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/matter-js/matter.js/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md and Copilot instructions"
+        checked: 2026-11-28
+  - name: Piper
+    url: https://github.com/OHF-Voice/piper1-gpl
+    repo: https://github.com/OHF-Voice/piper1-gpl
+    category: Home automation
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/OHF-Voice/piper1-gpl/commit/badc92002421986fcb0aa34e34fc4d5cc4e8c601
+        note: "Merged commit co-authored by Claude; 31 of the last 100 carry AI trailers"
+        checked: 2026-11-28
+  - name: Oh My Zsh
+    url: https://ohmyz.sh
+    repo: https://github.com/ohmyzsh/ohmyzsh
+    category: Developer tools
+    tags: [ai-policy-permissive, ai-tooling]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/ohmyzsh/ohmyzsh/blob/master/CONTRIBUTING.md#a-note-on-ai-assisted-contributions
+        note: "Contributing: AI tools welcome ('we use these tools ourselves'); mention meaningful AI use in the PR"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/ohmyzsh/ohmyzsh/commit/535aaaf9246b26b59f8ca554113a4ba217449047
+        note: Merged commit co-authored by Claude
+        checked: 2026-11-28
+  - name: RustDesk
+    url: https://rustdesk.com
+    repo: https://github.com/rustdesk/rustdesk
+    category: Remote desktop
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/rustdesk/rustdesk/commit/a0c0963c483fc8f1aeed4547787d1673adcb583c
+        note: "Merged commit co-authored by Claude; 28 of the last 100 carry AI trailers"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/rustdesk/rustdesk/blob/master/AGENTS.md
+        note: Ships AGENTS.md and GEMINI.md
+        checked: 2026-11-28
+  - name: Librecast
+    url: https://librecast.net
+    repo: https://codeberg.org/librecast/librecast
+    category: Networking
+    tags: [state-funded]
+    funder: NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/LibrecastLive/
+        note: "NLnet grant 'Librecast Live', NGI0 Discovery Fund (EU NGI programme), 2019-10 to 2022-10"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/LibreCastLiveStudio/
+        note: "NLnet grant 'Librecast', NGI Assure Fund, 2021-12 to 2024-08"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/Librecast-OverlayMulticast/
+        note: "NLnet grant 'Librecast Overlay Multicast', NGI0 Core Fund, from 2024-04"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/Librecast-Studio/
+        note: "NLnet grant 'Librecast Studio', NGI0 Commons Fund, from 2025-06"
         checked: 2026-11-28
