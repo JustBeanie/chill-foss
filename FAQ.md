@@ -54,7 +54,7 @@ Name the project and the claim you want us to check. Send a primary source if yo
 
 **To remove a flag**, open a PR linking to the primary source that shows the flag no longer applies, or report it through the corrections policy. [Removing a flag](CONTRIBUTING.md#removing-a-flag)
 
-**To remove the listing**, a project maintainer can submit a removal request when the listing has zero flags. An AI-neutral project qualifies. [Project removal request form](https://github.com/JustBeanie/chill-foss/issues/new?template=project-removal.yml)
+**To remove the listing**, a project maintainer can submit a removal request when the listing has zero flags. An AI-neutral project qualifies. A removed project may be listed again later under the usual listing criteria. [Project removal request form](https://github.com/JustBeanie/chill-foss/issues/new?template=project-removal.yml)
 
 ## Can I use AI to contribute?
 

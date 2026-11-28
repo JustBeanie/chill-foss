@@ -204,6 +204,8 @@ We remove a listing only when a maintainer of the listed project requests remova
 
 If the request identifies an inaccurate flag, apply the corrections policy before checking whether the project meets the removal threshold.
 
+A removed project may be listed again later under the usual criteria. [Listing criteria](FAQ.md#what-gets-listed)
+
 ## Tone
 
 State what the source says and nothing else. No mockery, no adjectives, no calls to pile on. Please don't use this list to harass projects or their maintainers. Doing so breaks the [Code of Conduct](CODE_OF_CONDUCT.md) and undermines the list.
