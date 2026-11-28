@@ -1068,12 +1068,12 @@ projects:
     url: https://libreboot.org
     repo: https://codeberg.org/libreboot/lbmk
     category: Firmware
-    tags: [bans-ai]
+    tags: [vague-ai-policy]
     evidence:
-      - tag: bans-ai
+      - tag: vague-ai-policy
         url: https://libreboot.org/news/clankers.html
-        note: "AI Slop Reduction Policy (2026-11-20, extended 2026-11-26): Libreboot is against AI; its build system contains no AI code and will not"
-        checked: 2026-11-28
+        note: "The policy says ‘When I see AI slop, I’m probably going to reject it’ and leaves ‘AI slop’ undefined as a criterion for accepting work."
+        checked: 2026-11-27
   - name: Krita
     url: https://krita.org
     repo: https://invent.kde.org/graphics/krita

@@ -141,6 +141,12 @@ A strict policy is fine when its criteria are concrete. "No unnecessary code", "
 
 Quote the vague clause in the evidence note. The flag comes off when the policy replaces the catch-all with concrete criteria.
 
+### How we interpret "slop"
+
+People use “slop” to describe poor quality, hard-to-review work, or perceived low effort. Those are separate judgments. A contribution can take substantial effort and still have bugs or be hard to review.
+
+Treat “AI slop” as a vague AI rule when the written policy uses it as a reason to reject contributions and leaves it undefined. Apply the same test to “low-effort AI submissions.” If the policy provides checkable criteria, such as calls to nonexistent APIs or missing required reproduction steps, assess those criteria. When “slop” appears in a title or commentary, look for the rule that actually governs submissions.
+
 ## Funding labels
 
 Funding gets up to three labels, and they can be combined:
