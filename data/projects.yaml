@@ -4686,3 +4686,13 @@ projects:
         url: https://newpipe-ev.de/donate/
         note: "NewPipe e.V. accepts public donations that fund development"
         checked: 2026-11-27
+  - name: Drawpile
+    url: https://drawpile.net/
+    repo: https://github.com/drawpile/Drawpile
+    category: Graphics and design
+    tags: [funding-open]
+    evidence:
+      - tag: funding-open
+        url: https://drawpile.net/about/
+        note: "Drawpile invites public donations to support development and servers"
+        checked: 2026-11-27
