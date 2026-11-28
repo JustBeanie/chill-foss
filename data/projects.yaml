@@ -875,6 +875,7 @@ projects:
     category: Social media
     tags: [state-funded, ai-policy-permissive]
     funder: "NLnet / EU Next Generation Internet; Sovereign Tech Agency (Germany)"
+    alternatives: [Fedilab]
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Mastodon/
