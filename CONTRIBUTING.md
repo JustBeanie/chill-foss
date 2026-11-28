@@ -186,7 +186,7 @@ Use the flag for a documented **pattern** of maintainer conduct that harms contr
 - **Hostility:** insults, public shaming or "denouncing" of contributors, abusive replies to good-faith issues and PRs.
 - **Arbitrary action:** closing, rejecting, banning, or deleting good-faith contributions with no reason given, or for reasons the project's own rules don't contain.
 - **Disruptive conduct:** spamming project spaces or breaking written project rules in ways that affect contributors.
-- **Illegal conduct.** Cite a public final court judgment or enforcement finding that establishes the conduct. Verify that the finding concerns a maintainer of the listed project. Allegations and pending cases are insufficient evidence. Apply the [relevance standard](#relevance-of-off-project-conduct) to off-project conduct.
+- **Illegal conduct.** Cite a public final court judgment or enforcement finding that establishes the conduct. Verify that the finding concerns a maintainer of the listed project. **Allegations and pending cases are insufficient evidence.** Apply the [relevance standard](#relevance-of-off-project-conduct) to off-project conduct.
 
 A curt "no", a rejected PR with a reason, a strict policy, or discretion used against spam is not hostility. Look for a pattern when reviewing reports about project interactions.
 
