@@ -408,6 +408,7 @@ projects:
     category: App stores
     tags: [state-funded]
     funder: Open Technology Fund (US); NLnet / EU Next Generation Internet
+    alternatives: [Droid-ify]
     evidence:
       - tag: state-funded
         url: https://www.opentech.fund/projects-we-support/supported-projects/f-droid-sustainability/
