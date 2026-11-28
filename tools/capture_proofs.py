@@ -76,7 +76,21 @@ def fetch(url: str) -> tuple[int, bytes]:
         return 0, b""
 
 
+def pdf_text(body: bytes) -> str:
+    """Extract text from a PDF with pdftotext (poppler); empty if it isn't installed."""
+    exe = shutil.which("pdftotext")
+    if not exe:
+        return ""
+    with tempfile.TemporaryDirectory() as d:
+        src = Path(d) / "source.pdf"
+        src.write_bytes(body)
+        r = subprocess.run([exe, "-layout", "-enc", "UTF-8", str(src), "-"], capture_output=True, timeout=120)
+        return r.stdout.decode("utf-8", "ignore") if r.returncode == 0 else ""
+
+
 def to_text(body: bytes) -> str:
+    if body[:5] == b"%PDF-":
+        return re.sub(r"[ \t]+", " ", pdf_text(body))
     t = body.decode("utf-8", "ignore")
     if "<html" in t[:2000].lower() or "<!doctype" in t[:200].lower():
         t = re.sub(r"(?is)<(script|style|nav|header|footer)[^>]*>.*?</\1>", " ", t)
@@ -164,7 +178,9 @@ blockquote{{margin:0;padding:14px 18px;background:#FFF6C9;border-left:6px solid 
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as f:
         f.write(page)
     try:
-        return shot(Path(f.name).as_uri(), out, height=520)
+        # roughly 70 characters per wrapped line at 1280px; leave room for the header and footer
+        lines = sum(max(1, -(-len(l) // 70)) for l in quote.splitlines()) or 1
+        return shot(Path(f.name).as_uri(), out, height=min(2400, 300 + 38 * lines))
     finally:
         Path(f.name).unlink(missing_ok=True)
 
@@ -195,9 +211,22 @@ def main() -> int:
     ap.add_argument("--no-wayback", action="store_true")
     ap.add_argument("--no-screens", action="store_true")
     ap.add_argument("--name")
+    ap.add_argument("--cards-only", action="store_true",
+                    help="re-render card.png for existing captures from their saved excerpt and metadata")
     ap.add_argument("--apply", action="store_true",
                     help="only record archive:/proof: from existing captures into data/projects.yaml")
     a = ap.parse_args()
+
+    if a.cards_only:
+        n_cards = 0
+        for meta_path in sorted((a.proofs / "proofs").glob("*/*/meta.json")):
+            m = json.loads(meta_path.read_text(encoding="utf-8"))
+            ex = (meta_path.parent / "excerpt.md").read_text(encoding="utf-8")
+            quote = "\n".join(l[2:] for l in ex.splitlines() if l.startswith("> "))
+            if card(m["project"], m["tag"], m["url"], quote, m["fetched_utc"], m["sha256"], meta_path.parent / "card.png"):
+                n_cards += 1
+        print(f"re-rendered {n_cards} cards")
+        return 0
 
     if a.apply:
         text = DATA.read_text(encoding="utf-8")
@@ -236,7 +265,8 @@ def main() -> int:
         fetched = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
         status, body = fetch(raw_url(e["url"]))
         digest = hashlib.sha256(body).hexdigest()
-        raw_quote = excerpt(to_text(body), e["note"], e["tag"]) if body else e["note"]
+        text = to_text(body) if body else ""
+        raw_quote = excerpt(text, e["note"], e["tag"]) if text.strip() else e["note"]
         quote = redact(raw_quote)
         personal = quote != raw_quote  # the passage itself shows someone's contact details
         archive = None if a.no_wayback else wayback(e["url"])
