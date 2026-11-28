@@ -46,7 +46,7 @@ Who pays for development shapes priorities. Say who funds the project, and on wh
 
 The Code of Conduct covers behavior in project spaces: be civil, stay on topic, no harassment. It's not a statement of beliefs, and it doesn't police what people do elsewhere.
 
-**In practice:** a short Code of Conduct about behavior, with a real way to report problems. The [chill-foss Code of Conduct](CODE_OF_CONDUCT.md) is a drop-in: be friendly, talk about the work not the person, no harassment or spam, outside causes stay outside, and everyone is judged only by how they act in the project. Apply it to conduct, never to anyone's identity or opinions.
+**In practice:** a short Code of Conduct about behavior, with a real way to report problems. The [chill-foss Code of Conduct](CODE_OF_CONDUCT.md) is a drop-in: be friendly, talk about the work not the person, no harassment or spam, outside causes stay outside, and everyone is judged only by how they act in the project. No doxxing, and no deplatforming: nobody gets banned for their views or for what they do elsewhere. Apply it to conduct, never to anyone's identity or opinions.
 
 ### 5. Answer people
 
@@ -76,7 +76,7 @@ Unwritten rules cause the most stress, because nobody knows which ones apply unt
 
 ## Self-check
 
-Score one point for each line that's true. **10 or more is low cortisol.**
+Score one point for each line that's true. **11 or more is low cortisol.**
 
 - [ ] The contribution policy accepts AI-assisted work, with disclosure optional or lightly encouraged
 - [ ] Contributions are reviewed on quality, with no tool-based gatekeeping
@@ -87,6 +87,7 @@ Score one point for each line that's true. **10 or more is low cortisol.**
 - [ ] Funding sources are listed in one public place
 - [ ] Funders have no control over the roadmap, and the docs say so
 - [ ] The Code of Conduct covers behavior in project spaces only, and it lists a real contact
+- [ ] Nobody is banned for their views or off-project activity, and doxxing or deplatforming campaigns aren't tolerated
 - [ ] New issues and PRs get a first response within a week
 - [ ] `CONTRIBUTING.md` gets a newcomer to passing tests quickly
 - [ ] There's a release in the last 6 months, or a stated reason why not
