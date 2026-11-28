@@ -4761,3 +4761,13 @@ projects:
         url: https://github.com/eddyizm/tempus/commit/b538c2c4738eafbd5c6886661270841494bb1ae2
         note: "A starred-track sync and download fix credits Claude as a co-author"
         checked: 2026-11-27
+  - name: Flare
+    url: https://flareapp.moe/
+    repo: https://github.com/flaresocialapp/Flare
+    category: Social media
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/flaresocialapp/Flare#features
+        note: "Flare documents an optional in-app AI agent that can summarize posts and answer questions"
+        checked: 2026-11-27
