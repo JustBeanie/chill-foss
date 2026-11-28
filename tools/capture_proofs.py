@@ -8,9 +8,11 @@ data/projects.yaml.
 
 usage:
     python tools/capture_proofs.py --proofs ../chill-foss-proofs [--flags-only] [--limit N]
-                                   [--no-wayback] [--no-screens] [--name PROJECT]
+                                   [--no-wayback] [--no-screens] [--page-screens] [--name PROJECT]
 
-Needs Microsoft Edge or Chrome for screenshots (headless). Re-running skips captured items.
+Needs Microsoft Edge or Chrome for screenshots (headless). Evidence cards are
+captured by default. Review every optional page screenshot for contact details
+and unrelated material before publishing it. Re-running skips captured items.
 """
 from __future__ import annotations
 
@@ -209,7 +211,10 @@ def main() -> int:
     ap.add_argument("--flags-only", action="store_true")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--no-wayback", action="store_true")
-    ap.add_argument("--no-screens", action="store_true")
+    screens = ap.add_mutually_exclusive_group()
+    screens.add_argument("--no-screens", action="store_true")
+    screens.add_argument("--page-screens", action="store_true",
+                         help="also capture page screenshots for manual review before publishing")
     ap.add_argument("--name")
     ap.add_argument("--cards-only", action="store_true",
                     help="re-render card.png for existing captures from their saved excerpt and metadata")
@@ -261,18 +266,24 @@ def main() -> int:
         meta_path = folder / "meta.json"
         if meta_path.exists() and json.loads(meta_path.read_text(encoding="utf-8")).get("url") == e["url"]:
             continue
-        folder.mkdir(parents=True, exist_ok=True)
         fetched = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
         status, body = fetch(raw_url(e["url"]))
-        digest = hashlib.sha256(body).hexdigest()
         text = to_text(body) if body else ""
-        raw_quote = excerpt(text, e["note"], e["tag"]) if text.strip() else e["note"]
+        if not 200 <= status < 300 or not text.strip():
+            print(f"Could not capture {name} ({e['tag']}): HTTP {status}", file=sys.stderr)
+            continue
+        folder.mkdir(parents=True, exist_ok=True)
+        digest = hashlib.sha256(body).hexdigest()
+        raw_quote = excerpt(text, e["note"], e["tag"])
         quote = redact(raw_quote)
-        personal = quote != raw_quote  # the passage itself shows someone's contact details
+        note = redact(e["note"])
+        personal = quote != raw_quote or note != e["note"]
         archive = None if a.no_wayback else wayback(e["url"])
         shots = []
+        page_path = folder / "page.png"
+        page_path.unlink(missing_ok=True)
         if not a.no_screens:
-            if not personal and shot(e["url"], folder / "page.png"):
+            if a.page_screens and not personal and shot(e["url"], page_path):
                 shots.append("page.png")
             if card(name, e["tag"], e["url"], quote, fetched, digest, folder / "card.png"):
                 shots.append("card.png")
@@ -283,7 +294,7 @@ def main() -> int:
         meta_path.write_text(json.dumps({
             "project": name, "tag": e["tag"], "url": e["url"], "fetched_from": raw_url(e["url"]),
             "http_status": status, "fetched_utc": fetched, "sha256": digest, "bytes": len(body),
-            "wayback": archive, "screenshots": shots, "note": e["note"],
+            "wayback": archive, "screenshots": shots, "note": note,
             "redacted": "personal contact details removed; page screenshot skipped" if personal else None}, indent=2), encoding="utf-8", newline="\n")
         done += 1
         print(f"[{done}] {name} {e['tag']}-{n} http={status} wayback={'yes' if archive else 'no'} shots={len(shots)}", flush=True)

@@ -128,7 +128,7 @@ The README marks community links with 💬, social links with 📱, and official
 
 ### Archive your proof
 
-Add `archive:` with a [Wayback Machine](https://web.archive.org/save) or archive.ph snapshot URL taken when you checked the page. It's **required** for `political-statement` and `hostile-maintainers`, since those pages are the likeliest to be edited or deleted, and recommended for everything else. CI rejects a flag that's missing one.
+Add `archive:` with a [Wayback Machine](https://web.archive.org/save) or archive.ph snapshot URL taken when you checked the page. It's **required** for `political-statement`, `hostile-maintainers`, and `funding-influenced`, and recommended for everything else. CI rejects a flag that's missing one.
 
 Not acceptable as evidence:
 
@@ -142,7 +142,7 @@ Each evidence item has a `checked:` date. Set it to the day you opened the link 
 
 ## What `bans-ai` means
 
-Use the flag only when a written policy **rejects AI-assisted contributions outright**. Requiring disclosure, limiting AI use to some areas, or banning low-effort AI bug reports is not a ban. Those projects may well belong in the main list instead.
+Use the flag when a written policy **broadly rejects contributions that contain generative AI output**. State what the policy covers and note narrow exceptions, such as translating human-written comments or sharing minimized test cases. A disclosure requirement, a limit on where AI can be used, general opposition to AI, or a rule against low-effort reports is insufficient.
 
 ## What `vague-ai-policy` means
 
