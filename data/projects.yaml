@@ -4562,3 +4562,18 @@ projects:
         url: https://github.com/flarum/ai
         note: "Flarum publishes the source for its first-party AI extension"
         checked: 2026-11-27
+  - name: Castopod
+    url: "https://castopod.org"
+    repo: "https://code.castopod.org/adaures/castopod"
+    category: Photos and media
+    tags: [state-funded, funding-open]
+    funder: "NLnet / EU Next Generation Internet"
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/Castopod/
+        note: "EU-backed NGI0 Discovery grant for Castopod"
+        checked: 2026-11-27
+      - tag: funding-open
+        url: https://opencollective.com/castopod
+        note: "Open Collective offers public one-time or recurring contributions"
+        checked: 2026-11-27
