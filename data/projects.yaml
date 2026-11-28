@@ -4287,6 +4287,7 @@ projects:
     repo: https://codeberg.org/rimu/pyfedi
     category: Social media
     tags: [bans-ai]
+    alternatives: [Voyager]
     evidence:
       - tag: bans-ai
         url: https://codeberg.org/rimu/pyfedi/src/branch/main/docs/project_management/contributing.md#ai-policy
