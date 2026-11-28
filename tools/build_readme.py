@@ -40,6 +40,7 @@ EVIDENCE_KEYS = {"tag", "url", "note", "checked"}
 URL_RE = re.compile(r"^https?://\S+$")
 
 
+EMPTY = "_Nothing here. Mellow is pleased._"
 HIGH_CORTISOL = "high-cortisol"  # computed, never written in the data
 HIGH_CORTISOL_MIN = 2
 
@@ -191,7 +192,7 @@ def render(projects: list[dict]) -> str:
             tags = [t for t in p["tags"] if t in POSITIVE]
             out.append(f"| {name_cell(p)} | {cell(p['category'])} | {' '.join(badge(t) for t in tags)} |")
     else:
-        out.append("_Nothing listed yet._")
+        out.append("_Nothing listed yet. Mellow is waiting patiently._")
     out.append("")
 
     stressed = sorted(
@@ -210,13 +211,13 @@ def render(projects: list[dict]) -> str:
                 f"| {name_cell(p)} | {cell(p['category'])} | {flag_badges(p)} | {alt_cell(p, by_name)} |"
             )
     else:
-        out.append("_Nothing listed yet._")
+        out.append(EMPTY)
     out.append("")
 
     welcome = [p for p in projects if set(p["tags"]) & POSITIVE.keys()]
     out.append("## Welcomes AI\n")
     if not welcome:
-        out.append("_Nothing listed yet._\n")
+        out.append("_Nothing listed yet. Mellow is waiting patiently._\n")
     for category in sorted({p["category"] for p in welcome}, key=str.casefold):
         out.append(f"### {category}\n")
         out.append("| Project | Tags | Evidence | Flags |")
@@ -245,7 +246,7 @@ def render(projects: list[dict]) -> str:
                 f"| {alt_cell(p, by_name)} |"
             )
     else:
-        out.append("_Nothing listed yet._")
+        out.append(EMPTY)
     out.append("")
 
     funded = sorted((p for p in projects if "state-funded" in p["tags"]), key=key)
@@ -264,7 +265,7 @@ def render(projects: list[dict]) -> str:
                 f"| {alt_cell(p, by_name)} |"
             )
     else:
-        out.append("_Nothing listed yet._")
+        out.append(EMPTY)
     out.append("")
 
     hostile = sorted((p for p in projects if "hostile-maintainers" in p["tags"]), key=key)
@@ -284,7 +285,7 @@ def render(projects: list[dict]) -> str:
                 f"| {evidence_links(p, {'hostile-maintainers'})} | {alt_cell(p, by_name)} |"
             )
     else:
-        out.append("_Nothing listed yet._")
+        out.append(EMPTY)
     out.append("")
 
     political = sorted((p for p in projects if "political-statement" in p["tags"]), key=key)
@@ -304,7 +305,7 @@ def render(projects: list[dict]) -> str:
                 f"| {evidence_links(p, {'political-statement'})} | {alt_cell(p, by_name)} |"
             )
     else:
-        out.append("_Nothing listed yet._")
+        out.append(EMPTY)
     out.append("")
     return "\n".join(out)
 

@@ -154,4 +154,4 @@ Listed in chill-foss? There's [`badges/chill-listed.svg`](badges/chill-listed.sv
 
 ## Why this exists
 
-[chill-foss](README.md) catalogs projects that welcome AI and stay low-stress. This standard is the other half: if you want your project on the chill list, or you just want a project people enjoy working on, this is the playbook. Stay chill.
+[chill-foss](README.md) catalogs projects that welcome AI and stay low-stress. This standard is the other half: if you want your project on the chill list, or you just want a project people enjoy working on, this is the playbook. Stay chill. Mellow believes in you.

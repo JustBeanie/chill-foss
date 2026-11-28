@@ -28,6 +28,10 @@ A documented pattern of maintainers, acting for the project, treating contributo
 
 Chill projects welcome AI and have no flags on record. High cortisol is the opposite end: two or more flags. Both are computed from the data, so they can't drift out of sync with the evidence.
 
+## Who's the capybara?
+
+That's **Mellow**, the resident capybara. Mellow sits in warm water, keeps PRs small, and has never once been stressed by a mailing-list thread. See [brand/BRAND.md](brand/BRAND.md).
+
 ## Does a project need to agree to be listed?
 
 No. Everything here comes from public, primary sources. If a project thinks an entry is wrong, open an issue or a PR with a better source and we'll fix it.

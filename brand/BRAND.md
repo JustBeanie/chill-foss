@@ -1,12 +1,20 @@
 # chill-foss brand
 
-The mascot is a capybara: the internet's most famously relaxed animal, half in the water, eyes closed, with a small leaf sprouting on its head. Nothing about it should look stressed.
+The mascot is **Mellow**, a capybara: the internet's most famously relaxed animal. Mellow sits half in the water, eyes closed, with a small leaf sprouting on its head. Nothing about Mellow should ever look stressed.
+
+## Mellow
+
+- **Personality:** unbothered, kind, dry sense of humour. Never mocks people, only sighs at drama.
+- **Says things like:** "Small PRs, please." "Bring sources, not stress." "Nothing here. Mellow is pleased."
+- **Never:** angry, shouting, holding a sign, or wearing anything political. Mellow has no opinions on anything except baths and diff size.
+- **Pronouns:** it/its, or just "Mellow".
 
 ## Files
 
 | File | Use |
 |---|---|
-| `brand/logo.svg` | The capybara mark. Hand-drawn; edit this file directly |
+| `brand/logo.svg` | Mellow, the logo mark. Hand-drawn; edit this file directly |
+| `brand/logo-512.png` | Mellow as a 512px PNG for avatars and social previews |
 | `brand/banner.svg` | README header. Generated |
 | `badges/*.svg` | Tag badges and adopter badges. Generated |
 

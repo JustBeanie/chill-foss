@@ -1,6 +1,6 @@
 <p align="center"><img src="brand/banner.svg" alt="chill-foss: FOSS that won't raise your cortisol" width="760"></p>
 
-<p align="center"><em>Just trying to write some code and keep my cortisol low.</em></p>
+<p align="center"><em>"Just trying to write some code and keep my cortisol low."</em><br>— Mellow, resident capybara</p>
 
 Hi. I like free software. I like tools that work. I'd like to send a patch without first reading a 4,000-word manifesto about how I wrote it.
 
@@ -70,7 +70,7 @@ Low cortisol, high vibes. These projects welcome AI and have **no flags on recor
 
 Projects with 2 or more different stress flags. Approach with a cup of chamomile. Computed from the flags below, never set by hand.
 
-_Nothing listed yet._
+_Nothing here. Mellow is pleased._
 
 ## Welcomes AI
 
@@ -197,13 +197,13 @@ Who pays for a project is public record and worth knowing. This section records 
 
 Nothing spikes cortisol like getting flamed for a good-faith PR. These projects have a documented pattern of hostility toward contributors in their own spaces, backed by at least 2 separate primary links. Personal social media never counts. See the [FAQ](FAQ.md#what-counts-as-hostile-maintainers).
 
-_Nothing listed yet._
+_Nothing here. Mellow is pleased._
 
 ## Politics in the repo
 
 I came for the software, not a lecture. These projects carry a political message unrelated to the software on their own site, README, or release notes, whatever the cause. A standard Code of Conduct doesn't count, and neither do contributors' personal accounts. See the [FAQ](FAQ.md#why-flag-political-statements).
 
-_Nothing listed yet._
+_Nothing here. Mellow is pleased._
 
 <!-- END LIST -->
 
