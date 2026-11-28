@@ -56,7 +56,7 @@ WEIGHTS = {
 DEFAULT_WEIGHT = ({"project": 1}, 1)
 ENTRY_KEYS = {"name", "url", "repo", "category", "tags", "evidence", "funder", "note", "alternatives"}
 EVIDENCE_KEYS = {"tag", "url", "note", "checked"}
-EVIDENCE_OPTIONAL = {"source", "archive", "reporter"}
+EVIDENCE_OPTIONAL = {"source", "archive", "reporter", "proof"}
 # Tags that need independent corroboration: every item names a reporter (the forge handle of the
 # person affected or who witnessed it), and the tag needs this many different reporters.
 REPORTERS_MIN = {"hostile-maintainers": 2}
@@ -232,6 +232,8 @@ def evidence_links(p: dict, tags: set[str]) -> str:
         link = f"[{SOURCES[src]}{n}]({e['url']} \"{title}\")"
         if e.get("archive"):
             link += f"<sup>[🗄]({e['archive']} \"Archived copy\")</sup>"
+        if e.get("proof"):
+            link += f"<sup>[📸]({e['proof']} \"Saved excerpt and screenshots\")</sup>"
         links.append(link)
     return " ".join(links)
 

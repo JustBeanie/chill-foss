@@ -2161,7 +2161,7 @@ projects:
     evidence:
       - tag: bans-ai
         url: https://github.com/healthchecks/healthchecks/blob/master/CONTRIBUTING.md
-        note: "CONTRIBUTING.md: I do not accept content generated or touched up by AI tools. Do not"
+        note: "Contributing: content generated or touched up by AI tools is not accepted"
         checked: 2026-11-28
   - name: hermes-agent
     url: https://hermes-agent.nousresearch.com
@@ -3675,7 +3675,7 @@ projects:
     evidence:
       - tag: bans-ai
         url: https://github.com/bcpierce00/unison/blob/master/CONTRIBUTING.md
-        note: "CONTRIBUTING.md: LLM usage"
+        note: "Contributing: LLM-generated code is not acceptable for submission (treated as a derived work of training data); LLM text not allowed anywhere in the project"
         checked: 2026-11-28
   - name: unleash
     url: https://www.getunleash.io
@@ -4240,8 +4240,10 @@ projects:
     evidence:
       - tag: bans-ai
         url: https://github.com/OpenRC/openrc/blob/master/README.md
-        note: "README.md: No LLM contributions policy"
+        note: "README: use of generative AI/LLMs is strictly forbidden for all contributions (rationale: Gentoo's AI policy)"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128034907/https://github.com/OpenRC/openrc/blob/master/README.md
+        proof: https://git.beanie.zip/JustBeanie/chill-foss-proofs/src/branch/main/proofs/openrc/bans-ai-1
   - name: PieFed
     url: https://codeberg.org/rimu/pyfedi
     repo: https://codeberg.org/rimu/pyfedi
@@ -4391,7 +4393,7 @@ projects:
     evidence:
       - tag: bans-ai
         url: https://codeberg.org/wafrn/wafrn/src/branch/main/CONTRIBUTING.md
-        note: "CONTRIBUTING.md: This includes, but isn't limited to GitHub Copilot, Zed AI, Cursor.dev's AI features and other \"Coding Assistants\", as well as full-on code…"
+        note: "AI contributions policy: no contributions with LLMs or image diffusion models involved in any step, including coding assistants"
         checked: 2026-11-28
   - name: Lemmy
     url: https://join-lemmy.org
