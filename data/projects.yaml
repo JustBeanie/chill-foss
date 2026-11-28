@@ -4696,3 +4696,21 @@ projects:
         url: https://drawpile.net/about/
         note: "Drawpile invites public donations to support development and servers"
         checked: 2026-11-27
+  - name: Acode
+    url: https://acode.app/
+    repo: https://github.com/Acode-Foundation/Acode
+    category: Editors
+    tags: [llm-friendly-docs, ai-tooling, ai-features]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/Acode-Foundation/Acode/blob/main/AGENTS.md
+        note: "Acode publishes AGENTS.md with build and test guidance"
+        checked: 2026-11-27
+      - tag: ai-tooling
+        url: https://github.com/Acode-Foundation/Acode/commit/e8180bf9e4738eb4661b91890a877bb7db4db805
+        note: "The commit moving Acode to its native runtime credits Claude as a co-author"
+        checked: 2026-11-27
+      - tag: ai-features
+        url: https://github.com/Acode-Foundation/acode-ai-agent
+        note: "Acode publishes an optional first-party AI coding agent plugin"
+        checked: 2026-11-27
