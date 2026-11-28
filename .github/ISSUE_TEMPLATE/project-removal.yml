@@ -1,0 +1,40 @@
+name: Project removal request
+description: Request removal of a project you maintain when its listing meets the Chill threshold.
+title: "Removal request: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A project maintainer can request removal when the listing has **zero flags**. An AI-neutral project qualifies. Maintainers review any disputed flags before checking eligibility.
+        See the [removal policy](https://github.com/JustBeanie/chill-foss/blob/main/CONTRIBUTING.md#removing-a-project).
+  - type: input
+    id: project
+    attributes:
+      label: Project name
+      description: Use the name shown in the catalog.
+    validations:
+      required: true
+  - type: input
+    id: project-url
+    attributes:
+      label: Project URL
+      description: Link to the project's official site or repository.
+    validations:
+      required: true
+  - type: input
+    id: maintainer-reference
+    attributes:
+      label: Public maintainer reference
+      description: If available, link to a public page that shows your maintainer role.
+  - type: textarea
+    id: context
+    attributes:
+      label: Related correction or context
+      description: If you dispute a flag, point to the evidence or link to a related correction issue.
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Maintainer confirmation
+      options:
+        - label: I maintain this project and request removal of its listing.
+          required: true

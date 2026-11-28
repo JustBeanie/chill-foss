@@ -35,7 +35,7 @@ Keep it chill for the reviewer: one project per PR, no bulk dumps of dozens of e
 
 ## Where to contribute
 
-Browse the catalog and source files in the [GitHub mirror](https://github.com/JustBeanie/chill-foss). Maintainers handle issues and pull requests in the canonical Forgejo repository.
+Use [GitHub Issues](https://github.com/JustBeanie/chill-foss/issues/new/choose) for catalog corrections and removal requests. Maintainers apply changes in the canonical repository.
 
 ## How to add or change an entry
 
@@ -49,11 +49,13 @@ Browse the catalog and source files in the [GitHub mirror](https://github.com/Ju
 
 CI runs the same validation. A PR with a stale README or a missing evidence link will fail.
 
+For an entry without tags, link to the project's free or open source license in the pull request.
+
 ## Corrections policy
 
 ### Report an error
 
-Anyone can report an inaccurate or outdated entry. Open an issue in the canonical repository titled `Correction: <project>`. A pull request is welcome if you already have a fix.
+Anyone can report an inaccurate or outdated entry using the [catalog correction form](https://github.com/JustBeanie/chill-foss/issues/new?template=correction.yml). A pull request is welcome if you already have a fix.
 
 - Name the project and point to the exact claim, badge, link, or alternative.
 - Explain what is wrong and suggest a correction if you know one.
@@ -198,7 +200,7 @@ Use the [corrections policy](#corrections-policy) to report a flag that no longe
 
 ## Removing a project
 
-We remove a listing only when a maintainer of the listed project requests removal and the project meets the [Chill criteria](FAQ.md#what-are-chill-projects-and-high-cortisol). That means at least one positive AI tag and zero flags. A maintainer can request removal in the canonical repository using the title `Removal request: <project>`.
+We remove a listing only when a maintainer of the listed project requests removal and the project meets the [Chill criteria](FAQ.md#what-are-chill-projects-and-high-cortisol). The listing must have zero flags. A neutral stance on AI qualifies. [Project removal request form](https://github.com/JustBeanie/chill-foss/issues/new?template=project-removal.yml)
 
 If the request identifies an inaccurate flag, apply the corrections policy before checking whether the project meets the removal threshold.
 

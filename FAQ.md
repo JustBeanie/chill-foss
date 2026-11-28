@@ -2,11 +2,11 @@
 
 ## What gets listed?
 
-Any free or open source project with a primary source showing at least one tag. See the tag table in the [README](README.md#tags) and the evidence rules in [CONTRIBUTING](CONTRIBUTING.md#evidence-rules).
+Any free or open source project with a primary source for its license can be listed. Each tag we add needs supporting evidence. [Evidence rules](CONTRIBUTING.md#evidence-rules)
 
 ## Is this a response to the "AI-free" lists?
 
-Partly. Some lists catalog FOSS projects that use AI so people can avoid them. This one serves people who want the opposite: projects where AI tools are welcome. We borrowed the idea of evidence-linked entries, and nothing else. The data here was researched independently.
+Those lists helped inspire the use of evidence links. chill-foss also records funding, project policies, and conduct alongside AI features and tooling. Projects with a neutral stance on AI are eligible for the Chill badge.
 
 ## Why flag projects that ban AI?
 
@@ -34,7 +34,7 @@ A written AI rule that can reject your work on grounds it never defines: "other 
 
 ## What are "chill projects" and "high cortisol"?
 
-Chill projects have at least one positive AI tag and zero flags, and they wear the **cortisol: low** badge. Projects with two or more flags get the **cortisol: high** badge. Both are computed from the data.
+Free and open source projects with zero flags get the **cortisol: low** badge. A neutral stance on AI qualifies. Projects with two or more flags get the **cortisol: high** badge. Both are computed from the catalog data.
 
 ## Who's the capybara?
 
@@ -52,7 +52,7 @@ Name the project and the claim you want us to check. Send a primary source if yo
 
 **To remove a flag**, open a PR linking to the primary source that shows the flag no longer applies, or report it through the corrections policy. [Removing a flag](CONTRIBUTING.md#removing-a-flag)
 
-**To remove the listing**, ask a project maintainer to request removal. The project must meet the Chill threshold of at least one positive AI tag and zero flags. [Removing a project](CONTRIBUTING.md#removing-a-project)
+**To remove the listing**, a project maintainer can submit a removal request when the listing has zero flags. An AI-neutral project qualifies. [Project removal request form](https://github.com/JustBeanie/chill-foss/issues/new?template=project-removal.yml)
 
 ## Can I use AI to contribute?
 
