@@ -180,7 +180,7 @@ projects:
         checked: 2026-11-27
       - tag: state-funded
         url: https://nlnet.nl/project/NextCloudSearch/
-        note: "NLnet grant 'Nextcloud' (full-text search), NGI0 Discovery Fund (EU NGI programme), 2019-10 to 2022-10"
+        note: "NLnet grant 'Nextcloud' (full-text search), NGI0 Discovery Fund (EU NGI program), 2019-10 to 2022-10"
         checked: 2026-11-28
       - tag: ai-tooling
         url: https://github.com/nextcloud/server/commit/836a11f681d2a3994bc35447c5918c73c77c1e7f
@@ -407,7 +407,7 @@ projects:
         checked: 2026-11-27
       - tag: state-funded
         url: https://nlnet.nl/project/F-Droid-App
-        note: "NLnet grant from the EU Next Generation Internet programme, 2025-2026"
+        note: "NLnet grant from the EU Next Generation Internet program, 2025-2026"
         checked: 2026-11-27
   - name: Tor Project
     url: https://www.torproject.org
@@ -429,7 +429,7 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/GoToSocial/
-        note: "NGI0 Entrust grant (EU Commission NGI programme), 2022-10 to 2026-01; README states EUR 50,000"
+        note: "NGI0 Entrust grant (EU Commission NGI program), 2022-10 to 2026-01; README states EUR 50,000"
         checked: 2026-11-27
       - tag: state-funded
         url: https://nlnet.nl/project/GoToSocial-scale
@@ -779,7 +779,7 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/BigBlueButton/
-        note: "NLnet grant 'BigBlueButton server-side plugins', NGI0 Commons Fund (EU NGI programme), from 2025-04"
+        note: "NLnet grant 'BigBlueButton server-side plugins', NGI0 Commons Fund (EU NGI program), from 2025-04"
         checked: 2026-11-28
       - tag: ai-tooling
         url: https://github.com/bigbluebutton/bigbluebutton/commit/254df2435337bf42770ba1b8be71f279368dee5f
@@ -798,7 +798,7 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/ejabberd-invites/
-        note: "NLnet grant 'Ejabberd Great Invitations', NGI0 Commons Fund (EU NGI programme), from 2025-08"
+        note: "NLnet grant 'Ejabberd Great Invitations', NGI0 Commons Fund (EU NGI program), from 2025-08"
         checked: 2026-11-28
   - name: Garage
     url: https://garagehq.deuxfleurs.fr
@@ -809,15 +809,15 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Garage/
-        note: "NLnet grant 'Garage', NGI0 Entrust Fund (EU NGI programme), 2023-02 to 2026-01"
+        note: "NLnet grant 'Garage', NGI0 Entrust Fund (EU NGI program), 2023-02 to 2026-01"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/Garage-AdminUI/
-        note: "NLnet grant 'Garage Administration UI', NGI0 Commons Fund (EU NGI programme), from 2024-08"
+        note: "NLnet grant 'Garage Administration UI', NGI0 Commons Fund (EU NGI program), from 2024-08"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/Garage-Performance/
-        note: "NLnet grant 'Garage reliability and performance', NGI0 Commons Fund (EU NGI programme), from 2026-04"
+        note: "NLnet grant 'Garage reliability and performance', NGI0 Commons Fund (EU NGI program), from 2026-04"
         checked: 2026-11-28
   - name: Gitea
     url: https://about.gitea.com
@@ -828,7 +828,7 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Gitea/
-        note: "NLnet grant 'Federated software forges with Gitea', NGI0 Discovery Fund (EU NGI programme), 2021-12 to 2022-10"
+        note: "NLnet grant 'Federated software forges with Gitea', NGI0 Discovery Fund (EU NGI program), 2021-12 to 2022-10"
         checked: 2026-11-28
       - tag: ai-policy-permissive
         url: https://github.com/go-gitea/gitea/blob/main/CONTRIBUTING.md
@@ -851,7 +851,7 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/JitsiMeet-E2E/
-        note: "NLnet grant 'End-To-End Encryption for Jitsi Meet', NGI0 PET Fund (EU NGI programme), 2020-08 to 2022-10"
+        note: "NLnet grant 'End-To-End Encryption for Jitsi Meet', NGI0 PET Fund (EU NGI program), 2020-08 to 2022-10"
         checked: 2026-11-28
       - tag: llm-friendly-docs
         url: https://github.com/jitsi/jitsi-meet/blob/master/CLAUDE.md
@@ -866,11 +866,11 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Mastodon/
-        note: "NLnet grant 'Mastodon - groups, filtering, moderation', NGI0 Discovery Fund (EU NGI programme), 2021-12 to 2022-10"
+        note: "NLnet grant 'Mastodon - groups, filtering, moderation', NGI0 Discovery Fund (EU NGI program), 2021-12 to 2022-10"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/Mastodon-for-institutions/
-        note: "NLnet grant 'Mastodon for institutions', NGI0 Commons Fund (EU NGI programme), from 2025-06"
+        note: "NLnet grant 'Mastodon for institutions', NGI0 Commons Fund (EU NGI program), from 2025-06"
         checked: 2026-11-28
       - tag: state-funded
         url: https://www.sovereign.tech/tech/mastodon
@@ -889,11 +889,11 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Mautic-CampaignLibrary/
-        note: "NLnet grant 'Mautic Portability Phase 2', NGI0 Commons Fund (EU NGI programme), from 2025-10"
+        note: "NLnet grant 'Mautic Portability Phase 2', NGI0 Commons Fund (EU NGI program), from 2025-10"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/Mautic-privacy/
-        note: "NLnet grant 'Mautic Privacy Project', NGI0 Commons Fund (EU NGI programme), from 2026-08"
+        note: "NLnet grant 'Mautic Privacy Project', NGI0 Commons Fund (EU NGI program), from 2026-08"
         checked: 2026-11-28
   - name: Meilisearch
     url: https://www.meilisearch.com
@@ -905,7 +905,7 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/MeiliSearch/
-        note: "NLnet grant 'MeiliSearch', NGI0 Discovery Fund (EU NGI programme), 2020-04 to 2022-10"
+        note: "NLnet grant 'MeiliSearch', NGI0 Discovery Fund (EU NGI program), 2020-04 to 2022-10"
         checked: 2026-11-28
   - name: mitmproxy
     url: https://mitmproxy.org
@@ -916,7 +916,7 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/mitmproxy/
-        note: "NLnet grant 'mitmproxy', NGI0 Entrust Fund (EU NGI programme), 2023-04 to 2025-04"
+        note: "NLnet grant 'mitmproxy', NGI0 Entrust Fund (EU NGI program), 2023-04 to 2025-04"
         checked: 2026-11-28
       - tag: ai-tooling
         url: https://github.com/mitmproxy/mitmproxy/commit/77355977e5ea540b51ed029a40ed1dc2f1c2ba7b
@@ -935,15 +935,15 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/NodeBB/
-        note: "NLnet grant 'NodeBB', NGI0 Core Fund (EU NGI programme), from 2023-10"
+        note: "NLnet grant 'NodeBB', NGI0 Core Fund (EU NGI program), from 2023-10"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/NodeBB-collections/
-        note: "NLnet grant 'NodeBB context discovery', NGI0 Commons Fund (EU NGI programme), from 2025-06"
+        note: "NLnet grant 'NodeBB context discovery', NGI0 Commons Fund (EU NGI program), from 2025-06"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/NodeBB-groups/
-        note: "NLnet grant 'NodeBB Groups', NGI0 Commons Fund (EU NGI programme), from 2026-06"
+        note: "NLnet grant 'NodeBB Groups', NGI0 Commons Fund (EU NGI program), from 2026-06"
         checked: 2026-11-28
   - name: OpenVPN
     url: https://openvpn.net/community/
@@ -970,23 +970,23 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/PeerTube/
-        note: "NLnet grant 'PeerTube', NGI0 Discovery Fund (EU NGI programme), 2021-02 to 2022-10"
+        note: "NLnet grant 'PeerTube', NGI0 Discovery Fund (EU NGI program), 2021-02 to 2022-10"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/Peertube-Transcode/
-        note: "NLnet grant 'PeerTube - Remote Transcoding', NGI0 Entrust Fund (EU NGI programme), 2022-10 to 2024-01"
+        note: "NLnet grant 'PeerTube - Remote Transcoding', NGI0 Entrust Fund (EU NGI program), 2022-10 to 2024-01"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/PeerTube-mobile/
-        note: "NLnet grant 'Popularizing PeerTube', NGI0 Entrust Fund (EU NGI programme), 2023-10 to 2025-07"
+        note: "NLnet grant 'Popularizing PeerTube', NGI0 Entrust Fund (EU NGI program), 2023-10 to 2025-07"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/PeerTube-for-Institutions/
-        note: "NLnet grant 'PeerTube for Institutions', NGI0 Commons Fund (EU NGI programme), from 2025-04"
+        note: "NLnet grant 'PeerTube for Institutions', NGI0 Commons Fund (EU NGI program), from 2025-04"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/PeerTube-Scalability/
-        note: "NLnet grant 'PeerTube Scalability', NGI0 Commons Fund (EU NGI programme), from 2026-06"
+        note: "NLnet grant 'PeerTube Scalability', NGI0 Commons Fund (EU NGI program), from 2026-06"
         checked: 2026-11-28
       - tag: llm-friendly-docs
         url: https://github.com/Chocobozzz/PeerTube/blob/develop/AGENTS.md
@@ -1002,7 +1002,7 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Solidtime/
-        note: "NLnet grant 'solidtime', NGI0 Commons Fund (EU NGI programme), from 2025-06"
+        note: "NLnet grant 'solidtime', NGI0 Commons Fund (EU NGI program), from 2025-06"
         checked: 2026-11-28
   - name: Stalwart
     url: https://stalw.art
@@ -1014,11 +1014,11 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Stalwart/
-        note: "NLnet grant 'Stalwart Mail Server', NGI0 Entrust Fund (EU NGI programme), 2022-12 to 2023-12"
+        note: "NLnet grant 'Stalwart Mail Server', NGI0 Entrust Fund (EU NGI program), 2022-12 to 2023-12"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/Stalwart-Collaboration/
-        note: "NLnet grant 'Stalwart Collaboration Server', NGI0 Core Fund (EU NGI programme), 2024-12 to 2026-05"
+        note: "NLnet grant 'Stalwart Collaboration Server', NGI0 Core Fund (EU NGI program), 2024-12 to 2026-05"
         checked: 2026-11-28
       - tag: bans-ai
         url: https://github.com/stalwartlabs/stalwart/blob/main/CONTRIBUTING.md
@@ -1293,7 +1293,7 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/LibrecastLive/
-        note: "NLnet grant 'Librecast Live', NGI0 Discovery Fund (EU NGI programme), 2019-10 to 2022-10"
+        note: "NLnet grant 'Librecast Live', NGI0 Discovery Fund (EU NGI program), 2019-10 to 2022-10"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/LibreCastLiveStudio/
@@ -4084,7 +4084,7 @@ projects:
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/fwdup-BSD/
-        note: "NLnet grant 'fwupd (BSD support)', NGI0 Discovery Fund (EU NGI programme), 2020-10"
+        note: "NLnet grant 'fwupd (BSD support)', NGI0 Discovery Fund (EU NGI program), 2020-10"
         checked: 2026-11-28
   - name: gopass
     url: https://www.gopass.pw/
@@ -4221,7 +4221,7 @@ projects:
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/Misskey/
-        note: "NLnet grant 'Misskey', NGI0 Discovery Fund (EU NGI programme), 2021-06 to 2022-10"
+        note: "NLnet grant 'Misskey', NGI0 Discovery Fund (EU NGI program), 2021-06 to 2022-10"
         checked: 2026-11-28
   - name: Nicolium
     url: https://codeberg.org/nicolium/nicolium
@@ -4247,7 +4247,7 @@ projects:
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/ntpd-rs/
-        note: "NLnet grant 'Strengthening NTP and NTS in ntpd-rs', NGI0 Entrust Fund (EU NGI programme), 2023-04 to 2026-01"
+        note: "NLnet grant 'Strengthening NTP and NTS in ntpd-rs', NGI0 Entrust Fund (EU NGI program), 2023-04 to 2026-01"
         checked: 2026-11-28
       - tag: state-funded
         url: https://www.sovereign.tech/tech/pendulum
@@ -4363,7 +4363,7 @@ projects:
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/sudo-rs/
-        note: "NLnet grant 'Maintenance and portability of sudo-rs', NGI0 Core Fund (EU NGI programme), 2024-06 to 2026-06"
+        note: "NLnet grant 'Maintenance and portability of sudo-rs', NGI0 Core Fund (EU NGI program), 2024-06 to 2026-06"
         checked: 2026-11-28
   - name: Tusky
     url: https://codeberg.org/tusky/Tusky
@@ -4379,7 +4379,7 @@ projects:
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/Tusky/
-        note: "NLnet grant 'Tusky', NGI0 Core Fund (EU NGI programme), from 2024-12"
+        note: "NLnet grant 'Tusky', NGI0 Core Fund (EU NGI program), from 2024-12"
         checked: 2026-11-28
   - name: uutils coreutils
     url: https://uutils.org
@@ -4429,15 +4429,15 @@ projects:
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Lemmy/
-        note: "NLnet grant 'Lemmy', NGI0 Discovery Fund (EU NGI programme), 2020-04 to 2022-10"
+        note: "NLnet grant 'Lemmy', NGI0 Discovery Fund (EU NGI program), 2020-04 to 2022-10"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/Lemmy-PrivateCommunities/
-        note: "NLnet grant 'Lemmy private communities', NGI0 Entrust Fund (EU NGI programme), 2022-10 to 2024-06"
+        note: "NLnet grant 'Lemmy private communities', NGI0 Entrust Fund (EU NGI program), 2022-10 to 2024-06"
         checked: 2026-11-28
       - tag: state-funded
         url: https://nlnet.nl/project/Lemmy-Scale/
-        note: "NLnet grant 'Lemmy Scale', NGI0 Core Fund (EU NGI programme), from 2023-12"
+        note: "NLnet grant 'Lemmy Scale', NGI0 Core Fund (EU NGI program), from 2023-12"
         checked: 2026-11-28
   - name: PipeWire
     url: https://pipewire.org

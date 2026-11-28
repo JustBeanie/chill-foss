@@ -2,7 +2,7 @@
 """Regenerate the chill-foss brand assets: tag badges, adopter badges, and the README banner.
 
 The logo (brand/logo.svg) is hand-drawn; everything else is generated from it and the palette
-below. Run after changing a label, colour, or the logo.
+below. Run after changing a label, color, or the logo.
 """
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ SAGE = "#6B8F71"
 CREAM = "#F4EFE6"
 WATER = "#9CC5C9"
 
-# tag -> (label, value, colour)
+# tag -> (label, value, color)
 TAG_BADGES = {
     "ai-policy-permissive": ("AI policy", "chill", SAGE),
     "ai-features": ("AI", "features", "#4F8A8B"),
@@ -59,21 +59,21 @@ def luminance(hex_colour: str) -> float:
     return 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b)
 
 
-def badge(label: str, value: str, colour: str) -> str:
+def badge(label: str, value: str, color: str) -> str:
     icon_w = 18
     lw = icon_w + text_width(label) + 10
     rw = text_width(value) + 16
     w, h = lw + rw, 20
-    value_fill = MOSS if luminance(colour) > 0.35 else "#FFFFFF"
+    value_fill = MOSS if luminance(color) > 0.35 else "#FFFFFF"
     aria = escape(f"{label}: {value}")
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{aria}">
 <title>{aria}</title>
 <clipPath id="p"><rect width="{w}" height="{h}" rx="10"/></clipPath>
 <g clip-path="url(#p)">
 <rect width="{lw}" height="{h}" fill="{MOSS}"/>
-<rect x="{lw}" width="{rw}" height="{h}" fill="{colour}"/>
+<rect x="{lw}" width="{rw}" height="{h}" fill="{color}"/>
 </g>
-{LEAF.format(fill=SAGE if colour != SAGE else "#9FC2A4", stroke=MOSS)}
+{LEAF.format(fill=SAGE if color != SAGE else "#9FC2A4", stroke=MOSS)}
 <g font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" text-anchor="middle">
 <text x="{icon_w + (lw - icon_w) / 2 - 2}" y="14" fill="{CREAM}">{escape(label)}</text>
 <text x="{lw + rw / 2}" y="14" fill="{value_fill}" font-weight="bold">{escape(value)}</text>

@@ -17,7 +17,7 @@ Every rule here is for keeping cortisol low: for the people reading the list, fo
 | **2+ incidents from 2+ different people** for hostile maintainers | One bad day or one grudge isn't a pattern. Requiring independent reporters keeps this flag from becoming a weapon. |
 | **Discretion isn't vagueness** | Projects need "we may close anything" to fight spam. We only flag discretion when it's used arbitrarily against real people, and that takes proof. |
 | **Vague rules get flagged, strict ones don't** | A clear ban is something you can plan around. A rule you can't see coming ("other indications of AI") is the most stressful kind. |
-| **Funding labels are information, not judgement** | Open donations, limits on who can donate, or nothing found: it's useful to know who can pay for a project and who can't. Only state funding counts as a flag. |
+| **Funding labels are information, not judgment** | Open donations, limits on who can donate, or nothing found: it's useful to know who can pay for a project and who can't. Only state funding counts as a flag. |
 | **State funding is a fact, not an accusation** | Who pays is public record. We record it so you can decide what it means. We don't decide for you. |
 | **Alternatives must be unflagged list entries** | Suggesting a replacement that has its own problems just moves the stress somewhere else. |
 | **Computed sections (Chill, High cortisol)** | Nobody hand-picks the winners and losers. The data decides, so the labels can't drift from the evidence. |
@@ -132,7 +132,7 @@ If none of the three applies, the README shows **funding: none found**. That's c
 
 ## What `state-funded` means
 
-Use the flag when a government or a state-backed body (a national agency, a state-funded foundation, an EU programme) has funded the project. Name the body in `funder:`. The flag records who pays. Do not add claims about a funder's motives. A `note:` is allowed only to state a concrete, sourced fact, such as a grant condition or a documented funder-driven change, and its source must be among the evidence links.
+Use the flag when a government or a state-backed body (a national agency, a state-funded foundation, an EU program) has funded the project. Name the body in `funder:`. The flag records who pays. Do not add claims about a funder's motives. A `note:` is allowed only to state a concrete, sourced fact, such as a grant condition or a documented funder-driven change, and its source must be among the evidence links.
 
 ## What `political-statement` means
 

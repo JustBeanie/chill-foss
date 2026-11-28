@@ -46,7 +46,7 @@ Who pays for development shapes priorities. Say who funds the project, and on wh
 
 The Code of Conduct covers behavior in project spaces: be civil, stay on topic, no harassment. It's not a statement of beliefs, and it doesn't police what people do elsewhere.
 
-**In practice:** a short Code of Conduct about behaviour, with a real way to report problems. The [chill-foss Code of Conduct](CODE_OF_CONDUCT.md) is a drop-in: be friendly, talk about the work not the person, no harassment or spam, outside causes stay outside, and everyone is judged only by how they act in the project. Apply it to conduct, never to anyone's identity or opinions.
+**In practice:** a short Code of Conduct about behavior, with a real way to report problems. The [chill-foss Code of Conduct](CODE_OF_CONDUCT.md) is a drop-in: be friendly, talk about the work not the person, no harassment or spam, outside causes stay outside, and everyone is judged only by how they act in the project. Apply it to conduct, never to anyone's identity or opinions.
 
 ### 5. Answer people
 
@@ -54,11 +54,11 @@ Silence is the most stressful response a contributor can get. Even "not now" is 
 
 **In practice:** label new issues and PRs within a week, even if it's only `needs triage` or `help wanted`. Close what you won't do, with a one-line reason. Mark stale work stale instead of letting it sit forever.
 
-**Let AI do the tidying.** AI is good at keeping things organized: triaging and labelling issues, spotting duplicates, summarizing long threads, drafting changelogs and release notes, keeping docs in step with the code. A human still makes the decisions, but nobody should spend an evening hand-sorting a backlog.
+**Let AI do the tidying.** AI is good at keeping things organized: triaging and labeling issues, spotting duplicates, summarizing long threads, drafting changelogs and release notes, keeping docs in step with the code. A human still makes the decisions, but nobody should spend an evening hand-sorting a backlog.
 
 ### 6. Make the first contribution easy
 
-**In practice:** a `CONTRIBUTING.md` that gets someone from clone to passing tests in five minutes. Issues labelled `good first issue` and `help wanted`. CI that tells contributors what's wrong in plain words. An `AGENTS.md` or `llms.txt` so contributors' tools understand the project too.
+**In practice:** a `CONTRIBUTING.md` that gets someone from clone to passing tests in five minutes. Issues labeled `good first issue` and `help wanted`. CI that tells contributors what's wrong in plain words. An `AGENTS.md` or `llms.txt` so contributors' tools understand the project too.
 
 ### 7. Don't let it rot
 
