@@ -281,3 +281,5 @@ Run `python tools/build_readme.py --base origin/main` to validate the change and
 ## Tone
 
 State what the source says and nothing else. No mockery, no adjectives, no calls to pile on. Please don't use this list to harass projects or their maintainers. Doing so breaks the [Code of Conduct](CODE_OF_CONDUCT.md) and undermines the list.
+
+**Brigading a listed project, or sending it bad-faith contributions, gets you banned from chill-foss.** That includes pile-ons organized on social media and "drive-by" issues or PRs meant to make a point. A flag is information for people choosing software, never a target.

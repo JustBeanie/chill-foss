@@ -18,6 +18,8 @@ We're here to build software, so that's what we talk about. These rules govern p
 - No harassment, pile-ons, or following people around to bug them.
 - No doxxing. Never share anyone's private info.
 - No deplatforming campaigns. If someone exhibits documented hostile conduct, including qualifying off-project conduct, [file a conduct report](#if-somethings-off) so maintainers can review it. [How we determine hostile conduct](CONTRIBUTING.md#what-hostile-maintainers-means)
+- No bad-faith contributions. Don't send PRs, issues, or reports to troll, waste maintainers' time, sabotage, slip in harmful code, or prove a point instead of improving the project.
+- No brigading. Don't organize or join pile-ons against this project or its people, on or off platform, including from social media.
 - No spam, including bot or AI output nobody has read.
 - Leave outside causes and politics outside. This is a software project.
 
@@ -31,7 +33,7 @@ Use the [private conduct report form](https://docs.google.com/forms/d/e/1FAIpQLS
 
 One credible report is enough to start a private review. Publishing a catalog flag requires the [catalog evidence standard](CONTRIBUTING.md#what-hostile-maintainers-means).
 
-We start with a friendly nudge, then a warning, then a time-out, and only then a ban. We'll always tell you which rule it was about, and you can reply to talk it over.
+We start with a friendly nudge, then a warning, then a time-out, and only then a ban. Bad-faith contributions and brigading can skip straight to a ban, and a permanent one if it's serious. We'll always tell you which rule it was about, and you can reply to talk it over.
 
 ---
 

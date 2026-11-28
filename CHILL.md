@@ -52,7 +52,7 @@ Who pays for development shapes priorities. Say who funds the project, and on wh
 
 The Code of Conduct covers behavior in project spaces: be civil, stay on topic, no harassment. It's not a statement of beliefs, and it doesn't police what people do elsewhere.
 
-**In practice:** a short Code of Conduct about behavior, with a real way to report problems. The [chill-foss Code of Conduct](CODE_OF_CONDUCT.md) is a drop-in: be friendly, talk about the work not the person, no harassment or spam, outside causes stay outside, and everyone is judged only by how they act in the project. No doxxing, and no deplatforming: nobody gets banned for their views or for what they do elsewhere. Apply it to conduct, never to anyone's identity or opinions.
+**In practice:** a short Code of Conduct about behavior, with a real way to report problems. The [chill-foss Code of Conduct](CODE_OF_CONDUCT.md) is a drop-in: be friendly, talk about the work not the person, no harassment or spam, outside causes stay outside, and everyone is judged only by how they act in the project. No doxxing, and no deplatforming: nobody gets banned for their views or for what they do elsewhere. Apply it to conduct, never to anyone's identity or opinions. No bad-faith contributions and no brigading, on or off platform: both can get someone banned outright.
 
 ### 5. Answer people
 
