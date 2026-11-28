@@ -4627,3 +4627,13 @@ projects:
         url: https://opencollective.com/elk
         note: "Open Collective offers public one-time or recurring contributions"
         checked: 2026-11-27
+  - name: Fedilab
+    url: "https://fedilab.app"
+    repo: "https://codeberg.org/tom79/Fedilab"
+    category: Social media
+    tags: [funding-open]
+    evidence:
+      - tag: funding-open
+        url: https://liberapay.com/tom79/
+        note: "The developer's public Liberapay donation page lists development of Fedilab for Android"
+        checked: 2026-11-27
