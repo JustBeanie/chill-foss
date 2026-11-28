@@ -29,15 +29,28 @@ POSITIVE = {
 FLAGS = {
     "bans-ai": "Bans AI contributions",
     "state-funded": "State funded",
+    "political-statement": "Political statement",
 }
 TAGS = {**POSITIVE, **FLAGS}
-ENTRY_KEYS = {"name", "url", "repo", "category", "tags", "evidence", "funder", "note"}
+ENTRY_KEYS = {"name", "url", "repo", "category", "tags", "evidence", "funder", "note", "alternatives"}
 EVIDENCE_KEYS = {"tag", "url", "note", "checked"}
 URL_RE = re.compile(r"^https?://\S+$")
 
 
+HIGH_CORTISOL = "high-cortisol"  # computed, never written in the data
+HIGH_CORTISOL_MIN = 2
+
+
 def badge(tag: str) -> str:
-    return f'<img src="badges/{tag}.svg" alt="{TAGS[tag]}" height="20">'
+    label = "High cortisol" if tag == HIGH_CORTISOL else TAGS[tag]
+    return f'<img src="badges/{tag}.svg" alt="{label}" height="20">'
+
+
+def flag_badges(p: dict) -> str:
+    flags = [t for t in p["tags"] if t in FLAGS]
+    if len(flags) >= HIGH_CORTISOL_MIN:
+        flags.append(HIGH_CORTISOL)
+    return " ".join(badge(t) for t in flags)
 
 
 def cell(text: str) -> str:
@@ -50,6 +63,7 @@ def validate(data) -> tuple[list[dict], list[str]]:
         return [], ["top level must be a mapping with a `projects:` list"]
     projects = data["projects"]
     seen: set[str] = set()
+    names = {str(p.get("name")).casefold(): p for p in projects if isinstance(p, dict)}
     for i, p in enumerate(projects):
         where = f"projects[{i}]"
         if not isinstance(p, dict):
@@ -83,6 +97,18 @@ def validate(data) -> tuple[list[dict], list[str]]:
             errors.append(f"{where}: `state-funded` needs a `funder`")
         if p.get("funder") and "state-funded" not in tags:
             errors.append(f"{where}: `funder` set without the `state-funded` tag")
+        alts = p.get("alternatives") or []
+        if not isinstance(alts, list):
+            errors.append(f"{where}: `alternatives` must be a list of project names")
+            alts = []
+        if alts and not set(tags) & FLAGS.keys():
+            errors.append(f"{where}: `alternatives` only belong on flagged entries")
+        for a in alts:
+            target = names.get(str(a).casefold())
+            if target is None:
+                errors.append(f"{where}: alternative `{a}` is not an entry in this list")
+            elif set(target.get("tags") or []) & FLAGS.keys():
+                errors.append(f"{where}: alternative `{a}` is itself flagged")
         evidence = p.get("evidence") or []
         if not isinstance(evidence, list):
             errors.append(f"{where}: `evidence` must be a list")
@@ -130,9 +156,54 @@ def name_cell(p: dict) -> str:
     return text
 
 
+def alt_cell(p: dict, by_name: dict[str, dict]) -> str:
+    alts = [by_name[str(a).casefold()] for a in p.get("alternatives") or []]
+    return ", ".join(f"[{cell(a['name'])}]({a['url']})" for a in alts) or "Help wanted"
+
+
 def render(projects: list[dict]) -> str:
     out: list[str] = []
     key = lambda p: str(p["name"]).casefold()
+    by_name = {key(p): p for p in projects}
+
+    chill = sorted(
+        (p for p in projects if set(p["tags"]) & POSITIVE.keys() and not set(p["tags"]) & FLAGS.keys()),
+        key=key,
+    )
+    out.append("## Chill projects\n")
+    out.append(
+        "Low cortisol, high vibes. These projects welcome AI and have **no flags on record**: no "
+        "AI ban, no state funding found, no politics in the repo. \"None found\" isn't proof, so "
+        "if you have a source, open a PR.\n"
+    )
+    if chill:
+        out.append("| Project | Category | Tags |")
+        out.append("|---|---|---|")
+        for p in chill:
+            tags = [t for t in p["tags"] if t in POSITIVE]
+            out.append(f"| {name_cell(p)} | {cell(p['category'])} | {' '.join(badge(t) for t in tags)} |")
+    else:
+        out.append("_Nothing listed yet._")
+    out.append("")
+
+    stressed = sorted(
+        (p for p in projects if len(set(p["tags"]) & FLAGS.keys()) >= HIGH_CORTISOL_MIN), key=key
+    )
+    out.append("## High cortisol\n")
+    out.append(
+        f"Projects with {HIGH_CORTISOL_MIN} or more different stress flags. Approach with a cup "
+        "of chamomile. Computed from the flags below, never set by hand.\n"
+    )
+    if stressed:
+        out.append("| Project | Category | Flags | Alternatives |")
+        out.append("|---|---|---|---|")
+        for p in stressed:
+            out.append(
+                f"| {name_cell(p)} | {cell(p['category'])} | {flag_badges(p)} | {alt_cell(p, by_name)} |"
+            )
+    else:
+        out.append("_Nothing listed yet._")
+    out.append("")
 
     welcome = [p for p in projects if set(p["tags"]) & POSITIVE.keys()]
     out.append("## Welcomes AI\n")
@@ -140,46 +211,69 @@ def render(projects: list[dict]) -> str:
         out.append("_Nothing listed yet._\n")
     for category in sorted({p["category"] for p in welcome}, key=str.casefold):
         out.append(f"### {category}\n")
-        out.append("| Project | Tags | Evidence |")
-        out.append("|---|---|---|")
+        out.append("| Project | Tags | Evidence | Flags |")
+        out.append("|---|---|---|---|")
         for p in sorted((p for p in welcome if p["category"] == category), key=key):
             tags = [t for t in p["tags"] if t in POSITIVE]
             out.append(
                 f"| {name_cell(p)} | {' '.join(badge(t) for t in tags)} "
-                f"| {evidence_links(p, set(tags))} |"
+                f"| {evidence_links(p, set(tags))} | {flag_badges(p)} |"
             )
         out.append("")
 
     bans = sorted((p for p in projects if "bans-ai" in p["tags"]), key=key)
     out.append("## Bans AI contributions\n")
     out.append(
-        "Projects whose written policy rejects AI-assisted contributions outright. "
-        "A disclosure requirement on its own is not a ban and is not listed here.\n"
+        "Their project, their rules. These have a written policy rejecting AI-assisted "
+        "contributions outright, so check before you put in the work. A disclosure requirement "
+        "on its own is not a ban and is not listed here.\n"
     )
     if bans:
-        out.append("| Project | Category | Policy |")
-        out.append("|---|---|---|")
+        out.append("| Project | Category | Policy | Alternatives |")
+        out.append("|---|---|---|---|")
         for p in bans:
             out.append(
-                f"| {name_cell(p)} | {cell(p['category'])} | {evidence_links(p, {'bans-ai'})} |"
+                f"| {name_cell(p)} | {cell(p['category'])} | {evidence_links(p, {'bans-ai'})} "
+                f"| {alt_cell(p, by_name)} |"
             )
     else:
         out.append("_Nothing listed yet._")
     out.append("")
 
     funded = sorted((p for p in projects if "state-funded" in p["tags"]), key=key)
-    out.append("## Funded by governments or state-backed bodies\n")
+    out.append("## State funded\n")
     out.append(
-        "Who pays for a project is public, verifiable, and worth knowing. "
-        "This section records the funder only; see the [FAQ](FAQ.md#why-track-funding).\n"
+        "Who pays for a project is public record and worth knowing. This section records the "
+        "funder, nothing more; see the [FAQ](FAQ.md#why-track-funding).\n"
     )
     if funded:
-        out.append("| Project | Category | Funder | Source | Note |")
-        out.append("|---|---|---|---|---|")
+        out.append("| Project | Category | Funder | Source | Note | Alternatives |")
+        out.append("|---|---|---|---|---|---|")
         for p in funded:
             out.append(
                 f"| {name_cell(p)} | {cell(p['category'])} | {cell(p['funder'])} "
-                f"| {evidence_links(p, {'state-funded'})} | {cell(p.get('note', ''))} |"
+                f"| {evidence_links(p, {'state-funded'})} | {cell(p.get('note', ''))} "
+                f"| {alt_cell(p, by_name)} |"
+            )
+    else:
+        out.append("_Nothing listed yet._")
+    out.append("")
+
+    political = sorted((p for p in projects if "political-statement" in p["tags"]), key=key)
+    out.append("## Politics in the repo\n")
+    out.append(
+        "I came for the software, not a lecture. These projects carry a political message "
+        "unrelated to the software on their own site, README, or release notes, whatever the "
+        "cause. A standard Code of Conduct doesn't count, and neither do contributors' personal "
+        "accounts. See the [FAQ](FAQ.md#why-flag-political-statements).\n"
+    )
+    if political:
+        out.append("| Project | Category | Source | Alternatives |")
+        out.append("|---|---|---|---|")
+        for p in political:
+            out.append(
+                f"| {name_cell(p)} | {cell(p['category'])} "
+                f"| {evidence_links(p, {'political-statement'})} | {alt_cell(p, by_name)} |"
             )
     else:
         out.append("_Nothing listed yet._")

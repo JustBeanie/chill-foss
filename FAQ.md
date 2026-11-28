@@ -16,6 +16,14 @@ So contributors who use AI tools know before they spend time on a patch that wil
 
 Who funds a project can influence what the project prioritizes, and that information is often spread across grant databases that few people read. Listing the funder in one place lets readers weigh it for themselves. The flag does **not** say that a project or its funder is doing anything wrong. Any note about a funder's influence must cite a concrete, primary source.
 
+## Why flag political statements?
+
+Some people would rather their tools stay about the tools. The flag records that a project uses its own site or repo for a political message, whatever the cause, and links to where it appears. It covers every side the same way. It does not rate the message.
+
+## What are "chill projects" and "high cortisol"?
+
+Chill projects welcome AI and have no flags on record. High cortisol is the opposite end: two or more flags. Both are computed from the data, so they can't drift out of sync with the evidence.
+
 ## Does a project need to agree to be listed?
 
 No. Everything here comes from public, primary sources. If a project thinks an entry is wrong, open an issue or a PR with a better source and we'll fix it.

@@ -34,6 +34,7 @@ Every tag on an entry needs at least one evidence link, and every link must be a
 | `llm-friendly-docs` | A direct link to the file (`llms.txt`, `AGENTS.md`, `CLAUDE.md`, ...) |
 | `bans-ai` | The written policy itself: the policy file, a governance or council decision, or an official mailing-list announcement |
 | `state-funded` | The project's own sponsor or funding page, or the funder's published grant listing that names the project |
+| `political-statement` | The page on the project's own site or repo where the statement appears (README, homepage banner, release notes) |
 
 Not acceptable as evidence:
 
@@ -51,6 +52,24 @@ Use the flag only when a written policy **rejects AI-assisted contributions outr
 ## What `state-funded` means
 
 Use the flag when a government or a state-backed body (a national agency, a state-funded foundation, an EU programme) has funded the project. Name the body in `funder:`. The flag records who pays. Do not add claims about a funder's motives. A `note:` is allowed only to state a concrete, sourced fact, such as a grant condition or a documented funder-driven change, and its source must be among the evidence links.
+
+## What `political-statement` means
+
+Use the flag when the project's **own** website, README, repo banner, or release notes carry a political message unrelated to the software. The cause doesn't matter: social movements, party politics, a war, or protestware all count, from any side. These don't count:
+
+- A standard Code of Conduct, a non-discrimination line, or a license choice
+- What an individual maintainer posts on personal accounts
+- Funding or sponsorship policies (these may belong under `state-funded` instead)
+
+The statement has to be there now. When it comes down, the flag comes off.
+
+## Alternatives
+
+Any flagged entry can list `alternatives:`, which are names of other entries in this list that do the same job and carry no flags. The generator rejects an alternative that isn't in the list or is flagged itself. To suggest a new alternative, add it as an entry first, with its own evidence.
+
+## High cortisol
+
+The generator adds the `high-cortisol` badge to any project with two or more different flags. Don't add it to the data yourself.
 
 ## Removing a flag
 

@@ -11,6 +11,8 @@ BADGES = {
     "llm-friendly-docs": ("LLM", "friendly docs", "#6a1b9a"),
     "bans-ai": ("AI", "banned", "#b71c1c"),
     "state-funded": ("funding", "state", "#e65100"),
+    "political-statement": ("politics", "in repo", "#4e342e"),
+    "high-cortisol": ("cortisol", "high", "#000000"),
 }
 LEFT = "#555"
 
