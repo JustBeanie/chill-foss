@@ -294,7 +294,25 @@ def render(projects: list[dict]) -> str:
         out.append(EMPTY)
     out.append("")
 
-    welcome = [p for p in projects if set(p["tags"]) & POSITIVE.keys()]
+    alternative_names = {str(alt).casefold() for p in projects for alt in (p.get("alternatives") or [])}
+    additional_alternatives = sorted(
+        (p for p in projects if key(p) in alternative_names and POSITIVE.keys().isdisjoint(p["tags"])),
+        key=key,
+    )
+    if additional_alternatives:
+        out.append("## Alternatives\n")
+        out.append("| Project | Category | Labels | Evidence |")
+        out.append("|---|---|---|---|")
+        for p in additional_alternatives:
+            out.append(
+                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} "
+                f"| {evidence_links(p, set(p['tags']))} |"
+            )
+        out.append("")
+
+    welcome = [
+        p for p in projects if "bans-ai" not in p["tags"] and not POSITIVE.keys().isdisjoint(p["tags"])
+    ]
     out.append("## Welcomes AI\n")
     if not welcome:
         out.append("_Nothing listed yet. Mellow is waiting patiently._\n")
@@ -317,11 +335,12 @@ def render(projects: list[dict]) -> str:
         "on its own is not a ban and is not listed here.\n"
     )
     if bans:
-        out.append("| Project | Category | Labels | Policy | Alternatives |")
+        out.append("| Project | Category | Labels | Evidence | Alternatives |")
         out.append("|---|---|---|---|---|")
+        tags = POSITIVE.keys() | {"bans-ai"}
         for p in bans:
             out.append(
-                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} | {evidence_links(p, {'bans-ai'})} "
+                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} | {evidence_links(p, tags)} "
                 f"| {alt_cell(p, by_name)} |"
             )
     else:
@@ -417,7 +436,7 @@ def render(projects: list[dict]) -> str:
 
 # Warnings first (high cortisol leads), then the good stuff.
 SECTION_ORDER = ["High cortisol", "Bans AI contributions", "Vague AI rules", "Hostile maintainers",
-                 "Politics in the repo", "State funded", "Chill projects", "Welcomes AI"]
+                 "Politics in the repo", "State funded", "Alternatives", "Chill projects", "Welcomes AI"]
 
 
 def order_sections(text: str) -> str:
