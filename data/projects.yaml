@@ -1153,7 +1153,7 @@ projects:
     repo: https://git.savannah.gnu.org/cgit/emacs.git
     category: Editors
     tags: [bans-ai]
-    alternatives: [Vim, Zed]
+    alternatives: [Acode, Vim, Zed]
     evidence:
       - tag: bans-ai
         url: https://github.com/emacs-mirror/emacs/blob/master/AGENTS.md
