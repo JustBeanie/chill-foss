@@ -211,6 +211,8 @@ Chill-foss maintainers approve standalone use by [anonymous vote](#discretionary
 
 A report can raise a legitimate concern about a project even when the conduct happened elsewhere. Explain what the public finding establishes and how the conduct could reasonably affect someone's trust in the project, safety, or willingness to use the software or participate. Reviewers assess relevance from the documented conduct and its practical effect on those choices.
 
+When a qualifying off-project public finding supports the flag, the flag has no scheduled expiry by default. [Public finding retention policy](#retention-based-on-a-public-finding)
+
 Close reports about minor personal matters with little bearing on those choices. Bringing up irrelevant conduct to target a maintainer, repeatedly submitting the same finding to pressure reviewers, or organizing a pile-on can be treated as brigading under the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 As of November 27, 2026, chill-foss has yet to review a case under this rule. We may revise this guidance after the first case.
