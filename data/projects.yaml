@@ -5561,3 +5561,8 @@ projects:
     category: Research and knowledge
     tags: []
     evidence: []
+  - name: Timer Panel Card
+    url: https://github.com/JustBeanie/timer-panel-card
+    category: Home automation
+    tags: []
+    evidence: []
