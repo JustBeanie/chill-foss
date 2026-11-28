@@ -173,6 +173,7 @@ projects:
     category: Productivity and file sync
     tags: [ai-features, state-funded, ai-tooling, llm-friendly-docs]
     funder: "NLnet / EU Next Generation Internet"
+    alternatives: [Seafile]
     evidence:
       - tag: ai-features
         url: https://docs.nextcloud.com/server/latest/admin_manual/ai/index.html
