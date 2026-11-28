@@ -4527,3 +4527,18 @@ projects:
         url: https://opencollective.com/bonfire-networks
         note: "Open Collective offers public one-time or recurring contributions"
         checked: 2026-11-27
+  - name: CryptPad
+    url: "https://cryptpad.org"
+    repo: "https://github.com/cryptpad/cryptpad"
+    category: Document management
+    tags: [state-funded, funding-open]
+    funder: "French government (CIR research subsidy); NLnet / EU Next Generation Internet"
+    evidence:
+      - tag: state-funded
+        url: https://blog.cryptpad.org/2026/02/18/CryptPad-Funding-Status-2026/
+        note: "CryptPad reports a French state research subsidy and funding from NGI/NLnet projects"
+        checked: 2026-11-27
+      - tag: funding-open
+        url: https://opencollective.com/cryptpad
+        note: "Open Collective offers public one-time or recurring contributions"
+        checked: 2026-11-27
