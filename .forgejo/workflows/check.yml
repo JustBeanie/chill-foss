@@ -13,6 +13,7 @@ jobs:
       CI_SERVER: ${{ github.server_url }}
       CI_REPOSITORY: ${{ github.repository }}
       CI_COMMIT: ${{ github.sha }}
+      CI_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
       CI_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Fetch exact source
@@ -31,13 +32,24 @@ jobs:
           git remote add origin "$CI_SERVER/$CI_REPOSITORY.git"
           git fetch -q --depth=1 origin "$CI_COMMIT"
           git checkout -q --detach FETCH_HEAD
+          if [ -n "$CI_BASE" ] && [ "$CI_BASE" != 0000000000000000000000000000000000000000 ]; then
+            git fetch -q --depth=1 origin "$CI_BASE"
+          fi
       - name: Install PyYAML
         run: |
           set -eu
           python3 -m venv "$LAB_SOURCE/.venv"
           "$LAB_SOURCE/.venv/bin/pip" install --quiet pyyaml
       - name: Validate data and README
-        run: cd "$LAB_SOURCE" && .venv/bin/python tools/build_readme.py --check
+        run: |
+          set -eu
+          cd "$LAB_SOURCE"
+          set -- --check
+          if [ -n "$CI_BASE" ] && [ "$CI_BASE" != 0000000000000000000000000000000000000000 ]; then
+            set -- "$@" --base "$CI_BASE"
+          fi
+          .venv/bin/python tools/build_readme.py "$@"
+          .venv/bin/python -m unittest discover -s tools -p 'test_*.py'
       - name: Check links (informational)
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         continue-on-error: true

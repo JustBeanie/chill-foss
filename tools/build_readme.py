@@ -4,11 +4,14 @@
 Usage:
     python tools/build_readme.py          # rewrite README.md
     python tools/build_readme.py --check  # fail if data is invalid or README is stale
+    python tools/build_readme.py --base origin/main  # also validate listing history
 """
 from __future__ import annotations
 
+import argparse
 import datetime as dt
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -26,12 +29,14 @@ POSITIVE = {
     "ai-tooling": "AI tooling",
     "llm-friendly-docs": "LLM-friendly docs",
 }
+READDED = "readded"
 FLAGS = {
     "bans-ai": "Bans AI contributions",
     "vague-ai-policy": "Vague AI policy",
     "state-funded": "State funded",
     "political-statement": "Political statement",
     "hostile-maintainers": "Hostile maintainers",
+    READDED: "Readded",
 }
 # Informational labels: shown everywhere, never count toward chill or high cortisol.
 NEUTRAL = {
@@ -54,7 +59,7 @@ WEIGHTS = {
     "hostile-maintainers": ({"project": 1, "community": 1, "social": 0.5}, 2),
 }
 DEFAULT_WEIGHT = ({"project": 1}, 1)
-ENTRY_KEYS = {"name", "url", "repo", "category", "tags", "evidence", "funder", "note", "alternatives"}
+ENTRY_KEYS = {"name", "url", "repo", "category", "tags", "evidence", "funder", "note", "alternatives", "removal_request"}
 EVIDENCE_KEYS = {"tag", "url", "note", "checked"}
 EVIDENCE_OPTIONAL = {"source", "archive", "reporter", "proof"}
 # Tags that need independent corroboration: every item names a reporter (the forge handle of the
@@ -64,6 +69,7 @@ REPORTERS_MIN = {"hostile-maintainers": 2}
 ARCHIVE_REQUIRED = {"political-statement", "hostile-maintainers"}
 ARCHIVE_RE = re.compile(r"^https://(web\.archive\.org/web/\d{8,14}/|archive\.(?:ph|today|is)/)\S+$")
 URL_RE = re.compile(r"^https?://\S+$")
+REMOVAL_REQUEST_RE = re.compile(r"https://github\.com/JustBeanie/chill-foss/issues/[1-9][0-9]*", re.IGNORECASE)
 
 
 EMPTY = "_Nothing here. Mellow is pleased._"
@@ -106,12 +112,54 @@ def cell(text: str) -> str:
     return str(text).replace("|", "\\|").replace("\n", " ").strip()
 
 
+def listing_keys(entry: dict) -> tuple[str, ...]:
+    name = str(entry.get("name") or "").strip().casefold()
+    source = str(entry.get("repo") or entry.get("url") or "").rstrip("/").casefold().removesuffix(".git")
+    keys = (f"name:{name}", f"source:{source}")
+    request = entry.get("removal_request") or entry.get("request")
+    return (*keys, f"issue:{str(request).casefold()}") if request else keys
+
+
+def index_removals(data: dict) -> tuple[dict[str, dict], list[str]]:
+    records = data.get("removals", [])
+    if not isinstance(records, list):
+        return {}, ["`removals` must be a list"]
+
+    index = {}
+    errors = []
+    for i, record in enumerate(records):
+        where = f"removals[{i}]"
+        if not isinstance(record, dict) or set(record) - {"name", "url", "repo", "request"}:
+            errors.append(f"{where}: expected `name`, `url`, `request`, and optional `repo`")
+            continue
+        name = record.get("name")
+        if not isinstance(name, str) or not name.strip():
+            errors.append(f"{where}: `name` must be a project name")
+            continue
+        if not URL_RE.fullmatch(str(record.get("url"))) or (
+            "repo" in record and not URL_RE.fullmatch(str(record["repo"]))
+        ):
+            errors.append(f"{where}: `url` and optional `repo` must be http(s) URLs")
+            continue
+        if not REMOVAL_REQUEST_RE.fullmatch(str(record.get("request"))):
+            errors.append(f"{where}: `request` must link to the GitHub removal request issue")
+            continue
+        keys = listing_keys(record)
+        if any(key in index for key in keys):
+            errors.append(f"{where}: duplicate removal record for {name}")
+            continue
+        index.update(dict.fromkeys(keys, record))
+    return index, errors
+
+
 def validate(data) -> tuple[list[dict], list[str]]:
-    errors: list[str] = []
     if not isinstance(data, dict) or not isinstance(data.get("projects"), list):
         return [], ["top level must be a mapping with a `projects:` list"]
+    removals, errors = index_removals(data)
     projects = data["projects"]
+    validated_projects = []
     seen: set[str] = set()
+    used_requests: set[str] = set()
     names = {str(p.get("name")).casefold(): p for p in projects if isinstance(p, dict)}
     for i, p in enumerate(projects):
         where = f"projects[{i}]"
@@ -122,8 +170,11 @@ def validate(data) -> tuple[list[dict], list[str]]:
         where = f"{where} ({name})" if name else where
         for key in sorted(set(p) - ENTRY_KEYS):
             errors.append(f"{where}: unknown key `{key}`")
-        for key in ("name", "url", "category", "tags", "evidence"):
+        for key in ("name", "url", "category"):
             if not p.get(key):
+                errors.append(f"{where}: missing `{key}`")
+        for key in ("tags", "evidence"):
+            if key not in p:
                 errors.append(f"{where}: missing `{key}`")
         if name:
             k = str(name).casefold()
@@ -133,13 +184,15 @@ def validate(data) -> tuple[list[dict], list[str]]:
         for key in ("url", "repo"):
             if p.get(key) and not URL_RE.match(str(p[key])):
                 errors.append(f"{where}: `{key}` is not an http(s) URL")
-        tags = p.get("tags") or []
+        tags = p.get("tags", [])
         if not isinstance(tags, list):
             errors.append(f"{where}: `tags` must be a list")
             tags = []
         for t in tags:
             if t not in TAGS:
                 errors.append(f"{where}: unknown tag `{t}` (known: {', '.join(TAGS)})")
+        if READDED in tags:
+            errors.append(f"{where}: `{READDED}` is computed from the removal record")
         if len(set(tags)) != len(tags):
             errors.append(f"{where}: repeated tag")
         if "state-funded" in tags and not p.get("funder"):
@@ -150,15 +203,27 @@ def validate(data) -> tuple[list[dict], list[str]]:
         if not isinstance(alts, list):
             errors.append(f"{where}: `alternatives` must be a list of project names")
             alts = []
-        if alts and not set(tags) & FLAGS.keys():
+        matches = {removals[key]["request"] for key in listing_keys(p) if key in removals}
+        removal = next(iter(matches)) if len(matches) == 1 else None
+        if len(matches) > 1:
+            errors.append(f"{where}: entry matches more than one removal record")
+        if "removal_request" in p and not (
+            removal and str(p["removal_request"]).casefold() == removal.casefold()
+        ):
+            errors.append(f"{where}: `removal_request` must link to its recorded removal issue")
+        if removal:
+            if removal in used_requests:
+                errors.append(f"{where}: a removal record can only apply to one active entry")
+            used_requests.add(removal)
+        if alts and not (set(tags) & FLAGS.keys() or removal):
             errors.append(f"{where}: `alternatives` only belong on flagged entries")
         for a in alts:
             target = names.get(str(a).casefold())
             if target is None:
                 errors.append(f"{where}: alternative `{a}` is not an entry in this list")
-            elif set(target.get("tags") or []) & FLAGS.keys():
+            elif set(target.get("tags") or []) & FLAGS.keys() or any(key in removals for key in listing_keys(target)):
                 errors.append(f"{where}: alternative `{a}` is itself flagged")
-        evidence = p.get("evidence") or []
+        evidence = p.get("evidence", [])
         if not isinstance(evidence, list):
             errors.append(f"{where}: `evidence` must be a list")
             evidence = []
@@ -219,7 +284,46 @@ def validate(data) -> tuple[list[dict], list[str]]:
                     f"{where}: `{t}` evidence weighs {total:g}, needs {need:g} "
                     f"(weights: {', '.join(f'{s} {w:g}' for s, w in weights.items())}; each URL counts once)"
                 )
-    return projects, errors
+        if removal:
+            p = {**p, "tags": [*tags, READDED], "removal_request": removal}
+        validated_projects.append(p)
+    return validated_projects, errors
+
+
+def validate_changes(previous: dict, current: dict, current_projects: list[dict]) -> list[str]:
+    previous_projects, errors = validate(previous)
+    if errors:
+        return [f"base catalog: {error}" for error in errors]
+
+    previous_records = previous.get("removals", [])
+    current_records = current.get("removals", [])
+    if current_records[:len(previous_records)] != previous_records:
+        return ["Existing removal records must be kept in order. Append new records at the end."]
+
+    new_records = [
+        {key: value for key, value in record.items() if key != "request"}
+        for record in current_records[len(previous_records):]
+    ]
+    current_keys = {key for project in current_projects for key in listing_keys(project)}
+    current_requests = {project.get("removal_request") for project in current_projects}
+    for project in previous_projects:
+        name = project["name"]
+        if READDED in project["tags"]:
+            if project["removal_request"] not in current_requests:
+                errors.append(f"{name}: readded projects cannot be removed again or lose their removal record")
+            continue
+        if not current_keys.isdisjoint(listing_keys(project)):
+            continue
+        identity = {key: project[key] for key in ("name", "url", "repo") if project.get(key)}
+        if not is_chill(project):
+            errors.append(f"{name}: only projects with zero flags can be removed")
+        elif identity not in new_records:
+            errors.append(f"{name}: removal needs a record with the project's name, URL, and any repo")
+        else:
+            new_records.remove(identity)
+    for record in new_records:
+        errors.append(f"{record['name']}: new removal records must match a project removed in this change")
+    return errors
 
 
 def evidence_links(p: dict, tags: set[str]) -> str:
@@ -284,6 +388,21 @@ def render(projects: list[dict]) -> str:
         for p in stressed:
             out.append(
                 f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} | {alt_cell(p, by_name)} |"
+            )
+    else:
+        out.append(EMPTY)
+    out.append("")
+
+    readded = sorted((p for p in projects if READDED in p["tags"]), key=key)
+    out.append("## Readded projects\n")
+    out.append("These projects returned to the catalog after an approved removal request.\n")
+    if readded:
+        out.append("| Project | Category | Labels | Prior removal | Alternatives |")
+        out.append("|---|---|---|---|---|")
+        for p in readded:
+            out.append(
+                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} "
+                f"| [Removal request]({p['removal_request']}) | {alt_cell(p, by_name)} |"
             )
     else:
         out.append(EMPTY)
@@ -431,7 +550,7 @@ def render(projects: list[dict]) -> str:
 
 # Warnings first (high cortisol leads), then the good stuff.
 SECTION_ORDER = ["High cortisol", "Bans AI contributions", "Vague AI rules", "Hostile maintainers",
-                 "Politics in the repo", "State funded", "Alternatives", "Chill projects", "Welcomes AI"]
+                 "Politics in the repo", "State funded", "Readded projects", "Alternatives", "Chill projects", "Welcomes AI"]
 
 
 def order_sections(text: str) -> str:
@@ -443,13 +562,26 @@ def order_sections(text: str) -> str:
 
 
 def main() -> int:
-    check = "--check" in sys.argv[1:]
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="check the catalog and README without writing")
+    parser.add_argument("--base", help="Git revision of the catalog before this change")
+    args = parser.parse_args()
     try:
         data = yaml.safe_load(DATA.read_text(encoding="utf-8"))
     except (yaml.YAMLError, ValueError) as exc:
         print(f"error: {DATA.name} is not valid YAML: {exc}", file=sys.stderr)
         return 1
     projects, errors = validate(data)
+    if args.base and not errors:
+        try:
+            base_catalog = subprocess.check_output(
+                ["git", "show", f"{args.base}:data/projects.yaml"], cwd=ROOT, encoding="utf-8", stderr=subprocess.PIPE
+            )
+            previous = yaml.safe_load(base_catalog)
+        except (OSError, subprocess.CalledProcessError, yaml.YAMLError, ValueError) as exc:
+            print(f"error: could not read the base catalog at {args.base}: {exc}", file=sys.stderr)
+            return 1
+        errors = validate_changes(previous, data, projects)
     if errors:
         for e in errors:
             print(f"error: {e}", file=sys.stderr)
@@ -464,7 +596,7 @@ def main() -> int:
     _, tail = rest.split(END, 1)
     new = f"{head}{BEGIN}\n\n{render(projects)}\n{END}{tail}"
 
-    if check:
+    if args.check:
         if new != readme:
             print("error: README.md is out of date; run `python tools/build_readme.py`", file=sys.stderr)
             return 1

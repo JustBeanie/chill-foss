@@ -88,6 +88,7 @@ Every tag on an entry needs at least one evidence link, and every link must be a
 | `state-funded` | The project's own sponsor or funding page, or the funder's published grant listing that names the project |
 | `political-statement` | The project's own site or repo (README, homepage banner, release notes), or its community spaces at lower weight. See [Evidence weight](#evidence-weight) |
 | `hostile-maintainers` | The project's own spaces, or maintainers' personal social media at lower weight. See [Evidence weight](#evidence-weight) |
+| `readded` | The catalog's record of the approved GitHub removal request. The generator assigns this flag. |
 
 ### Evidence weight
 
@@ -204,7 +205,11 @@ We remove a listing only when a maintainer of the listed project requests remova
 
 If the request identifies an inaccurate flag, apply the corrections policy before checking whether the project meets the removal threshold.
 
-A removed project may be listed again later under the usual criteria. [Listing criteria](FAQ.md#what-gets-listed)
+Removal is available once. A project that returns under the usual listing criteria gets a permanent `readded` flag that counts toward High cortisol. [Listing criteria](FAQ.md#what-gets-listed)
+
+When approving a removal, delete the entry and append its `name`, `url`, optional `repo`, and GitHub issue URL as `request` to `removals:` in `data/projects.yaml`. Keep earlier removal records in place. When relisting a project, the generator matches its previous name or source. If both changed, use `removal_request:` on the relisted entry to link the original request.
+
+Run `python tools/build_readme.py --base origin/main` to validate the change and regenerate the README before opening the PR.
 
 ## Tone
 
