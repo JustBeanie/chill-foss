@@ -229,6 +229,8 @@ Under the standard term, remove the active catalog flag when the window ends. Re
 
 A `hostile-maintainers` flag supported by a qualifying public finding of illegal conduct stays active by default with no scheduled expiry. This is the only exception to the expiry rules above. Discretionary removal follows the [anonymous vote policy](#discretionary-decisions).
 
+If a public finding cited in the catalog is retracted, overturned, or otherwise withdrawn, please file a correction. Identify the finding and link to the official record of the change when available. [Catalog correction form](https://github.com/JustBeanie/chill-foss/issues/new?template=correction.yml)
+
 Correct any unsupported claim under the [corrections policy](#corrections-policy). If no qualifying public finding remains after the correction, apply the standard flag and expiry rules to the remaining evidence.
 
 ## Alternatives
