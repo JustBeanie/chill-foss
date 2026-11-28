@@ -70,6 +70,12 @@ def badge(tag: str) -> str:
     return f'<img src="badges/{tag}.svg" alt="{label}" height="20">'
 
 
+def all_badges(p: dict) -> str:
+    """Every label on a project: positive tags first, then flags (plus computed high cortisol)."""
+    pos = " ".join(badge(t) for t in p["tags"] if t in POSITIVE)
+    return " ".join(x for x in (pos, flag_badges(p)) if x)
+
+
 def flag_badges(p: dict) -> str:
     flags = [t for t in p["tags"] if t in FLAGS]
     if len(flags) >= HIGH_CORTISOL_MIN:
@@ -239,11 +245,11 @@ def render(projects: list[dict]) -> str:
         "if you have a source, open a PR.\n"
     )
     if chill:
-        out.append("| Project | Category | Tags |")
+        out.append("| Project | Category | Labels |")
         out.append("|---|---|---|")
         for p in chill:
             tags = [t for t in p["tags"] if t in POSITIVE]
-            out.append(f"| {name_cell(p)} | {cell(p['category'])} | {' '.join(badge(t) for t in tags)} |")
+            out.append(f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} |")
     else:
         out.append("_Nothing listed yet. Mellow is waiting patiently._")
     out.append("")
@@ -257,11 +263,11 @@ def render(projects: list[dict]) -> str:
         "of chamomile. Computed from the flags below, never set by hand.\n"
     )
     if stressed:
-        out.append("| Project | Category | Flags | Alternatives |")
+        out.append("| Project | Category | Labels | Alternatives |")
         out.append("|---|---|---|---|")
         for p in stressed:
             out.append(
-                f"| {name_cell(p)} | {cell(p['category'])} | {flag_badges(p)} | {alt_cell(p, by_name)} |"
+                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} | {alt_cell(p, by_name)} |"
             )
     else:
         out.append(EMPTY)
@@ -273,13 +279,12 @@ def render(projects: list[dict]) -> str:
         out.append("_Nothing listed yet. Mellow is waiting patiently._\n")
     for category in sorted({p["category"] for p in welcome}, key=str.casefold):
         out.append(f"### {category}\n")
-        out.append("| Project | Tags | Evidence | Flags |")
+        out.append("| Project | Labels | Evidence |")
         out.append("|---|---|---|---|")
         for p in sorted((p for p in welcome if p["category"] == category), key=key):
             tags = [t for t in p["tags"] if t in POSITIVE]
             out.append(
-                f"| {name_cell(p)} | {' '.join(badge(t) for t in tags)} "
-                f"| {evidence_links(p, set(tags))} | {flag_badges(p)} |"
+                f"| {name_cell(p)} | {all_badges(p)} | {evidence_links(p, set(tags))} |"
             )
         out.append("")
 
@@ -291,11 +296,11 @@ def render(projects: list[dict]) -> str:
         "on its own is not a ban and is not listed here.\n"
     )
     if bans:
-        out.append("| Project | Category | Policy | Alternatives |")
-        out.append("|---|---|---|---|")
+        out.append("| Project | Category | Labels | Policy | Alternatives |")
+        out.append("|---|---|---|---|---|")
         for p in bans:
             out.append(
-                f"| {name_cell(p)} | {cell(p['category'])} | {evidence_links(p, {'bans-ai'})} "
+                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} | {evidence_links(p, {'bans-ai'})} "
                 f"| {alt_cell(p, by_name)} |"
             )
     else:
@@ -312,11 +317,11 @@ def render(projects: list[dict]) -> str:
         "[FAQ](FAQ.md#whats-a-vague-ai-policy).\n"
     )
     if vague:
-        out.append("| Project | Category | The vague part | Alternatives |")
-        out.append("|---|---|---|---|")
+        out.append("| Project | Category | Labels | The vague part | Alternatives |")
+        out.append("|---|---|---|---|---|")
         for p in vague:
             out.append(
-                f"| {name_cell(p)} | {cell(p['category'])} | {evidence_links(p, {'vague-ai-policy'})} "
+                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} | {evidence_links(p, {'vague-ai-policy'})} "
                 f"| {alt_cell(p, by_name)} |"
             )
     else:
@@ -330,11 +335,11 @@ def render(projects: list[dict]) -> str:
         "funder, nothing more; see the [FAQ](FAQ.md#why-track-funding).\n"
     )
     if funded:
-        out.append("| Project | Category | Funder | Source | Note | Alternatives |")
-        out.append("|---|---|---|---|---|---|")
+        out.append("| Project | Category | Labels | Funder | Source | Note | Alternatives |")
+        out.append("|---|---|---|---|---|---|---|")
         for p in funded:
             out.append(
-                f"| {name_cell(p)} | {cell(p['category'])} | {cell(p['funder'])} "
+                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} | {cell(p['funder'])} "
                 f"| {evidence_links(p, {'state-funded'})} | {cell(p.get('note', ''))} "
                 f"| {alt_cell(p, by_name)} |"
             )
@@ -354,13 +359,13 @@ def render(projects: list[dict]) -> str:
         "[FAQ](FAQ.md#what-counts-as-hostile-maintainers).\n"
     )
     if hostile:
-        out.append("| Project | Category | Reporters | Proof | Alternatives |")
-        out.append("|---|---|---|---|---|")
+        out.append("| Project | Category | Labels | Reporters | Proof | Alternatives |")
+        out.append("|---|---|---|---|---|---|")
         for p in hostile:
             n_rep = len({str(e.get("reporter")).strip().lstrip("@").casefold() for e in p["evidence"]
                          if e["tag"] == "hostile-maintainers" and e.get("reporter")})
             out.append(
-                f"| {name_cell(p)} | {cell(p['category'])} | {n_rep} "
+                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} | {n_rep} "
                 f"| {evidence_links(p, {'hostile-maintainers'})} | {alt_cell(p, by_name)} |"
             )
     else:
@@ -376,11 +381,11 @@ def render(projects: list[dict]) -> str:
         "accounts. See the [FAQ](FAQ.md#why-flag-political-statements).\n"
     )
     if political:
-        out.append("| Project | Category | Source | Alternatives |")
-        out.append("|---|---|---|---|")
+        out.append("| Project | Category | Labels | Source | Alternatives |")
+        out.append("|---|---|---|---|---|")
         for p in political:
             out.append(
-                f"| {name_cell(p)} | {cell(p['category'])} "
+                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} "
                 f"| {evidence_links(p, {'political-statement'})} | {alt_cell(p, by_name)} |"
             )
     else:

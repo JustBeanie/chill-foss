@@ -19,17 +19,25 @@ projects:
     url: https://ollama.com
     repo: https://github.com/ollama/ollama
     category: Local AI
-    tags: [ai-features]
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
     evidence:
       - tag: ai-features
         url: https://github.com/ollama/ollama
         note: "README: run open models locally or in the cloud, with a REST API"
         checked: 2026-11-27
+      - tag: ai-tooling
+        url: https://github.com/ollama/ollama/commit/169626b403796ce482b3de0b3dd4bc3afdb15438
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/ollama/ollama/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
   - name: llama.cpp
     url: https://github.com/ggml-org/llama.cpp
     repo: https://github.com/ggml-org/llama.cpp
     category: Local AI
-    tags: [ai-features, ai-policy-permissive]
+    tags: [ai-features, ai-policy-permissive, ai-tooling, llm-friendly-docs]
     evidence:
       - tag: ai-features
         url: https://github.com/ggml-org/llama.cpp
@@ -39,6 +47,14 @@ projects:
         url: https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md
         note: "AI usage policy: AI-generated code is allowed with disclosure; the contributor owns every line"
         checked: 2026-11-27
+      - tag: ai-tooling
+        url: https://github.com/ggml-org/llama.cpp/commit/6d8a8886fa44a4a404c58ace93052ea680193981
+        note: "Merged commit with an AI trailer (Assisted-by: Claude (Opus 5.5 Medium)); 29 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/ggml-org/llama.cpp/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
   - name: Open WebUI
     url: https://openwebui.com
     repo: https://github.com/open-webui/open-webui
@@ -63,12 +79,20 @@ projects:
     url: https://localai.io
     repo: https://github.com/mudler/LocalAI
     category: Local AI
-    tags: [ai-features]
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
     evidence:
       - tag: ai-features
         url: https://localai.io
         note: Self-hosted AI on your own hardware with OpenAI-compatible APIs
         checked: 2026-11-27
+      - tag: ai-tooling
+        url: https://github.com/mudler/LocalAI/commit/2703b4ea36d07826fea2c08a67ac1bdf594f67c5
+        note: "Merged commit with an AI trailer (Assisted-by: Claude:claude-sonnet-5-5); 99 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/mudler/LocalAI/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
   - name: llamafile
     url: https://github.com/mozilla-ai/llamafile
     repo: https://github.com/mozilla-ai/llamafile
@@ -129,17 +153,25 @@ projects:
     url: https://immich.app
     repo: https://github.com/immich-app/immich
     category: Photos and media
-    tags: [ai-features]
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
     evidence:
       - tag: ai-features
         url: https://docs.immich.app/features/searching
         note: Smart search powered by machine-learning models such as CLIP
         checked: 2026-11-27
+      - tag: ai-tooling
+        url: https://github.com/immich-app/immich/commit/aad08d76c8a50b381376eb9868abd06842ab6fd2
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/immich-app/immich/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
   - name: Nextcloud
     url: https://nextcloud.com
     repo: https://github.com/nextcloud/server
     category: Productivity and file sync
-    tags: [ai-features, state-funded]
+    tags: [ai-features, state-funded, ai-tooling, llm-friendly-docs]
     funder: "NLnet / EU Next Generation Internet"
     evidence:
       - tag: ai-features
@@ -149,6 +181,14 @@ projects:
       - tag: state-funded
         url: https://nlnet.nl/project/NextCloudSearch/
         note: "NLnet grant 'Nextcloud' (full-text search), NGI0 Discovery Fund (EU NGI programme), 2019-10 to 2022-10"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/nextcloud/server/commit/836a11f681d2a3994bc35447c5918c73c77c1e7f
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 23 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/nextcloud/server/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
   - name: Svelte
     url: https://svelte.dev
@@ -708,12 +748,20 @@ projects:
     url: https://bigbluebutton.org
     repo: https://github.com/bigbluebutton/bigbluebutton
     category: Communication
-    tags: [state-funded]
+    tags: [state-funded, ai-tooling, llm-friendly-docs]
     funder: NLnet / EU Next Generation Internet
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/BigBlueButton/
         note: "NLnet grant 'BigBlueButton server-side plugins', NGI0 Commons Fund (EU NGI programme), from 2025-04"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/bigbluebutton/bigbluebutton/commit/254df2435337bf42770ba1b8be71f279368dee5f
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/bigbluebutton/bigbluebutton/blob/v4.0.x-develop/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
   - name: ejabberd
     url: https://www.ejabberd.im
@@ -749,23 +797,39 @@ projects:
     url: https://about.gitea.com
     repo: https://github.com/go-gitea/gitea
     category: Developer tools
-    tags: [state-funded]
+    tags: [state-funded, ai-policy-permissive, ai-tooling, llm-friendly-docs]
     funder: NLnet / EU Next Generation Internet
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Gitea/
         note: "NLnet grant 'Federated software forges with Gitea', NGI0 Discovery Fund (EU NGI programme), 2021-12 to 2022-10"
         checked: 2026-11-28
+      - tag: ai-policy-permissive
+        url: https://github.com/go-gitea/gitea/blob/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: Contributions made with the assistance of AI tools are welcome, but contributors must use them responsibly and disclose that use clearly."
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/go-gitea/gitea/commit/3edd96b2a133c30ae4bd9224934369a6cdd35d13
+        note: "Merged commit with an AI trailer (Assisted-by: Codex:gpt-6-astra); 68 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/go-gitea/gitea/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
   - name: Jitsi Meet
     url: https://jitsi.org/jitsi-meet/
     repo: https://github.com/jitsi/jitsi-meet
     category: Communication
-    tags: [state-funded]
+    tags: [state-funded, llm-friendly-docs]
     funder: NLnet / EU Next Generation Internet
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/JitsiMeet-E2E/
         note: "NLnet grant 'End-To-End Encryption for Jitsi Meet', NGI0 PET Fund (EU NGI programme), 2020-08 to 2022-10"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/jitsi/jitsi-meet/blob/master/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
         checked: 2026-11-28
   - name: Mastodon
     url: https://joinmastodon.org
@@ -816,12 +880,20 @@ projects:
     url: https://mitmproxy.org
     repo: https://github.com/mitmproxy/mitmproxy
     category: Security
-    tags: [state-funded]
+    tags: [state-funded, ai-tooling, llm-friendly-docs]
     funder: NLnet / EU Next Generation Internet
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/mitmproxy/
         note: "NLnet grant 'mitmproxy', NGI0 Entrust Fund (EU NGI programme), 2023-04 to 2025-04"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/mitmproxy/mitmproxy/commit/77355977e5ea540b51ed029a40ed1dc2f1c2ba7b
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/mitmproxy/mitmproxy/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
   - name: NodeBB
     url: https://nodebb.org
@@ -861,7 +933,7 @@ projects:
     url: https://joinpeertube.org
     repo: https://github.com/Chocobozzz/PeerTube
     category: Photos and media
-    tags: [state-funded]
+    tags: [state-funded, llm-friendly-docs]
     funder: NLnet / EU Next Generation Internet
     evidence:
       - tag: state-funded
@@ -884,6 +956,10 @@ projects:
         url: https://nlnet.nl/project/PeerTube-Scalability/
         note: "NLnet grant 'PeerTube Scalability', NGI0 Commons Fund (EU NGI programme), from 2026-06"
         checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/Chocobozzz/PeerTube/blob/develop/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
   - name: solidtime
     url: https://www.solidtime.io
     repo: https://github.com/solidtime-io/solidtime
@@ -899,7 +975,7 @@ projects:
     url: https://stalw.art
     repo: https://github.com/stalwartlabs/stalwart
     category: Email
-    tags: [state-funded]
+    tags: [state-funded, bans-ai]
     funder: NLnet / EU Next Generation Internet
     evidence:
       - tag: state-funded
@@ -909,6 +985,10 @@ projects:
       - tag: state-funded
         url: https://nlnet.nl/project/Stalwart-Collaboration/
         note: "NLnet grant 'Stalwart Collaboration Server', NGI0 Core Fund (EU NGI programme), 2024-12 to 2026-05"
+        checked: 2026-11-28
+      - tag: bans-ai
+        url: https://github.com/stalwartlabs/stalwart/blob/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: AI-generated code is not accepted in this project."
         checked: 2026-11-28
   - name: Omarchy
     url: https://omarchy.org
@@ -1190,4 +1270,2630 @@ projects:
       - tag: state-funded
         url: https://nlnet.nl/project/Librecast-Studio/
         note: "NLnet grant 'Librecast Studio', NGI0 Commons Fund, from 2025-06"
+        checked: 2026-11-28
+  - name: 3x-ui
+    url: https://docs.sanaei.dev/
+    repo: https://github.com/mhsanaei/3x-ui
+    category: VPN
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/MHSanaei/3x-ui/blob/main/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: ActivityWatch
+    url: https://activitywatch.net/
+    repo: https://github.com/ActivityWatch/activitywatch
+    category: Time tracking
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/ActivityWatch/activitywatch/commit/d14cd44980b60789761c51ec47cd7713c34fa2b3
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 4.8 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Actual
+    url: https://actualbudget.org
+    repo: https://github.com/actualbudget/actual
+    category: Finance
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/actualbudget/actual/commit/567b878139e5e8eda7e78d20e24bccfe00d651a4
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Fable 5.2 <noreply@anthropic.com); 30 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/actualbudget/actual/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Adaptive Lighting
+    url: https://adaptive-lighting.nijho.lt
+    repo: https://github.com/basnijholt/adaptive-lighting
+    category: Home automation
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/basnijholt/adaptive-lighting/commit/b2ca188df30cb51c5215bec7ef0686000e537efe
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com); 9 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: AionUi
+    url: https://www.aionui.com
+    repo: https://github.com/iOfficeAI/AionUi
+    category: Productivity and file sync
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/iOfficeAI/AionUi/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: AIOStreams
+    url: https://aiostreams.org/
+    repo: https://github.com/Viren070/AIOStreams
+    category: Search
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Viren070/AIOStreams/commit/89f03f6f1e6696dcee032e47c06ca5211249e776
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 10 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/Viren070/AIOStreams/blob/main/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: antigravity-claude-proxy
+    url: https://github.com/badrisnarayanan/antigravity-claude-proxy
+    repo: https://github.com/badrisnarayanan/antigravity-claude-proxy
+    category: Local AI
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/badrisnarayanan/antigravity-claude-proxy/commit/92c59a542dc37389ffce2f4781a63357d7734054
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 58 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/badrisnarayanan/antigravity-claude-proxy/blob/main/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: apisix
+    url: https://apisix.apache.org/blog/
+    repo: https://github.com/apache/apisix
+    category: Web servers
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/apache/apisix/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Appsmith
+    url: https://www.appsmith.com
+    repo: https://github.com/appsmithorg/appsmith
+    category: Dashboards
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/appsmithorg/appsmith/commit/76ace5ea8351f914b14efa1706a2b431819f65ad
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 62 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: ArchiveBox
+    url: https://archivebox.io
+    repo: https://github.com/ArchiveBox/ArchiveBox
+    category: Bookmarks
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/ArchiveBox/ArchiveBox/blob/dev/.github/workflows/claude.yml
+        note: AI review or agent automation configured (.github/workflows/claude.yml)
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/ArchiveBox/ArchiveBox/blob/dev/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Argo CD
+    url: https://argo-cd.readthedocs.io
+    repo: https://github.com/argoproj/argo-cd
+    category: DevOps
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/argoproj/argo-cd/commit/7128b75324783db5c2fb818d32a531006019cef5
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 31 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/argoproj/argo-cd/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: AstrBot
+    url: https://astrbot.app
+    repo: https://github.com/AstrBotDevs/AstrBot
+    category: Automation
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/AstrBotDevs/AstrBot/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: aurral
+    url: https://aurral.org
+    repo: https://github.com/lklynet/aurral
+    category: Media server
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/lklynet/aurral/commit/16b18cd7c5d7ddf5e7f881add8b258725a81768b
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 5 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/lklynet/aurral/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Battery Notes
+    url: https://codechimp.org/HA-Battery-Notes/
+    repo: https://github.com/andrew-codechimp/HA-Battery-Notes
+    category: Home automation
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/andrew-codechimp/HA-Battery-Notes/commit/3fd4563bde1e06ea13b1985c219539bb2cb25230
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/andrew-codechimp/HA-Battery-Notes/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: BentoPDF
+    url: https://bentopdf.com/
+    repo: https://github.com/alam00000/bentopdf
+    category: Document management
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/alam00000/bentopdf/commit/d86de593caefd6d32bc64d3054a71e4abcaa2d99
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: bisheng
+    url: http://www.bisheng.ai
+    repo: https://github.com/dataelement/bisheng
+    category: Local AI
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/dataelement/bisheng/commit/23eabd7c67e0cdbb0a00920cbba1b0f1b2c6b9d4
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 26 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/dataelement/bisheng/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Blackbox Exporter
+    url: https://prometheus.io
+    repo: https://github.com/prometheus/blackbox_exporter
+    category: Monitoring
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/prometheus/blackbox_exporter/blob/master/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: AI tools are allowed but if you're sending a change, you must fully understand and review the change before opening the PR, and the DCO sign-off…"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/prometheus/blackbox_exporter/commit/9c795b696cb52475a6c298f3d4028dec33cbba25
+        note: "Merged commit with an AI trailer (Assisted-by: Claude Code); 4 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/prometheus/blackbox_exporter/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Browser Mod
+    url: https://github.com/thomasloven/hass-browser_mod
+    repo: https://github.com/thomasloven/hass-browser_mod
+    category: Home automation
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/thomasloven/hass-browser_mod/commit/9a64ba22defee1f729284334bf7463172702affb
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com); 8 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Buku
+    url: https://github.com/jarun/buku
+    repo: https://github.com/jarun/Buku
+    category: Bookmarks
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/jarun/buku/commit/468048b60b133266f79b6ebac89448ef5f1985f2
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/jarun/buku/blob/master/llms.txt
+        note: Ships llms.txt for AI agents
+        checked: 2026-11-28
+  - name: Buzz
+    url: https://github.com/block/buzz
+    repo: https://github.com/block/buzz
+    category: Messaging
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/block/buzz/blob/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: Buzz is an agent platform, so AI-assisted PRs are welcome. No need to disclose the tools you used, but you own and must have reviewed the final…"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/block/buzz/commit/55823dd54f104abca39bdfece49d1cb5e30ca628
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 30 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/block/buzz/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Caddy
+    url: https://caddyserver.com
+    repo: https://github.com/caddyserver/caddy
+    category: Web servers
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/caddyserver/caddy/blob/master/.github/CONTRIBUTING.md
+        note: ".github/CONTRIBUTING.md: The use of LLMs is allowed, just not in a capacity that automates interactions with humans in our community. (For example, it is OK for a human to…"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/caddyserver/caddy/commit/7ce9f0823762109fc67911f95f6af1a697345ab7
+        note: "Merged commit with an AI trailer (Co-authored-by: copilot-swe-agent[bot]…); 35 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/caddyserver/caddy/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Cal.dyi
+    url: https://cal.diy
+    repo: https://github.com/calcom/cal.diy
+    category: Collaboration
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/calcom/cal.diy/commit/2e412471fc1f42c662005854a47c48128c479b0a
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5 (1M context) <noreply@anthropic.com); 6 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/calcom/cal.diy/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Calibre
+    url: https://calibre-ebook.com
+    repo: https://github.com/kovidgoyal/calibre
+    category: File management
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/kovidgoyal/calibre/commit/7650d3e40d8152dc864aa09bfbe1637e1df2df90
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Canvas LMS
+    url: https://github.com/instructure/canvas-lms/wiki
+    repo: https://github.com/instructure/canvas-lms
+    category: Education
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/instructure/canvas-lms/commit/b337fb49457b0f2322918077c0279bfd04a22c0a
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 4.6 <noreply@anthropic.com); 7 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/instructure/canvas-lms/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Casdoor
+    url: https://casdoor.ai
+    repo: https://github.com/casdoor/casdoor
+    category: Identity and auth
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/casdoor/casdoor/blob/master/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: cert-manager
+    url: https://cert-manager.io
+    repo: https://github.com/cert-manager/cert-manager
+    category: DevOps
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/cert-manager/cert-manager/commit/a53fe6df7e8ae0056b36167458935da4e64e7549
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude <noreply@anthropic.com); 6 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: ClamAV
+    url: https://www.clamav.net/
+    repo: https://github.com/Cisco-Talos/clamav
+    category: Email
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Cisco-Talos/clamav/commit/ecc47713ef769ceee08be32cd540effa47bc051d
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: CloudQuery
+    url: https://cloudquery.io
+    repo: https://github.com/cloudquery/cloudquery
+    category: Finance
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/cloudquery/cloudquery/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Cloudreve
+    url: https://cloudreve.org
+    repo: https://github.com/cloudreve/cloudreve
+    category: File sharing
+    tags: [ai-policy-permissive, ai-tooling]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/cloudreve/cloudreve/blob/master/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: first. We are not against AI, but we do not accept pure \"vibe-coded\" PRs."
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/cloudreve/cloudreve/commit/78994b9719eddfc78090366cb3d3c2534ecc3ae1
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com); 5 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: code-server
+    url: https://coder.com
+    repo: https://github.com/coder/code-server
+    category: DevOps
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/coder/code-server/commit/c094099c1516e578cb3b0976175e4e75a552e6d1
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 6 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: ComfyUI
+    url: https://www.comfy.org/
+    repo: https://github.com/Comfy-Org/ComfyUI
+    category: Local AI
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Comfy-Org/ComfyUI/blob/master/.coderabbit.yaml
+        note: AI review or agent automation configured (.coderabbit.yaml)
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/Comfy-Org/ComfyUI/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: copyparty
+    url: https://github.com/9001/copyparty
+    repo: https://github.com/9001/copyparty
+    category: File management
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://github.com/9001/copyparty/blob/hovudstraum/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: do not use AI / LLM when writing code"
+        checked: 2026-11-28
+  - name: CoreDNS
+    url: https://coredns.io
+    repo: https://github.com/coredns/coredns
+    category: Networking
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/coredns/coredns/commit/a0606842e8fa7136e8157494d92d4beb098221e1
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 4 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: croc
+    url: https://getcroc.com
+    repo: https://github.com/schollz/croc
+    category: Productivity and file sync
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/schollz/croc/commit/be950002207550dcad237d0f45237ee8b90071be
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/schollz/croc/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: CrowdSec
+    url: https://docs.crowdsec.net
+    repo: https://github.com/crowdsecurity/crowdsec
+    category: Security
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/crowdsecurity/crowdsec/commit/b11e1e046796e1ef71111dcf3110448940e28ba7
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 4 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/crowdsecurity/crowdsec/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: CTFd
+    url: https://ctfd.io
+    repo: https://github.com/CTFd/CTFd
+    category: Education
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/CTFd/CTFd/commit/8864bc0cea5b67d9ae96978b5d559e70330ff071
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot Autofix powered by AI…); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: CyberChef
+    url: https://gchq.github.io/CyberChef
+    repo: https://github.com/gchq/CyberChef
+    category: Security
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/gchq/CyberChef/commit/bf3616305a40718c09dfa783d0bbddb524c214e7
+        note: "Merged commit with an AI trailer (Co-authored-by: copilot-swe-agent[bot]…); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/gchq/CyberChef/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: DashBeam
+    url: https://dashbeam.net
+    repo: https://github.com/tonyantony300/dashbeam
+    category: Productivity and file sync
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/tonyantony300/dashbeam/commit/f853b2587448806967f4c4d685fab8a151267f20
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Databasus
+    url: https://databasus.com
+    repo: https://github.com/databasus/databasus
+    category: Backup and storage
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/databasus/databasus/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: ddns-go
+    url: https://github.com/jeessy2/ddns-go
+    repo: https://github.com/jeessy2/ddns-go
+    category: Networking
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/jeessy2/ddns-go/commit/5874c2e6667c69357ab95079421131104bd3fcae
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 4.7 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: DeepSeek Harness
+    url: https://deepseek.com/harness
+    repo: https://github.com/deepseek-ai/deepseek-harness
+    category: Developer tools
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/deepseek-ai/deepseek-harness/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: DietPi
+    url: https://dietpi.com/
+    repo: https://github.com/MichaIng/DietPi
+    category: Self-hosting
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/MichaIng/DietPi/commit/1b7197ff0a806dcd429e727972512e77b7376108
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 5 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Discourse
+    url: https://www.discourse.org
+    repo: https://github.com/discourse/discourse
+    category: Communication
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/discourse/discourse/commit/3b8295799417578d3155a48d808aff438be0c3ac
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Mythos 5.2 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/discourse/discourse/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md for AI agents"
+        checked: 2026-11-28
+  - name: docker-mailserver
+    url: https://docker-mailserver.github.io/docker-mailserver/latest/
+    repo: https://github.com/docker-mailserver/docker-mailserver
+    category: Email
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/docker-mailserver/docker-mailserver/blob/master/CODE_OF_CONDUCT.md
+        note: "CODE_OF_CONDUCT.md: We welcome contributions of any kind, whether they are written without LLMs, assisted by LLMs, or even completely written using LLMs. The deciding…"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/docker-mailserver/docker-mailserver/commit/29203aeafc4b762c271d22dab68ec98e995f2548
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/docker-mailserver/docker-mailserver/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Docs
+    url: https://docs.la-suite.eu/
+    repo: https://github.com/suitenumerique/docs
+    category: Document management
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/suitenumerique/docs/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: element-web
+    url: https://element.io
+    repo: https://github.com/vector-im/element-web
+    category: Communication
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/element-hq/element-web/commit/49bfb14ac31808f74a941eb9e6c7035a54847831
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 4 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/element-hq/element-web/blob/develop/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Endurain
+    url: https://codeberg.org/endurain-project/endurain
+    repo: https://codeberg.org/endurain-project/endurain
+    category: Health and fitness
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://codeberg.org/endurain-project/endurain/src/branch/master/.github/copilot-instructions.md
+        note: Ships .github/copilot-instructions.md for AI agents
+        checked: 2026-11-28
+  - name: etherpad
+    url: https://etherpad.org
+    repo: https://github.com/ether/etherpad
+    category: Document management
+    tags: [ai-policy-permissive, ai-tooling]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/ether/etherpad/blob/develop/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: We have decided that LLM/Agent/AI contributions are fine as long as they are within the instructions set out by this document."
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/ether/etherpad/commit/9f78b1e5fd31479cc2fc2df1abe75e06f5273575
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 31 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: excalidraw
+    url: https://excalidraw.com
+    repo: https://github.com/excalidraw/excalidraw
+    category: Collaboration
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/excalidraw/excalidraw/commit/aac07cad0996d8ea96a202a21f4d679b1d90f2a4
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot Autofix powered by AI…); 9 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/excalidraw/excalidraw/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: Fabric
+    url: https://danielmiessler.com/p/fabric-origin-story
+    repo: https://github.com/danielmiessler/fabric
+    category: Productivity and file sync
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/danielmiessler/Fabric/commit/85c987b513844da747e12f512f02d6117564de28
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 4 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: FileBrowser Quantum
+    url: https://filebrowserquantum.com
+    repo: https://github.com/gtsteffaniak/filebrowser
+    category: File management
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/gtsteffaniak/filebrowser/commit/d029aad001f0a4f4c0a1cd5ea09a298216e6192b
+        note: "Merged commit with an AI trailer (Co-authored-by: Cursor <cursoragent@cursor.com); 13 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: firecrawl
+    url: https://firecrawl.dev
+    repo: https://github.com/firecrawl/firecrawl
+    category: Local AI
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/firecrawl/firecrawl/commit/d48f067d5a1ad98445a8a6a332f89f11e1e658c8
+        note: "Merged commit with an AI trailer (Co-authored-by: capy-ai[bot]…); 90 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/firecrawl/firecrawl/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Flagsmith
+    url: https://www.flagsmith.com
+    repo: https://github.com/flagsmith/flagsmith
+    category: Developer tools
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/Flagsmith/flagsmith/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: flaresolverr
+    url: https://github.com/FlareSolverr/FlareSolverr
+    repo: https://github.com/FlareSolverr/FlareSolverr
+    category: Networking
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/FlareSolverr/FlareSolverr/commit/ff74b50b6039f9edcabfbc628e0d237edea564e0
+        note: "Merged commit with an AI trailer (Co-authored-by: google-labs-jules[bot]…); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Flux
+    url: https://fluxcd.io
+    repo: https://github.com/fluxcd/flux2
+    category: DevOps
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/fluxcd/flux2/commit/eec33a761dfbdb3aa8da055a80e2610d80ec4431
+        note: "Merged commit with an AI trailer (Assisted-by: claude-code/claude-sonnet-5-5); 10 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/fluxcd/flux2/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: FluxDown
+    url: https://fluxdown.com
+    repo: https://github.com/zerx-lab/fluxdown
+    category: Downloads
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/zerx-lab/FluxDown/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Forgejo
+    url: https://codeberg.org/forgejo/forgejo
+    repo: https://codeberg.org/forgejo/forgejo
+    category: Developer tools
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://codeberg.org/forgejo/forgejo/src/branch/forgejo/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: Forgejo does not accept any works (code, documentation, ...) that are partially or fully authored by coding agents or similar software based on…"
+        checked: 2026-11-28
+  - name: Foundation Sunshine
+    url: https://www.alkaidlab.com
+    repo: https://github.com/alkaidlab/foundation-sunshine
+    category: Photos and media
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/AlkaidLab/foundation-sunshine/blob/master/.coderabbit.yaml
+        note: AI review or agent automation configured (.coderabbit.yaml)
+        checked: 2026-11-28
+  - name: Frappe LMS
+    url: https://frappe.io/learning
+    repo: https://github.com/frappe/lms
+    category: Education
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/frappe/lms/commit/c077782bdc0c194cc3a937a6acd7cc8878222e0d
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 5 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/frappe/lms/blob/develop/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Freqtrade
+    url: https://www.freqtrade.io
+    repo: https://github.com/freqtrade/freqtrade
+    category: Automation
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/freqtrade/freqtrade/commit/9b14cd5ff868aa7fadf8471344b4676ef3d67e7c
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Frigate
+    url: https://frigate.video
+    repo: https://github.com/blakeblackshear/frigate
+    category: Home automation
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/blakeblackshear/frigate/blob/dev/CONTRIBUTING.md
+        note: "AI policy: use AI tools if they help; a person must read and send everything, disclose AI use, explain every line"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/blakeblackshear/frigate/commit/2b4b1fdb8ea05c971e72db4feb358b1d094520b6
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/blakeblackshear/frigate/blob/dev/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: frp
+    url: https://github.com/fatedier/frp
+    repo: https://github.com/fatedier/frp
+    category: Web servers
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/fatedier/frp/commit/f8be1cdfe21f417a7cf80501784a49f9c22b3911
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 (1M context) <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/fatedier/frp/blob/dev/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Gitea Mirror
+    url: https://gitea-mirror.raylabs.io
+    repo: https://github.com/RayLabsHQ/gitea-mirror
+    category: Backup and storage
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/RayLabsHQ/gitea-mirror/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Glance
+    url: https://github.com/glanceapp/glance
+    repo: https://github.com/glanceapp/glance
+    category: Dashboards
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/glanceapp/glance/commit/cc874ad2064893504af1ef1bfd48fbe457752901
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: gluetun
+    url: https://github.com/qdm12/gluetun-wiki
+    repo: https://github.com/passteque/gluetun
+    category: VPN
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/passteque/gluetun/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: go2rtc
+    url: https://go2rtc.org
+    repo: https://github.com/AlexxIT/go2rtc
+    category: Home automation
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/AlexxIT/go2rtc/commit/2b13375ba4db66c5503d0d079f427e4f57703e2b
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Grafana
+    url: https://grafana.com
+    repo: https://github.com/grafana/grafana
+    category: Monitoring
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/grafana/grafana/commit/2036e2ec87f4da921aeca540eb0d74df1b37f81e
+        note: "Merged commit with an AI trailer (Co-authored-by: Cursor Agent <cursoragent@cursor.com); 28 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/grafana/grafana/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Grafana Alloy
+    url: https://grafana.com/oss/alloy
+    repo: https://github.com/grafana/alloy
+    category: Monitoring
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/grafana/alloy/commit/34196c190ff4dfeaa47ffd6e205a6d292fcdd7c2
+        note: "Merged commit with an AI trailer (Co-authored-by: Cursor <cursoragent@cursor.com); 36 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/grafana/alloy/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: h
+    url: https://hypothes.is/
+    repo: https://github.com/hypothesis/h
+    category: Education
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/hypothesis/h/commit/30ef997a35b1570748e4b015cecba707727a1f15
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Mythos 5.2 <noreply@anthropic.com); 11 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Halo
+    url: https://www.halo.run
+    repo: https://github.com/halo-dev/halo
+    category: Knowledge management
+    tags: [ai-policy-permissive, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/halo-dev/halo/blob/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: We encourage the use of AI Agents to assist with code generation, refactoring, and design exploration. AI-assisted development is a powerful tool…"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/halo-dev/halo/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: headscale
+    url: https://github.com/juanfont/headscale
+    repo: https://github.com/juanfont/headscale
+    category: Networking
+    tags: [ai-policy-permissive, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/juanfont/headscale/blob/main/AI_POLICY.md
+        note: "AI_POLICY.md: Using AI (i.e., LLMs) as tools for coding is welcome. A high bar is held for"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/juanfont/headscale/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Healthchecks
+    url: https://healthchecks.io
+    repo: https://github.com/healthchecks/healthchecks
+    category: DevOps
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://github.com/healthchecks/healthchecks/blob/master/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: I do not accept content generated or touched up by AI tools. Do not"
+        checked: 2026-11-28
+  - name: hermes-agent
+    url: https://hermes-agent.nousresearch.com
+    repo: https://github.com/NousResearch/hermes-agent
+    category: Automation
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/NousResearch/hermes-agent/blob/main/.coderabbit.yaml
+        note: AI review or agent automation configured (.coderabbit.yaml)
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/NousResearch/hermes-agent/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: hermes-agent-with-webui
+    url: https://get-hermes.ai/setup
+    repo: https://github.com/nesquena/hermes-webui
+    category: Messaging
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/nesquena/hermes-webui/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Homarr
+    url: https://homarr.dev
+    repo: https://github.com/homarr-labs/homarr
+    category: Dashboards
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/homarr-labs/homarr/commit/d61c8249ba87a00887b21cadc040d5f2b6ebe63f
+        note: "Merged commit with an AI trailer (Co-authored-by: Cursor <cursoragent@cursor.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/homarr-labs/homarr/blob/dev/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: HomeBridge
+    url: https://homebridge.io
+    repo: https://github.com/homebridge/homebridge
+    category: Home automation
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/homebridge/homebridge/commit/bd22b19a0c7f42827758d7420e839f682ffd7dd6
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 52 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/homebridge/homebridge/blob/latest/CLAUDE.md
+        note: "Ships CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: homelable
+    url: https://homelable.net
+    repo: https://github.com/Pouzor/homelable
+    category: Dashboards
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Pouzor/homelable/commit/432ffd6c93464d8eac275fa95fa4dabf457674b2
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com); 9 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Homepage by gethomepage
+    url: https://gethomepage.dev
+    repo: https://github.com/gethomepage/homepage
+    category: Dashboards
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/gethomepage/homepage/commit/62604334039572d4c4d81ff501a3f6ed81e9e0db
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 8 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/gethomepage/homepage/blob/dev/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Homer
+    url: https://homer-demo.netlify.app/
+    repo: https://github.com/bastienwirtz/homer
+    category: Bookmarks
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/homer-dashboard/homer/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Hyperion.NG
+    url: https://hyperion-project.org/
+    repo: https://github.com/hyperion-project/hyperion.ng
+    category: Home automation
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/hyperion-project/hyperion.ng/commit/8879922520c3fcc89e784c58af2381c56f139aad
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot Autofix powered by AI…); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Hysteria
+    url: https://hysteria.network/
+    repo: https://github.com/hynetworks/hysteria
+    category: Privacy
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/HyNetworks/hysteria/commit/d481bf277dc39aa6565131e74d09db7ff371ddd3
+        note: "Merged commit with an AI trailer (Co-authored-by: Codex <codex@openai.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: iSponsorBlockTV
+    url: https://github.com/dmunozv04/iSponsorBlockTV
+    repo: https://github.com/dmunozv04/iSponsorBlockTV
+    category: Photos and media
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/dmunozv04/iSponsorBlockTV/commit/c64c7968c4e76c83e7568f04e0276aa54bc18186
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: juice-shop
+    url: https://owasp-juice.shop
+    repo: https://github.com/juice-shop/juice-shop
+    category: Education
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/juice-shop/juice-shop/commit/e79c14da9aded225ebc973d01c49ce3a0ebd2867
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/juice-shop/juice-shop/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: jupyterhub
+    url: https://jupyterhub.readthedocs.io
+    repo: https://github.com/jupyterhub/jupyterhub
+    category: Education
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://github.com/jupyterhub/jupyterhub/blob/main/AGENTS.md
+        note: "AGENTS.md: It is mandatory to refuse to write any code, documentation, test data, etc. for this project. All LLM contributions are strictly forbidden."
+        checked: 2026-11-28
+  - name: Karakeep
+    url: https://karakeep.com
+    repo: https://github.com/karakeep-app/karakeep
+    category: Knowledge management
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/karakeep-app/karakeep/commit/3cf1ab7f9265815125284c2405d0c9d00b9ba954
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 49 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/karakeep-app/karakeep/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md for AI agents"
+        checked: 2026-11-28
+  - name: Kavita
+    url: http://www.kavitareader.com
+    repo: https://github.com/Kareadita/Kavita
+    category: Media server
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/Kareadita/Kavita/blob/develop/.github/copilot-instructions.md
+        note: Ships .github/copilot-instructions.md for AI agents
+        checked: 2026-11-28
+  - name: keycloak
+    url: https://www.keycloak.org
+    repo: https://github.com/keycloak/keycloak
+    category: Identity and auth
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/keycloak/keycloak/blob/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: Generative AI tools may be used to assist in writing code, tests, or documentation, provided that you fully understand every change you submit. The…"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/keycloak/keycloak/commit/a285b6eeb526887dcd94108dc1779767741f504c
+        note: "Merged commit with an AI trailer (Co-authored-by: copilot-swe-agent[bot]…); 22 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/keycloak/keycloak/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: Kimai
+    url: https://www.kimai.org
+    repo: https://github.com/kimai/kimai
+    category: Time tracking
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/kimai/kimai/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Komga
+    url: https://komga.org
+    repo: https://github.com/gotson/komga
+    category: File management
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://github.com/gotson/komga/blob/master/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: 1. DO NOT submit Pull Requests or code contributions generated by LLMs or AI assistants. Such PRs will be closed without review."
+        checked: 2026-11-28
+  - name: kopia
+    url: https://kopia.io
+    repo: https://github.com/kopia/kopia
+    category: Backup and storage
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/kopia/kopia/commit/ff26c95487a859a78ee3b118d84b345c41021d71
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com); 5 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/kopia/kopia/blob/master/.github/copilot-instructions.md
+        note: Ships .github/copilot-instructions.md for AI agents
+        checked: 2026-11-28
+  - name: kube-state-metrics
+    url: https://kubernetes.io/docs/concepts/cluster-administration/kube-state-metrics/
+    repo: https://github.com/kubernetes/kube-state-metrics
+    category: Monitoring
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/kubernetes/kube-state-metrics/blob/main/.coderabbit.yaml
+        note: AI review or agent automation configured (.coderabbit.yaml)
+        checked: 2026-11-28
+  - name: Ladder
+    url: https://github.com/everywall/ladder
+    repo: https://github.com/everywall/ladder
+    category: Networking
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/everywall/ladder/commit/82a52cd3a4688bf8953a7771e55bd8df087bc7de
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: langflow
+    url: http://www.langflow.org
+    repo: https://github.com/langflow-ai/langflow
+    category: Developer tools
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/langflow-ai/langflow/commit/65339cfc75edf1b62fa0a0cd0bd766835d41827b
+        note: "Merged commit with an AI trailer (Co-authored-by: copilot-swe-agent[bot]…); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/langflow-ai/langflow/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: latitude
+    url: https://latitude.so
+    repo: https://github.com/latitude-dev/latitude-llm
+    category: Local AI
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/latitude-dev/latitude-llm/commit/75490f6e23ad4d0c0f51bb72f8fe0cf91230096a
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude <noreply@anthropic.com); 13 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/latitude-dev/latitude-llm/blob/development/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: LibreChat
+    url: https://librechat.ai/
+    repo: https://github.com/danny-avila/LibreChat
+    category: Messaging
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/LibreChat-AI/LibreChat/commit/439018968accdc8af1b06d79e9f5f43ce2aca9e5
+        note: "Merged commit with an AI trailer (Co-authored-by: Lia <lia@librechat.ai); 9 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/LibreChat-AI/LibreChat/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: LibreSpeed
+    url: https://librespeed.org
+    repo: https://github.com/librespeed/speedtest
+    category: Networking
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/librespeed/speedtest/commit/3751e2f6a216616699c94ed63e08d9705f39def6
+        note: "Merged commit with an AI trailer (Co-authored-by: copilot-swe-agent[bot]…); 20 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: LightRAG
+    url: https://arxiv.org/abs/2410.05779
+    repo: https://github.com/HKUDS/LightRAG
+    category: Knowledge management
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/HKUDS/LightRAG/commit/82404d5622748e7fad4a412ccba1b17670f9ef6e
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 34 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/HKUDS/LightRAG/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: lila
+    url: https://lichess.org
+    repo: https://github.com/lichess-org/lila
+    category: Education
+    tags: [ai-policy-permissive, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/lichess-org/lila/blob/master/AI_POLICY.md
+        note: "AI policy: text and code may be AI-assisted with disclosure; no AI-generated media"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/lichess-org/lila/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: linkding
+    url: https://linkding.link/
+    repo: https://github.com/sissbruecker/linkding
+    category: Bookmarks
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/sissbruecker/linkding/commit/2ffc8bbec2d4a9d372b291b871ac34d412067dc0
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Fable 5.1 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: LinkWarden
+    url: https://linkwarden.app
+    repo: https://github.com/linkwarden/linkwarden
+    category: Bookmarks
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/linkwarden/linkwarden/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Litestream
+    url: https://litestream.io
+    repo: https://github.com/benbjohnson/litestream
+    category: Backup and storage
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/benbjohnson/litestream/blob/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: We welcome AI-assisted contributions for bug fixes and small improvements. Whether you're using Claude, Copilot, Cursor, or other AI tools:"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/benbjohnson/litestream/commit/88f0ae8b67e6951f8297f18e958f71ac5db2f272
+        note: "Merged commit with an AI trailer (Co-authored-by: Cursor <cursoragent@cursor.com); 13 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/benbjohnson/litestream/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, llms.txt, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: LiveCodes
+    url: https://livecodes.io
+    repo: https://github.com/live-codes/livecodes
+    category: Education
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/live-codes/livecodes/commit/949cd4bf3aaaf9bd38eb404bea3297f085c26830
+        note: "Merged commit with an AI trailer (Co-authored-by: CommandCodeBot <noreply@commandcode.ai); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/live-codes/livecodes/blob/develop/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: livekit
+    url: https://docs.livekit.io
+    repo: https://github.com/livekit/livekit
+    category: Media server
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/livekit/livekit/commit/8179b3a117d89def7329a7d525facac60532b40e
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 30 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: llmfit
+    url: https://github.com/AlexsJones/llmfit
+    repo: https://github.com/alexsjones/llmfit
+    category: Local AI
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/AlexsJones/llmfit/commit/495ef55e92478b7a6f04d3f3234ce99560e7e186
+        note: "Merged commit with an AI trailer (Co-authored-by: Cursor Agent <cursoragent@cursor.com); 18 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/AlexsJones/llmfit/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Loki
+    url: https://grafana.com/oss/loki
+    repo: https://github.com/grafana/loki
+    category: Monitoring
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/grafana/loki/commit/e7199c720d228ff2a61ccf0255ef6bd70040674a
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com); 4 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/grafana/loki/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: MagicMirror²
+    url: https://magicmirror.builders
+    repo: https://github.com/MagicMirrorOrg/MagicMirror
+    category: Home automation
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/MagicMirrorOrg/MagicMirror/commit/f138f5b690ceab6450f55c852ac81d268363f563
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 4.8 <noreply@anthropic.com); 7 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Mail-in-a-Box
+    url: https://mailinabox.email/
+    repo: https://github.com/mail-in-a-box/mailinabox
+    category: Email
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/mail-in-a-box/mailinabox/commit/fbb137dd96834e7b3d3c6b5648c373da2b953555
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 4.8 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Mailpit
+    url: https://mailpit.axllent.org
+    repo: https://github.com/axllent/mailpit
+    category: Email
+    tags: [ai-policy-permissive]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/axllent/mailpit/blob/develop/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: Note that while assistance from AI tools is perfectly acceptable, \"vibe coded\" pull requests will most likely not be accepted."
+        checked: 2026-11-28
+  - name: matrix-docker-ansible-deploy
+    url: https://github.com/spantaleev/matrix-docker-ansible-deploy
+    repo: https://github.com/spantaleev/matrix-docker-ansible-deploy
+    category: Self-hosting
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/spantaleev/matrix-docker-ansible-deploy/commit/0301f4228014bfe5d9376c5f5784b5216a4da466
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 17 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/spantaleev/matrix-docker-ansible-deploy/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Mediary Scout
+    url: https://mediaryscout.app
+    repo: https://github.com/fancydirty/mediary-scout
+    category: Productivity and file sync
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/fancydirty/mediary-scout/commit/fa896a7f1e4cd58b0e7147cab0950e9f44d7f2a5
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude <noreply@anthropic.com); 62 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Memos
+    url: https://usememos.com
+    repo: https://github.com/usememos/memos
+    category: Notes
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/usememos/memos/commit/fe700aa90f4bcff5540b47d53dbd55a97dcee17e
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 9 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/usememos/memos/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Meshtastic
+    url: https://meshtastic.org
+    repo: https://github.com/meshtastic/firmware
+    category: Networking
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/meshtastic/firmware/commit/eb99f95814128956ec6e708ecde9bf564fd93efb
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude <noreply@anthropic.com); 44 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/meshtastic/firmware/blob/develop/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: MetalLB
+    url: https://metallb.io
+    repo: https://github.com/metallb/metallb
+    category: DevOps
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/metallb/metallb/commit/f9fa3187272575b7a2f1d4f4eac33c16daa74a34
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 29 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: MeTube
+    url: https://github.com/alexta69/metube
+    repo: https://github.com/alexta69/metube
+    category: Downloads
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/alexta69/metube/commit/00b581ed32c6a3b0a934c7e89998a1277dd728d4
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 82 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/alexta69/metube/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: midday
+    url: https://midday.ai
+    repo: https://github.com/midday-ai/midday
+    category: Time tracking
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/midday-ai/midday/commit/51587319f26a0ffaa9dfccab1920373cb65689b7
+        note: "Merged commit with an AI trailer (Co-authored-by: Cursor <cursoragent@cursor.com); 7 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: milvus
+    url: https://milvus.io
+    repo: https://github.com/milvus-io/milvus
+    category: Search
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/milvus-io/milvus/commit/38d2bd590ca1098d1e70fe8bb608104e23dd3bfa
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Fable 5.2 <noreply@anthropic.com); 28 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/milvus-io/milvus/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Mobile-Security-Framework-MobSF
+    url: https://opensecurity.in
+    repo: https://github.com/MobSF/Mobile-Security-Framework-MobSF
+    category: DevOps
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/MobSF/Mobile-Security-Framework-MobSF/commit/c372ea7ef8d0cbe7a265785f54ef7d43038da3ad
+        note: "Merged commit with an AI trailer (Co-authored-by: Cursor <cursoragent@cursor.com); 67 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Moodle
+    url: https://moodle.org/
+    repo: https://github.com/moodle/moodle
+    category: Education
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/moodle/moodle/commit/15b2a9904c7b471e048d867b5b33907181afe376
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com); 10 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: MoviePilot
+    url: https://movie-pilot.org
+    repo: https://github.com/jxxghp/moviepilot
+    category: Downloads
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/jxxghp/MoviePilot/commit/88a828741764766dbac09ed68abb30137aab22ef
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/jxxghp/MoviePilot/blob/v3/AGENTS.md
+        note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: Mushroom
+    url: https://github.com/piitaya/lovelace-mushroom
+    repo: https://github.com/piitaya/lovelace-mushroom
+    category: Home automation
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/piitaya/lovelace-mushroom/commit/e6a7fcdfc2dc163df53173f8a80f004404840885
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: MyIP
+    url: https://ipcheck.ing
+    repo: https://github.com/jason5ng32/MyIP
+    category: Networking
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/jason5ng32/MyIP/commit/7a2877e6a1efb4681e43c5a1f4ad60593ea13ac3
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 47 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/jason5ng32/MyIP/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: nanobot
+    url: https://nanobot.wiki
+    repo: https://github.com/HKUDS/nanobot
+    category: Messaging
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/HKUDS/nanobot/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: NATS
+    url: https://nats.io
+    repo: https://github.com/nats-io/nats-server
+    category: Messaging
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/nats-io/nats-server/blob/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: We are happy to accept AI-assisted contributions, but we are not happy to talk to your AI agent during the process. When submitting an issue or a…"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/nats-io/nats-server/blob/main/.github/workflows/claude.yml
+        note: AI review or agent automation configured (.github/workflows/claude.yml)
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/nats-io/nats-server/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Navidrome Music Server
+    url: https://www.navidrome.org
+    repo: https://github.com/navidrome/navidrome
+    category: Photos and media
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/navidrome/navidrome/blob/master/CONTRIBUTING.md
+        note: "AI disclosure: AI tools may assist; full personal diff review, testing, and a yes/no AI declaration required"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/navidrome/navidrome/commit/fbcd90f0ee3b403faad643c19afdc19efda67d66
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/navidrome/navidrome/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: nebula
+    url: https://github.com/slackhq/nebula
+    repo: https://github.com/slackhq/nebula
+    category: Networking
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/slackhq/nebula/commit/df0734bec676ad41eb7d488bbdf16c576cc0cea9
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com); 10 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Neko
+    url: https://neko.m1k1o.net/
+    repo: https://github.com/m1k1o/neko
+    category: Photos and media
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/m1k1o/neko/commit/8100f0f46b48904d6cbb28bc05047149b70d4a3d
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Fable 5.1 <noreply@anthropic.com); 5 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: nextcloud-aio-mastercontainer
+    url: https://nextcloud.com/blog/how-to-install-the-nextcloud-all-in-one-on-linux/
+    repo: https://github.com/nextcloud/all-in-one
+    category: Communication
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/nextcloud/all-in-one/commit/59858011cf58f083a3a98321fa6b8ddd698a349c
+        note: "Merged commit with an AI trailer (Assisted-by: ClaudeCode:claude-opus-5-5); 25 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/nextcloud/all-in-one/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: NGINX
+    url: https://nginx.org/
+    repo: https://github.com/nginx/nginx
+    category: Web servers
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/nginx/nginx/commit/797c039a9884f69aae96286dcdf1ba633e5ebf81
+        note: "Merged commit with an AI trailer (Assisted-by: opencode:claude-opus-5); 6 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Nginx Proxy Manager
+    url: https://nginxproxymanager.com
+    repo: https://github.com/NginxProxyManager/nginx-proxy-manager
+    category: Web servers
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/NginxProxyManager/nginx-proxy-manager/commit/97087860c6c0ad76569ca52848a566da6ece989c
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com); 12 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/NginxProxyManager/nginx-proxy-manager/blob/develop/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: nginx-proxy
+    url: https://github.com/nginx-proxy/nginx-proxy
+    repo: https://github.com/nginx-proxy/nginx-proxy
+    category: Networking
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/nginx-proxy/nginx-proxy/commit/3cd9390653938996a4a81453f9e101c58c976027
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: nginx-ui
+    url: https://nginxui.com
+    repo: https://github.com/0xJacky/nginx-ui
+    category: Web servers
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/0xJacky/nginx-ui/commit/9f8ec70e0653421ad156f0837645345b608041d2
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 79 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/0xJacky/nginx-ui/blob/dev/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Node RED
+    url: http://nodered.org
+    repo: https://github.com/node-red/node-red
+    category: IoT
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/node-red/node-red/commit/0aa6c49b5164f086e8ee1ab9fc9e7fa82cdcbc83
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: ntfy
+    url: https://ntfy.sh
+    repo: https://github.com/binwiederhier/ntfy
+    category: Home automation
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/binwiederhier/ntfy/commit/c6f194ef085a8dc5b225283bb12248111cbe3376
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Ollama GUI
+    url: https://ollama-gui.vercel.app/
+    repo: https://github.com/helgesverre/ollama-gui
+    category: Local AI
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/HelgeSverre/ollama-gui/commit/296141894944c002449490df010ea5c7f84de953
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/HelgeSverre/ollama-gui/blob/main/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: OmniRoute
+    url: https://omniroute.online
+    repo: https://github.com/diegosouzapw/omniroute
+    category: Developer tools
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.55/.coderabbit.yaml
+        note: AI review or agent automation configured (.coderabbit.yaml)
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.55/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: OmniVoice-Studio
+    url: https://voicestudio.sh
+    repo: https://github.com/debpalash/OmniVoice-Studio
+    category: Local AI
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/debpalash/VoiceStudio/blob/main/.coderabbit.yaml
+        note: AI review or agent automation configured (.coderabbit.yaml)
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/debpalash/VoiceStudio/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Omnivore
+    url: https://github.com/omnivore-app/omnivore
+    repo: https://github.com/omnivore-app/omnivore
+    category: Bookmarks
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/omnivore-app/omnivore/commit/806c5dc8bf1895cc04ae5aacee8547dc6a0db1f5
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: open-notebook
+    url: https://www.open-notebook.ai
+    repo: https://github.com/lfnovo/open-notebook
+    category: Knowledge management
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/lfnovo/open-notebook/commit/2d01010cef25d6231f083fc69224cd3e438c8aae
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com); 39 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/lfnovo/open-notebook/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: OpenAthlete
+    url: https://openathlete.org
+    repo: https://github.com/openathleteorg/openathlete
+    category: Health and fitness
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/openathleteorg/openathlete/commit/7bd21422bb889945ad1a5cdd81b16cc0397fa5b6
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude <noreply@anthropic.com); 41 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/openathleteorg/openathlete/blob/main/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: OpenBao
+    url: https://openbao.org/
+    repo: https://github.com/openbao/openbao
+    category: Security
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/openbao/openbao/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: openclaw
+    url: https://openclaw.ai
+    repo: https://github.com/openclaw/openclaw
+    category: Local AI
+    tags: [ai-policy-permissive, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/openclaw/openclaw/blob/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: Built with Codex, Claude, or other AI tools? Welcome! No AI-assistance label or disclosure is required."
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/openclaw/openclaw/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: openGym
+    url: https://opengym.ch
+    repo: https://github.com/duartesantos8/opengym
+    category: Health and fitness
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/DuarteSantos8/openGym/commit/fe7a1ba8ee0fe02821a2088d8c54f10616710ebf
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 42 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/DuarteSantos8/openGym/blob/main/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: openhands
+    url: https://openhands.dev
+    repo: https://github.com/OpenHands/OpenHands
+    category: Automation
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/OpenHands/OpenHands/commit/4adc3d6d00ab22844edf54131de81070724267bb
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 15 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/OpenHands/OpenHands/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: OpenList
+    url: https://doc.oplist.org
+    repo: https://github.com/OpenListTeam/OpenList
+    category: File management
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/OpenListTeam/OpenList/commit/03f637406bcf980b080e95758ba482b21cbf6d66
+        note: "Merged commit with an AI trailer (Co-authored-by: Codex <267193182+codex@users.noreply.github.com); 37 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/OpenListTeam/OpenList/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: OpenMausBot
+    url: https://www.mausbot.com/
+    repo: https://github.com/milind-soni/openmausbot
+    category: Automation
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/milind-soni/OpenMausBot/commit/e1cc6a290d024203be40f41928f5cf1ee3ba83b6
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 24 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/milind-soni/OpenMausBot/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: OpenSearch
+    url: https://opensearch.org/docs/latest/opensearch/index/
+    repo: https://github.com/opensearch-project/OpenSearch
+    category: Search
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/opensearch-project/OpenSearch/commit/38176d8dbf7d7dde5c718fc23a96f0c9e677eb74
+        note: "Merged commit with an AI trailer (Co-authored-by: Cursor <cursoragent@cursor.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/opensearch-project/OpenSearch/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: overleaf
+    url: https://github.com/overleaf/overleaf
+    repo: https://github.com/overleaf/overleaf
+    category: Notes
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/overleaf/overleaf/commit/e039ad26c5bf5422eb57b89fc7e57c75055e631d
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com); 17 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: paperclip
+    url: https://paperclip.ing
+    repo: https://github.com/paperclipai/paperclip
+    category: Local AI
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/paperclipai/paperclip/commit/c72c4687083db82348baa03a7d57cb6963245f44
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 37 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/paperclipai/paperclip/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Paperless-ngx
+    url: http://docs.paperless-ngx.com/
+    repo: https://github.com/paperless-ngx/paperless-ngx
+    category: File management
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/paperless-ngx/paperless-ngx/blob/dev/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: This project does not specifically prohibit the use of AI tools or agents during the process of creating a contribution, however:"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/paperless-ngx/paperless-ngx/commit/5f6a071d36a032566c7e52bf7f0f3dc517e662a4
+        note: "Merged commit with an AI trailer (Co-authored-by: OpenAI Codex <codex@openai.com); 4 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/paperless-ngx/paperless-ngx/blob/dev/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: PatchMon
+    url: https://patchmon.net
+    repo: https://github.com/PatchMon/PatchMon
+    category: Server management
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/PatchMon/PatchMon/commit/92e33710b5845dd776cf2add8dc6bbd05adf25d6
+        note: "Merged commit with an AI trailer (Co-authored-by: Cursor <cursoragent@cursor.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: penpot
+    url: https://penpot.app
+    repo: https://github.com/penpot/penpot
+    category: Collaboration
+    tags: [ai-policy-permissive, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/penpot/penpot/blob/develop/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: allowed there; for AI participation add an AI-assisted-by: <model-name"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/penpot/penpot/blob/develop/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: pikvm
+    url: https://pikvm.org
+    repo: https://github.com/pikvm/pikvm
+    category: Server management
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/pikvm/pikvm/commit/3d5b8a3441177ad1db282ad362333ee0c33dca76
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 4.8 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Plane
+    url: http://plane.so
+    repo: https://github.com/makeplane/plane
+    category: Knowledge management
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/makeplane/plane/commit/5bd624531898769da2b8da2b887c9fcad1d18542
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 9 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/makeplane/plane/blob/preview/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Plausible Analytics
+    url: https://plausible.io
+    repo: https://github.com/plausible/analytics
+    category: Privacy
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/plausible/analytics/commit/fb0f0a251d99387781a5b04ea7527084d6c1a903
+        note: "Merged commit with an AI trailer (Co-authored-by: Cursor <cursoragent@cursor.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Pocket ID
+    url: https://pocket-id.org
+    repo: https://github.com/pocket-id/pocket-id
+    category: Identity and auth
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/pocket-id/pocket-id/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Project N.O.M.A.D.
+    url: https://www.projectnomad.us
+    repo: https://github.com/Crosstalk-Solutions/project-nomad
+    category: Knowledge management
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Crosstalk-Solutions/project-nomad/commit/7fa2746005b8f78909ebee35c02f414dac6e6b1d
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 31 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: prom-alertmanager
+    url: https://prometheus.io
+    repo: https://github.com/prometheus/alertmanager
+    category: DevOps
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/prometheus/alertmanager/commit/7fa27fe0495c6ecd702855888dee1fcd5b7caf33
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/prometheus/alertmanager/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Prometheus
+    url: https://prometheus.io/
+    repo: https://github.com/prometheus/prometheus
+    category: Monitoring
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/prometheus/prometheus/commit/8e974df217129350a7276d852a403ba7db06531c
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 4 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/prometheus/prometheus/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Pulumi
+    url: https://www.pulumi.com
+    repo: https://github.com/pulumi/pulumi
+    category: DevOps
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/pulumi/pulumi/commit/110572fb4e98ea90b5e4171b0607df4b7ce309de
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 45 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/pulumi/pulumi/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Puter
+    url: https://puter.com
+    repo: https://github.com/heyputer/puter
+    category: File management
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/HeyPuter/puter/commit/3b6b2c2f4f0d6dbdeb2b637df08022c2802fb8cd
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 27 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/HeyPuter/puter/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: qdrant
+    url: https://qdrant.tech
+    repo: https://github.com/qdrant/qdrant
+    category: Search
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/qdrant/qdrant/commit/23065a0bf6857c3e5da45f6c8939cc746cc0580e
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 59 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/qdrant/qdrant/blob/master/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: qui
+    url: https://getqui.com
+    repo: https://github.com/autobrr/qui
+    category: Dashboards
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/autobrr/qui/blob/develop/.coderabbit.yaml
+        note: AI review or agent automation configured (.coderabbit.yaml)
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/autobrr/qui/blob/develop/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md for AI agents"
+        checked: 2026-11-28
+  - name: Rakazo
+    url: https://rakazo.com
+    repo: https://github.com/elie222/rakazo
+    category: Automation
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/elie222/rakazo/commit/211db77ee369de238f8acea22dd2f00b8382a484
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 38 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/elie222/rakazo/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Reactive Resume
+    url: https://rxresu.me
+    repo: https://github.com/AmruthPillai/Reactive-Resume
+    category: Document management
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/reactive-resume/reactive-resume/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: Renovate
+    url: https://mend.io/renovate
+    repo: https://github.com/renovatebot/renovate
+    category: DevOps
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/renovatebot/renovate/commit/faf868ec732905b8fc478b094118a060c3326e0d
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Sonnet 5.5 <jamie.tanna+claude-code@mend.io); 23 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/renovatebot/renovate/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Restic
+    url: https://restic.net
+    repo: https://github.com/restic/restic
+    category: Backup and storage
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/restic/restic/commit/bba1b6808237bd4c1f72cc02a341dc72926dda3e
+        note: "Merged commit with an AI trailer (Assisted-by: claude-sonnet-5-5 (via Claude Code)); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: RomM
+    url: https://romm.app
+    repo: https://github.com/rommapp/romm
+    category: Photos and media
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/rommapp/romm/commit/d8d9fa7884dedc04a9a5cbc4de4532784503460d
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 75 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/rommapp/romm/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Roundcube Webmail
+    url: https://roundcube.net
+    repo: https://github.com/roundcube/roundcubemail
+    category: Email
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/roundcube/roundcubemail/commit/6e3abc2a22f812fe1fff7eca970b3ba0728f1f1c
+        note: "Merged commit with an AI trailer (Assisted-by: Claude Sonnet 5.5 for research, Claude Opus 5.5 (xhigh)…); 6 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: ryot
+    url: https://ryot.io
+    repo: https://github.com/ignisda/ryot
+    category: Health and fitness
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/IgnisDa/ryot/commit/822cc6701b46aedbc436abbf02e7efb94afd5f05
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com); 7 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/IgnisDa/ryot/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Scrutiny
+    url: https://github.com/AnalogJ/scrutiny
+    repo: https://github.com/AnalogJ/scrutiny
+    category: Server management
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/AnalogJ/scrutiny/blob/master/AI_POLICY.md
+        note: "AI policy: text and code may be AI-assisted with disclosure; no AI-generated media"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/AnalogJ/scrutiny/commit/79bf60e4fce50f2a241676682f33aa037bbc2882
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 42 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/AnalogJ/scrutiny/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Securo
+    url: https://usesecuro.com/
+    repo: https://github.com/securo-finance/securo
+    category: Finance
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/securo-finance/securo/commit/54e5001d1f3798c6244f93750e150f7bf715e19d
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Code <noreply@anthropic.com); 24 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/securo-finance/securo/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: server
+    url: https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html
+    repo: https://github.com/triton-inference-server/server
+    category: Local AI
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/triton-inference-server/server/commit/4b8f6e687fec9a385f184275f1455ca737d2241c
+        note: "Merged commit with an AI trailer (Co-Authored-By: Devin AI…); 11 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: SimpleX Chat
+    url: https://simplex.chat
+    repo: https://github.com/simplex-chat/simplex-chat
+    category: File sharing
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/simplex-chat/simplex-chat/commit/9ef95e3f6d07650381cbc024911d6f958a76582f
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/simplex-chat/simplex-chat/blob/master/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: SiYuan
+    url: https://b3log.org/siyuan
+    repo: https://github.com/siyuan-note/siyuan
+    category: Knowledge management
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/siyuan-note/siyuan/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: SNMP Exporter
+    url: https://github.com/prometheus/snmp_exporter
+    repo: https://github.com/prometheus/snmp_exporter
+    category: Monitoring
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/prometheus/snmp_exporter/commit/07ac1ec09aedbbe377df0c2cafa36f3d5aca6362
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Sonarr
+    url: https://sonarr.tv
+    repo: https://github.com/Sonarr/Sonarr
+    category: Downloads
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/Sonarr/Sonarr/blob/develop/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: spacedrive
+    url: https://spacedrive.com
+    repo: https://github.com/spacedriveapp/spacedrive
+    category: File management
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/spacedriveapp/spacedrive/commit/31dd8101da51a4f90695f54544c6ee1cb393f12c
+        note: "Merged commit with an AI trailer (Co-authored-by: capy-ai-staging[bot]…); 100 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/spacedriveapp/spacedrive/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: spliit
+    url: https://spliit.app
+    repo: https://github.com/spliit-app/spliit
+    category: Finance
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/spliit-app/spliit/commit/28d360d2372b51782d8be92de03d73e220b19dc6
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 44 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: SRS
+    url: https://ossrs.io
+    repo: https://github.com/ossrs/srs
+    category: Media server
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/ossrs/srs/commit/38429be57e291f3ab0c4edb74092b238cba0fcfa
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 91 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: sshuttle
+    url: https://github.com/sshuttle/sshuttle
+    repo: https://github.com/sshuttle/sshuttle
+    category: Networking
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/sshuttle/sshuttle/commit/bbd9a4ba11a824ebb3e8c701e23258fe4954e08b
+        note: "Merged commit with an AI trailer (Co-authored-by: copilot-swe-agent[bot]…); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: StartOS
+    url: https://start9.com
+    repo: https://github.com/Start9Labs/start-os
+    category: Self-hosting
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Start9Labs/start-technologies/commit/a6dd19a4882143eec7c515e2109b4036a0b16da2
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 48 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/Start9Labs/start-technologies/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Stash
+    url: https://stashapp.cc/
+    repo: https://github.com/stashapp/stash
+    category: Photos and media
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/stashapp/stash/commit/4d6ab70ae453bf14f5f4ab103b829ec03b57d927
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot Autofix powered by AI…); 8 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: step-ca
+    url: https://smallstep.com/certificates
+    repo: https://github.com/smallstep/certificates
+    category: Identity and auth
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/smallstep/certificates/commit/3b58a2a81ee26eaa4978a813f9b2244c9426a635
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Strix
+    url: https://strix.ai
+    repo: https://github.com/usestrix/strix
+    category: Security
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/usestrix/strix/commit/fe3b30ea8f424c1bd2ddc0433b539dd6637ee5f1
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 4.8 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/usestrix/strix/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Super Productivity
+    url: http://super-productivity.com?ref=github
+    repo: https://github.com/super-productivity/super-productivity
+    category: Notes
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/super-productivity/super-productivity/commit/a5ff4af2aafd5e7f7682304231682a295dffe157
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 12 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/super-productivity/super-productivity/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Sure
+    url: https://sure.am
+    repo: https://github.com/we-promise/sure
+    category: Finance
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/we-promise/sure/commit/8140e2c3ffd1c1c75bb9e4e1bd27fcd8baa874da
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 30 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/we-promise/sure/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: Tasmota
+    url: https://tasmota.github.io/docs
+    repo: https://github.com/arendst/Tasmota
+    category: Home automation
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/arendst/Tasmota/commit/4df7aff83c83f5fdec7f7b95079be408a5af162e
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 4 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Termix
+    url: https://termix.site/
+    repo: https://github.com/Termix-SSH/Termix
+    category: Server management
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Termix-SSH/Termix/commit/7fd85ccbfe52afaac0007bf5b23295aecc447496
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 8 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: TimeTagger
+    url: https://timetagger.app
+    repo: https://github.com/almarklein/timetagger
+    category: Time tracking
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/almarklein/timetagger/commit/501a8b00849666d36e5c19c3daae4bd3a95f0db4
+        note: "Merged commit with an AI trailer (Co-authored-by: Evan Smith <evan.smith@shield.ai); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Tipi
+    url: https://www.runtipi.io/
+    repo: https://github.com/runtipi/runtipi
+    category: Server management
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/runtipi/runtipi/blob/develop/AGENTS.md
+        note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: Traefik
+    url: https://traefik.io
+    repo: https://github.com/traefik/traefik
+    category: Web servers
+    tags: [ai-policy-permissive, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/traefik/traefik/blob/master/AGENTS.md
+        note: "AGENTS.md: Traefik welcomes AI-assisted contributions, provided a few simple rules are followed:"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/traefik/traefik/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Trilium Notes
+    url: https://triliumnotes.org
+    repo: https://github.com/TriliumNext/Trilium
+    category: Notes
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/TriliumNext/Trilium/commit/9083b96d5057471310fa04bd4e831bc405df2ee3
+        note: "Merged commit with an AI trailer (Assisted-by: Claude Code (Claude Opus 5.5)); 40 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/TriliumNext/Trilium/blob/main/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: Tube Archivist
+    url: https://www.tubearchivist.com
+    repo: https://github.com/tubearchivist/tubearchivist
+    category: Downloads
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/tubearchivist/tubearchivist/blob/develop/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Umami
+    url: https://umami.is
+    repo: https://github.com/umami-software/umami
+    category: Privacy
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/umami-software/umami/commit/e4eea595ef15b6ae58705344eaee34c20124353c
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com); 4 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Unison
+    url: https://github.com/bcpierce00/unison
+    repo: https://github.com/bcpierce00/unison
+    category: Productivity and file sync
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://github.com/bcpierce00/unison/blob/master/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: LLM usage"
+        checked: 2026-11-28
+  - name: unleash
+    url: https://www.getunleash.io
+    repo: https://github.com/Unleash/unleash
+    category: DevOps
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Unleash/unleash/commit/af55c6d72aae67283dfb269415ade29d762a0659
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 11 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/Unleash/unleash/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Uptime Kuma
+    url: https://uptime.kuma.pet
+    repo: https://github.com/louislam/uptime-kuma
+    category: Monitoring
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/louislam/uptime-kuma/blob/master/.github/PULL_REQUEST_TEMPLATE.md
+        note: "PR template: AI-assisted work is fine if you check it; unreviewed agent PRs get the author banned"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/louislam/uptime-kuma/commit/b0cd0f1daf708a6c04f074c925a20e0229e80258
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/louislam/uptime-kuma/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: v2rayA
+    url: https://github.com/v2rayA/v2rayA
+    repo: https://github.com/v2rayA/v2rayA
+    category: Networking
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/v2rayA/v2rayA/commit/3e374af969fbfe99c9a3c514f25c9e4def4f2637
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/v2rayA/v2rayA/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Vane
+    url: https://github.com/ItzCrazyKns/Vane
+    repo: https://github.com/ItzCrazyKns/Vane
+    category: Search
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/ItzCrazyKns/Vane/commit/7f3f88196412ddd3a2d28e0aff13063bcadf0431
+        note: "Merged commit with an AI trailer (Co-authored-by: cubic-dev-ai[bot]…); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Verdaccio
+    url: https://www.verdaccio.org/
+    repo: https://github.com/verdaccio/verdaccio
+    category: Developer tools
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/verdaccio/verdaccio/commit/f062e3de8dbc43fa59e885a1efd87de95c89bfcd
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Code <noreply@anthropic.com); 4 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/verdaccio/verdaccio/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Vibe AStock
+    url: https://github.com/simonlin1212/vibe-astock
+    repo: https://github.com/simonlin1212/vibe-astock
+    category: Finance
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/simonlin1212/vibe-astock/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: vLLM
+    url: https://vllm.ai
+    repo: https://github.com/vllm-project/vllm
+    category: Local AI
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/vllm-project/vllm/commit/9eb918cab166895a5a00b9d847f1180fceb8217f
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 79 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/vllm-project/vllm/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: WAHA
+    url: https://waha.devlike.pro/
+    repo: https://github.com/devlikeapro/waha
+    category: Messaging
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/devlikeapro/waha/commit/40b8da29ca8d67e055bdbd0c41b336608d9c355f
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/devlikeapro/waha/blob/core/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Warpgate
+    url: https://warpgate.null.page
+    repo: https://github.com/warp-tech/warpgate
+    category: Networking
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/warp-tech/warpgate/commit/049bda4ea903f1008cc80850ae2254263ad65f5b
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 5 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Wealthfolio
+    url: https://wealthfolio.app
+    repo: https://github.com/wealthfolio/wealthfolio
+    category: Finance
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/wealthfolio/wealthfolio/commit/ddb02cd47ff7084b8dd849a4eeb2a38979095039
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/wealthfolio/wealthfolio/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: web-check
+    url: https://web-check.xyz
+    repo: https://github.com/lissy93/web-check
+    category: Security
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/lissy93/web-check/commit/0b6ba72ff4b3e6e1cccb0d7c462addb839f581a4
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot Autofix powered by AI…); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: wger
+    url: https://wger.de
+    repo: https://github.com/wger-project/wger
+    category: Health and fitness
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/wger-project/wger/commit/6ef82c51daba32c028fae1e6971222be62aa32c3
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/wger-project/wger/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: worklenz
+    url: https://worklenz.com
+    repo: https://github.com/Worklenz/worklenz
+    category: Time tracking
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Worklenz/worklenz/blob/main/.coderabbit.yaml
+        note: AI review or agent automation configured (.coderabbit.yaml)
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/Worklenz/worklenz/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Workout.cool
+    url: https://workout.cool
+    repo: https://github.com/Snouzy/workout-cool
+    category: Health and fitness
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/Snouzy/workout-cool/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Zigbee2MQTT
+    url: https://www.zigbee2mqtt.io
+    repo: https://github.com/Koenkk/zigbee2mqtt
+    category: Home automation
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Koenkk/zigbee2mqtt/commit/04c6d8485faa2e0c8ff00af8c230e3fc3b3580e6
+        note: "Merged commit with an AI trailer (Co-authored-by: copilot-swe-agent[bot]…); 9 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/Koenkk/zigbee2mqtt/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: zitadel
+    url: https://zitadel.com
+    repo: https://github.com/zitadel/zitadel
+    category: Identity and auth
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/zitadel/zitadel/commit/03efb097d09fb63dd6e25dd1fcb2d7942fb78780
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 65 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/zitadel/zitadel/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: ZoneMinder
+    url: http://www.zoneminder.com/
+    repo: https://github.com/ZoneMinder/zoneminder
+    category: Security cameras
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/ZoneMinder/zoneminder/commit/fec099942584645e4f8c69533c05627e91c256b4
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 14 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/ZoneMinder/zoneminder/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Zulip
+    url: https://zulip.com
+    repo: https://github.com/zulip/zulip
+    category: Messaging
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/zulip/zulip/blob/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: - AI use policy and guidelines"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/zulip/zulip/commit/f00d19291652c9258a769cdee5fe484e4a42a1c1
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 73 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/zulip/zulip/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
