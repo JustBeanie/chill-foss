@@ -206,6 +206,8 @@ projects:
         url: https://nlnet.nl/project/NextCloudSearch/
         note: "NLnet grant 'Nextcloud' (full-text search), NGI0 Discovery Fund (EU NGI program), 2019-10 to 2022-10"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128035046/https://nlnet.nl/project/NextCloudSearch/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/nextcloud/state-funded-1
       - tag: ai-tooling
         url: https://github.com/nextcloud/server/commit/836a11f681d2a3994bc35447c5918c73c77c1e7f
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 23 of the last 100 commits carry one"
@@ -277,6 +279,8 @@ projects:
         url: https://www.sovereign.tech/tech/curl
         note: "Sovereign Tech Agency investment, EUR 195,000, 2022-2023"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128035145/https://www.sovereign.tech/tech/curl
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/curl/state-funded-1
       - tag: funding-open
         url: https://github.com/curl/curl/blob/master/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
@@ -296,6 +300,8 @@ projects:
         url: https://www.sovereign.tech/tech/python-software-foundation
         note: "Sovereign Tech Agency grant to the PSF for securing CPython and PyPI, EUR 86,000, 2025-2026"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128035231/https://www.sovereign.tech/tech/python-software-foundation
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/cpython/state-funded-1
       - tag: funding-open
         url: https://github.com/python/.github/blob/master/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): custom link, GitHub Sponsors"
@@ -309,6 +315,8 @@ projects:
         url: https://wiki.gentoo.org/wiki/Project:Council/AI_policy
         note: "Council policy (2024-04-14): contributions made with AI assistance are forbidden"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128035315/https://wiki.gentoo.org/wiki/Project:Council/AI_policy
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/gentoo/bans-ai-1
   - name: QEMU
     url: https://www.qemu.org
     repo: https://gitlab.com/qemu-project/qemu
@@ -319,6 +327,8 @@ projects:
         url: https://www.qemu.org/docs/master/devel/code-provenance.html
         note: "Code provenance: declines contributions believed to include AI-generated content"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128031727/https://www.qemu.org/docs/master/devel/code-provenance.html
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/qemu/bans-ai-1
   - name: Servo
     url: https://servo.org
     repo: https://github.com/servo/servo
@@ -331,10 +341,14 @@ projects:
         url: https://book.servo.org/policy/ai-usage.html
         note: "AI usage policy: LLM-generated content not allowed in issues, PRs, code, or docs"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261123162941/https://book.servo.org/policy/ai-usage.html
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/servo/bans-ai-1
       - tag: state-funded
         url: https://www.sovereign.tech/tech/servo
         note: "Sovereign Tech Agency investment, EUR 545,400 (current)"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128035506/https://www.sovereign.tech/tech/servo
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/servo/state-funded-1
       - tag: funding-open
         url: https://github.com/servo/servo/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
@@ -350,6 +364,8 @@ projects:
         url: https://asahilinux.org/llm-policy/
         note: "Generative AI policy: material contributions using generative AI are broadly forbidden"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261116001127/https://asahilinux.org/llm-policy/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/asahi-linux/bans-ai-1
   - name: Nura (formerly postmarketOS)
     url: https://nura.eco
     repo: https://gitlab.nura.eco/nura/pmaports
@@ -361,10 +377,14 @@ projects:
         url: https://docs.nura.eco/policies-and-processes/development/ai-policy.html
         note: "AI policy: generative AI tools forbidden; AI-created contributions not accepted"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128035701/https://docs.nura.eco/policies-and-processes/development/ai-policy.html
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/nura-formerly-postmarketos/bans-ai-1
       - tag: state-funded
         url: https://nlnet.nl/project/postmarketOS-daemons/
         note: "EU-backed NGI Zero Core grant for postmarketOS development, 2024-04 to 2026-08"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128071009/https://nlnet.nl/project/postmarketOS-daemons/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/nura-formerly-postmarketos/state-funded-1
       - tag: funding-open
         url: https://opencollective.com/postmarketos
         note: "The project's Open Collective under its former name accepts public donations"
@@ -379,6 +399,8 @@ projects:
         url: https://www.sovereign.tech/tech/openssh
         note: "Sovereign Tech Agency investment, EUR 200,000, 2022-2023"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128035812/https://www.sovereign.tech/tech/openssh
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/openssh/state-funded-1
   - name: systemd
     url: https://systemd.io/
     repo: https://github.com/systemd/systemd
@@ -390,6 +412,8 @@ projects:
         url: https://www.sovereign.tech/tech/systemd-2025
         note: "Sovereign Tech Agency investment, EUR 399,840, 2025-2026"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128035906/https://www.sovereign.tech/tech/systemd-2025
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/systemd/state-funded-1
       - tag: ai-policy-permissive
         url: https://github.com/systemd/systemd/blob/main/docs/CONTRIBUTING.md
         note: "LLM policy: you may use AI tools to help create contributions if you review, understand and own the result"
@@ -413,6 +437,8 @@ projects:
         url: https://www.sovereign.tech/tech/php-2025
         note: "Sovereign Tech Agency work commissioned via the PHP Foundation, EUR 223,680, 2025-2026"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128040021/https://www.sovereign.tech/tech/php-2025
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/php/state-funded-1
   - name: GNOME
     url: https://www.gnome.org
     repo: https://gitlab.gnome.org/GNOME
@@ -425,10 +451,14 @@ projects:
         url: https://gjs.guide/extensions/review-guidelines/review-guidelines.html#extensions-must-not-be-ai-generated
         note: "Extension review: AI as a dev tool is allowed, but submissions with 'other indications of AI-generated output' are rejected, a criterion it doesn't define"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128040120/https://gjs.guide/extensions/review-guidelines/review-guidelines.html
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/gnome/vague-ai-policy-1
       - tag: state-funded
         url: https://www.sovereign.tech/tech/gnome
         note: "Sovereign Tech Agency investment, EUR 1,000,000, 2023-2024"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128040216/https://www.sovereign.tech/tech/gnome
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/gnome/state-funded-1
   - name: "Let's Encrypt"
     url: https://letsencrypt.org
     repo: https://github.com/letsencrypt
@@ -440,6 +470,8 @@ projects:
         url: https://www.sovereign.tech/tech/lets-encrypt
         note: "Sovereign Tech Agency investment, EUR 402,800, 2025-2026"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128040318/https://www.sovereign.tech/tech/lets-encrypt
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/let-s-encrypt/state-funded-1
   - name: Rust
     url: https://www.rust-lang.org
     repo: https://github.com/rust-lang/rust
@@ -451,6 +483,8 @@ projects:
         url: https://www.sovereign.tech/tech/rust-foundation
         note: "Sovereign Tech Agency investment in the Rust Foundation, EUR 826,957, 2025-2027"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128040432/https://www.sovereign.tech/tech/rust-foundation
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/rust/state-funded-1
       - tag: funding-open
         url: https://github.com/rust-lang/rust/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
@@ -467,10 +501,14 @@ projects:
         url: https://www.opentech.fund/projects-we-support/supported-projects/f-droid-sustainability/
         note: "Open Technology Fund support, USD 396,044 to date, 2025"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128040535/https://www.opentech.fund/projects-we-support/supported-projects/f-droid-sustainability/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/f-droid/state-funded-1
       - tag: state-funded
         url: https://nlnet.nl/project/F-Droid-App
         note: "NLnet grant from the EU Next Generation Internet program, 2025-2026"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128040633/https://nlnet.nl/project/F-Droid-App/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/f-droid/state-funded-2
   - name: Tor Project
     url: https://www.torproject.org
     repo: https://gitlab.torproject.org
@@ -482,6 +520,8 @@ projects:
         url: https://www.torproject.org/about/sponsors/
         note: "Tor's own sponsors page lists the US State Department (DRL) and the Open Technology Fund"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128040715/https://www.torproject.org/about/supporters/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/tor-project/state-funded-1
   - name: GoToSocial
     url: https://gotosocial.org
     repo: https://codeberg.org/superseriousbusiness/gotosocial
@@ -493,14 +533,20 @@ projects:
         url: https://nlnet.nl/project/GoToSocial/
         note: "NGI0 Entrust grant (EU Commission NGI program), 2022-10 to 2026-01; README states EUR 50,000"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128040823/https://nlnet.nl/project/GoToSocial/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/gotosocial/state-funded-1
       - tag: state-funded
         url: https://nlnet.nl/project/GoToSocial-scale
         note: "Second NGI0 Entrust grant, 2023-10 to 2026-01; README states a further EUR 50,000"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128040930/https://nlnet.nl/project/GoToSocial-scale/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/gotosocial/state-funded-2
       - tag: state-funded
         url: https://nlnet.nl/project/GoToSocial-1.0
         note: "NGI0 Commons Fund grant from 2025-10, with additional funding from the Swiss SERI"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128041014/https://nlnet.nl/project/GoToSocial-1.0/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/gotosocial/state-funded-3
       - tag: funding-open
         url: https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/README.md#sponsorship-funding
         note: "Crowdfunding via Open Collective and Liberapay"
@@ -613,6 +659,8 @@ projects:
         url: https://gitlab.gnome.org/GNOME/gnome-calendar/-/blob/main/CONTRIBUTING.md
         note: "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128041056/https://gitlab.gnome.org/GNOME/gnome-calendar/-/blob/main/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/gnome-calendar/bans-ai-1
       - tag: funding-open
         url: https://gitlab.gnome.org/GNOME/gnome-calendar/-/blob/main/README.md
         note: README links donations via donate page
@@ -628,6 +676,8 @@ projects:
         url: https://gitlab.gnome.org/World/fractal/-/blob/main/CONTRIBUTING.md
         note: "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128041137/https://gitlab.gnome.org/World/fractal/-/blob/main/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/fractal/bans-ai-1
   - name: GNOME Software
     url: https://apps.gnome.org/Software/
     repo: https://gitlab.gnome.org/GNOME/gnome-software
@@ -638,6 +688,8 @@ projects:
         url: https://gitlab.gnome.org/GNOME/gnome-software/-/blob/main/README.md
         note: "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128041229/https://gitlab.gnome.org/GNOME/gnome-software/-/blob/main/README.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/gnome-software/bans-ai-1
   - name: libadwaita
     url: https://gnome.pages.gitlab.gnome.org/libadwaita/
     repo: https://gitlab.gnome.org/GNOME/libadwaita
@@ -648,6 +700,8 @@ projects:
         url: https://gitlab.gnome.org/GNOME/libadwaita/-/blob/main/CONTRIBUTING.md
         note: "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128041308/https://gitlab.gnome.org/GNOME/libadwaita/-/blob/main/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/libadwaita/bans-ai-1
   - name: libmanette
     url: https://gitlab.gnome.org/GNOME/libmanette
     repo: https://gitlab.gnome.org/GNOME/libmanette
@@ -658,6 +712,8 @@ projects:
         url: https://gitlab.gnome.org/GNOME/libmanette/-/blob/main/CONTRIBUTING.md
         note: "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128041427/https://gitlab.gnome.org/GNOME/libmanette/-/blob/main/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/libmanette/bans-ai-1
   - name: Glycin
     url: https://gitlab.gnome.org/GNOME/glycin
     repo: https://gitlab.gnome.org/GNOME/glycin
@@ -668,6 +724,8 @@ projects:
         url: https://gitlab.gnome.org/GNOME/glycin/-/blob/main/CONTRIBUTING.md
         note: "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128041513/https://gitlab.gnome.org/GNOME/glycin/-/blob/main/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/glycin/bans-ai-1
   - name: dnsfunnel
     url: https://skarnet.org/software/dnsfunnel/
     repo: https://git.skarnet.org/cgit/dnsfunnel/
@@ -679,6 +737,8 @@ projects:
         url: https://git.skarnet.org/cgit/dnsfunnel/tree/CONTRIBUTING
         note: "AI policy: contributions generated by LLMs are not accepted"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128041559/https://git.skarnet.org/cgit/dnsfunnel/tree/CONTRIBUTING
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/dnsfunnel/bans-ai-1
   - name: tipidee
     url: https://skarnet.org/software/tipidee/
     repo: https://git.skarnet.org/cgit/tipidee/
@@ -690,6 +750,8 @@ projects:
         url: https://git.skarnet.org/cgit/tipidee/tree/CONTRIBUTING
         note: "AI policy: contributions generated by LLMs are not accepted"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128041651/https://git.skarnet.org/cgit/tipidee/tree/CONTRIBUTING
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/tipidee/bans-ai-1
   - name: DNS Inspector
     url: https://github.com/dns-inspector/dns-inspector
     repo: https://github.com/dns-inspector/dns-inspector
@@ -700,10 +762,14 @@ projects:
         url: https://github.com/dns-inspector/dns-inspector/blob/app-store/.github/CONTRIBUTING.md#ai-generated-content
         note: "Contributing: content made with LLM or prompt-based AI tools is forbidden, including issues and security reports"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128041727/https://github.com/dns-inspector/dns-inspector/blob/app-store/.github/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/dns-inspector/bans-ai-1
       - tag: vague-ai-policy
         url: https://github.com/dns-inspector/dns-inspector/blob/app-store/.github/CONTRIBUTING.md#ai-generated-content
         note: "Rejects contributions where AI is merely 'suspected' to have been used, with no stated test for suspicion"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128041727/https://github.com/dns-inspector/dns-inspector/blob/app-store/.github/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/dns-inspector/vague-ai-policy-1
       - tag: funding-open
         url: https://github.com/dns-inspector/dns-inspector/blob/app-store/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
@@ -718,6 +784,8 @@ projects:
         url: https://github.com/danirod/cartero/blob/trunk/README.md
         note: "README: usage of generative AI is prohibited for contributions"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128041844/https://github.com/danirod/cartero/blob/trunk/README.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/cartero/bans-ai-1
       - tag: funding-open
         url: https://github.com/danirod/cartero/blob/trunk/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): Ko-fi"
@@ -732,6 +800,8 @@ projects:
         url: https://github.com/pythops/oryx/blob/main/Readme.md#-contributing
         note: "Contributing: strict no LLM"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128041926/https://github.com/pythops/oryx/blob/main/Readme.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/oryx/bans-ai-1
       - tag: funding-open
         url: https://github.com/pythops/oryx/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
@@ -747,6 +817,8 @@ projects:
         url: https://github.com/pythops/bluetui/blob/master/Readme.md
         note: "Contributing: strict no LLM"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128042009/https://github.com/pythops/bluetui/blob/master/Readme.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/bluetui/bans-ai-1
       - tag: funding-open
         url: https://github.com/pythops/bluetui/blob/master/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
@@ -762,6 +834,8 @@ projects:
         url: https://github.com/pythops/impala/blob/main/Readme.md
         note: "Contributing: strict no LLM"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128042058/https://github.com/pythops/impala/blob/main/Readme.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/impala/bans-ai-1
       - tag: funding-open
         url: https://github.com/pythops/impala/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
@@ -776,6 +850,8 @@ projects:
         url: https://github.com/austin-weeks/miasma/blob/main/CONTRIBUTING.md
         note: "Contributing: AI-generated contributions are not allowed"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261012231635/https://github.com/austin-weeks/miasma/blob/main/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/miasma/bans-ai-1
   - name: CoffeeBSD
     url: https://codeberg.org/NerdNextDoor/CoffeeBSD
     repo: https://codeberg.org/NerdNextDoor/CoffeeBSD
@@ -787,6 +863,8 @@ projects:
         url: https://codeberg.org/NerdNextDoor/CoffeeBSD/commit/275a4620098c3c120b7a5219b356234b913cd2e2
         note: "Commit adding the project's stance: AI is not allowed in CoffeeBSD"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20260820032006/https://codeberg.org/NerdNextDoor/CoffeeBSD/commit/275a4620098c3c120b7a5219b356234b913cd2e2
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/coffeebsd/bans-ai-1
   - name: HyperbolaBSD
     url: https://www.hyperbola.info/
     category: Operating systems
@@ -797,6 +875,8 @@ projects:
         url: https://wiki.hyperbola.info/doku.php?id=en:philosophy:reject_machinelearning
         note: Official philosophy page rejecting machine learning and LLM use
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128042353/https://wiki.hyperbola.info/doku.php?id=en:philosophy:reject_machinelearning
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/hyperbolabsd/bans-ai-1
   - name: MidnightBSD
     url: https://www.midnightbsd.org
     repo: https://github.com/MidnightBSD/src
@@ -831,6 +911,8 @@ projects:
         url: https://www.sovereign.tech/tech/freebsd
         note: "Sovereign Tech Agency investment, EUR 686,400 (past)"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128042520/https://www.sovereign.tech/tech/freebsd
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/freebsd/state-funded-1
   - name: OpenBSD
     url: https://www.openbsd.org
     repo: https://github.com/openbsd/src
@@ -880,6 +962,8 @@ projects:
         url: https://nlnet.nl/project/BigBlueButton/
         note: "NLnet grant 'BigBlueButton server-side plugins', NGI0 Commons Fund (EU NGI program), from 2025-04"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128042641/https://nlnet.nl/project/BigBlueButton/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/bigbluebutton/state-funded-1
       - tag: ai-tooling
         url: https://github.com/bigbluebutton/bigbluebutton/commit/254df2435337bf42770ba1b8be71f279368dee5f
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
@@ -899,6 +983,8 @@ projects:
         url: https://nlnet.nl/project/ejabberd-invites/
         note: "NLnet grant 'Ejabberd Great Invitations', NGI0 Commons Fund (EU NGI program), from 2025-08"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128042751/https://nlnet.nl/project/ejabberd-invites/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/ejabberd/state-funded-1
   - name: Garage
     url: https://garagehq.deuxfleurs.fr
     repo: https://git.deuxfleurs.fr/Deuxfleurs/garage
@@ -910,14 +996,20 @@ projects:
         url: https://nlnet.nl/project/Garage/
         note: "NLnet grant 'Garage', NGI0 Entrust Fund (EU NGI program), 2023-02 to 2026-01"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128042858/https://nlnet.nl/project/Garage/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/garage/state-funded-1
       - tag: state-funded
         url: https://nlnet.nl/project/Garage-AdminUI/
         note: "NLnet grant 'Garage Administration UI', NGI0 Commons Fund (EU NGI program), from 2024-08"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128042952/https://nlnet.nl/project/Garage-AdminUI/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/garage/state-funded-2
       - tag: state-funded
         url: https://nlnet.nl/project/Garage-Performance/
         note: "NLnet grant 'Garage reliability and performance', NGI0 Commons Fund (EU NGI program), from 2026-04"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128043104/https://nlnet.nl/project/Garage-Performance/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/garage/state-funded-3
   - name: Gitea
     url: https://about.gitea.com
     repo: https://github.com/go-gitea/gitea
@@ -929,6 +1021,8 @@ projects:
         url: https://nlnet.nl/project/Gitea/
         note: "NLnet grant 'Federated software forges with Gitea', NGI0 Discovery Fund (EU NGI program), 2021-12 to 2022-10"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128043225/https://nlnet.nl/project/Gitea/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/gitea/state-funded-1
       - tag: ai-policy-permissive
         url: https://github.com/go-gitea/gitea/blob/main/CONTRIBUTING.md
         note: "CONTRIBUTING.md: Contributions made with the assistance of AI tools are welcome, but contributors must use them responsibly and disclose that use clearly."
@@ -957,6 +1051,8 @@ projects:
         url: https://nlnet.nl/project/JitsiMeet-E2E/
         note: "NLnet grant 'End-To-End Encryption for Jitsi Meet', NGI0 PET Fund (EU NGI program), 2020-08 to 2022-10"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128043336/https://nlnet.nl/project/JitsiMeet-E2E/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/jitsi-meet/state-funded-1
       - tag: llm-friendly-docs
         url: https://github.com/jitsi/jitsi-meet/blob/master/CLAUDE.md
         note: Ships CLAUDE.md for AI agents
@@ -973,14 +1069,20 @@ projects:
         url: https://nlnet.nl/project/Mastodon/
         note: "NLnet grant 'Mastodon - groups, filtering, moderation', NGI0 Discovery Fund (EU NGI program), 2021-12 to 2022-10"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128043442/https://nlnet.nl/project/Mastodon/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/mastodon/state-funded-1
       - tag: state-funded
         url: https://nlnet.nl/project/Mastodon-for-institutions/
         note: "NLnet grant 'Mastodon for institutions', NGI0 Commons Fund (EU NGI program), from 2025-06"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128043600/https://nlnet.nl/project/Mastodon-for-institutions/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/mastodon/state-funded-2
       - tag: state-funded
         url: https://www.sovereign.tech/tech/mastodon
         note: "Sovereign Tech Agency investment, EUR 614,454.15 (current)"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128043726/https://www.sovereign.tech/tech/mastodon
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/mastodon/state-funded-3
       - tag: ai-policy-permissive
         url: https://github.com/mastodon/mastodon/blob/main/CONTRIBUTING.md
         note: "AI contribution policy: AI-assisted contributions accepted; the human contributor is solely responsible"
@@ -1000,10 +1102,14 @@ projects:
         url: https://nlnet.nl/project/Mautic-CampaignLibrary/
         note: "NLnet grant 'Mautic Portability Phase 2', NGI0 Commons Fund (EU NGI program), from 2025-10"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128043808/https://nlnet.nl/project/Mautic-CampaignLibrary/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/mautic/state-funded-1
       - tag: state-funded
         url: https://nlnet.nl/project/Mautic-privacy/
         note: "NLnet grant 'Mautic Privacy Project', NGI0 Commons Fund (EU NGI program), from 2026-08"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128043909/https://nlnet.nl/project/Mautic-privacy/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/mautic/state-funded-2
       - tag: funding-open
         url: https://github.com/mautic/mautic/blob/7.x/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
@@ -1020,6 +1126,8 @@ projects:
         url: https://nlnet.nl/project/MeiliSearch/
         note: "NLnet grant 'MeiliSearch', NGI0 Discovery Fund (EU NGI program), 2020-04 to 2022-10"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128044020/https://nlnet.nl/project/MeiliSearch/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/meilisearch/state-funded-1
   - name: mitmproxy
     url: https://mitmproxy.org
     repo: https://github.com/mitmproxy/mitmproxy
@@ -1031,6 +1139,8 @@ projects:
         url: https://nlnet.nl/project/mitmproxy/
         note: "NLnet grant 'mitmproxy', NGI0 Entrust Fund (EU NGI program), 2023-04 to 2025-04"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128044104/https://nlnet.nl/project/mitmproxy/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/mitmproxy/state-funded-1
       - tag: ai-tooling
         url: https://github.com/mitmproxy/mitmproxy/commit/77355977e5ea540b51ed029a40ed1dc2f1c2ba7b
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com); 1 of the last 100 commits carry one"
@@ -1055,14 +1165,20 @@ projects:
         url: https://nlnet.nl/project/NodeBB/
         note: "NLnet grant 'NodeBB', NGI0 Core Fund (EU NGI program), from 2023-10"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128044140/https://nlnet.nl/project/NodeBB/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/nodebb/state-funded-1
       - tag: state-funded
         url: https://nlnet.nl/project/NodeBB-collections/
         note: "NLnet grant 'NodeBB context discovery', NGI0 Commons Fund (EU NGI program), from 2025-06"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128044228/https://nlnet.nl/project/NodeBB-collections/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/nodebb/state-funded-2
       - tag: state-funded
         url: https://nlnet.nl/project/NodeBB-groups/
         note: "NLnet grant 'NodeBB Groups', NGI0 Commons Fund (EU NGI program), from 2026-06"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128044304/https://nlnet.nl/project/NodeBB-groups/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/nodebb/state-funded-3
   - name: OpenVPN
     url: https://openvpn.net/community/
     repo: https://github.com/OpenVPN/openvpn
@@ -1075,10 +1191,14 @@ projects:
         url: https://www.opentech.fund/projects-we-support/supported-projects/openvpn/
         note: "OTF: OpenVPN Community Maintenance and Sustainability, USD 452,524 to date (2023)"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128044351/https://www.opentech.fund/projects-we-support/supported-projects/openvpn/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/openvpn/state-funded-1
       - tag: state-funded
         url: https://www.opentech.fund/projects-we-support/supported-projects/increasing-resiliency-of-openvpn-deployments/
         note: "OTF: Increasing Resiliency of OpenVPN Deployments, USD 390,000 (2023)"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128044453/https://www.opentech.fund/projects-we-support/supported-projects/increasing-resiliency-of-openvpn-deployments/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/openvpn/state-funded-2
       - tag: funding-open
         url: https://github.com/OpenVPN/.github/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
@@ -1095,22 +1215,32 @@ projects:
         url: https://nlnet.nl/project/PeerTube/
         note: "NLnet grant 'PeerTube', NGI0 Discovery Fund (EU NGI program), 2021-02 to 2022-10"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128044548/https://nlnet.nl/project/PeerTube/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/peertube/state-funded-1
       - tag: state-funded
         url: https://nlnet.nl/project/Peertube-Transcode/
         note: "NLnet grant 'PeerTube - Remote Transcoding', NGI0 Entrust Fund (EU NGI program), 2022-10 to 2024-01"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128044640/https://nlnet.nl/project/Peertube-Transcode/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/peertube/state-funded-2
       - tag: state-funded
         url: https://nlnet.nl/project/PeerTube-mobile/
         note: "NLnet grant 'Popularizing PeerTube', NGI0 Entrust Fund (EU NGI program), 2023-10 to 2025-07"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128044814/https://nlnet.nl/project/PeerTube-mobile/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/peertube/state-funded-3
       - tag: state-funded
         url: https://nlnet.nl/project/PeerTube-for-Institutions/
         note: "NLnet grant 'PeerTube for Institutions', NGI0 Commons Fund (EU NGI program), from 2025-04"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128044856/https://nlnet.nl/project/PeerTube-for-Institutions/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/peertube/state-funded-4
       - tag: state-funded
         url: https://nlnet.nl/project/PeerTube-Scalability/
         note: "NLnet grant 'PeerTube Scalability', NGI0 Commons Fund (EU NGI program), from 2026-06"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128045034/https://nlnet.nl/project/PeerTube-Scalability/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/peertube/state-funded-5
       - tag: llm-friendly-docs
         url: https://github.com/Chocobozzz/PeerTube/blob/develop/AGENTS.md
         note: Ships AGENTS.md for AI agents
@@ -1131,6 +1261,8 @@ projects:
         url: https://nlnet.nl/project/Solidtime/
         note: "NLnet grant 'solidtime', NGI0 Commons Fund (EU NGI program), from 2025-06"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128045126/https://nlnet.nl/project/Solidtime/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/solidtime/state-funded-1
       - tag: funding-open
         url: https://github.com/solidtime-io/solidtime/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
@@ -1147,14 +1279,20 @@ projects:
         url: https://nlnet.nl/project/Stalwart/
         note: "NLnet grant 'Stalwart Mail Server', NGI0 Entrust Fund (EU NGI program), 2022-12 to 2023-12"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128045214/https://nlnet.nl/project/Stalwart/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/stalwart/state-funded-1
       - tag: state-funded
         url: https://nlnet.nl/project/Stalwart-Collaboration/
         note: "NLnet grant 'Stalwart Collaboration Server', NGI0 Core Fund (EU NGI program), 2024-12 to 2026-05"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128045259/https://nlnet.nl/project/Stalwart-Collaboration/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/stalwart/state-funded-2
       - tag: bans-ai
         url: https://github.com/stalwartlabs/stalwart/blob/main/CONTRIBUTING.md
         note: "CONTRIBUTING.md: AI-generated code is not accepted in this project."
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128044407/https://github.com/stalwartlabs/stalwart/blob/main/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/stalwart/bans-ai-1
       - tag: funding-open
         url: https://github.com/stalwartlabs/.github/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): Open Collective, GitHub Sponsors"
@@ -1191,6 +1329,8 @@ projects:
         url: https://libreboot.org/news/clankers.html
         note: "The policy says ‘When I see AI slop, I’m probably going to reject it’ and leaves ‘AI slop’ undefined as a criterion for accepting work."
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261127054021/https://libreboot.org/news/clankers.html
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/libreboot/vague-ai-policy-1
   - name: Krita
     url: https://krita.org
     repo: https://invent.kde.org/graphics/krita
@@ -1202,6 +1342,8 @@ projects:
         url: https://invent.kde.org/graphics/krita/-/blob/master/README.md#ai-moratorium
         note: "AI moratorium: until the community decides, use of AI when working on Krita is not allowed (decision was due October 2026)"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128045519/https://invent.kde.org/graphics/krita/-/blob/master/README.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/krita/bans-ai-1
   - name: Apache OpenOffice
     url: https://www.openoffice.org
     repo: https://github.com/apache/openoffice
@@ -1291,6 +1433,8 @@ projects:
         url: https://github.com/emacs-mirror/emacs/blob/master/AGENTS.md
         note: "The repo's AGENTS.md (added 2026-08-04) states there is a policy prohibiting LLM-generated contributions and tells agents not to generate code"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20260913153451/https://github.com/emacs-mirror/emacs/blob/master/AGENTS.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/gnu-emacs/bans-ai-1
   - name: "Pop!_OS and COSMIC"
     url: https://system76.com/pop/
     repo: https://github.com/pop-os/cosmic-epoch
@@ -1302,6 +1446,8 @@ projects:
         url: https://github.com/pop-os/cosmic-epoch/blob/master/.github/PULL_REQUEST_TEMPLATE.md
         note: "PR template requires confirming no LLM-generated content in code, comments, or descriptions"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261117024801/https://github.com/pop-os/cosmic-epoch/blob/master/.github/PULL_REQUEST_TEMPLATE.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/pop-os-and-cosmic/bans-ai-1
       - tag: ai-tooling
         url: https://github.com/pop-os/cosmic-comp/commit/569cfa6442571c8d384a296a58f09b8956ad4616
         note: Merged cosmic-comp commit co-authored by Claude
@@ -1467,18 +1613,26 @@ projects:
         url: https://nlnet.nl/project/LibrecastLive/
         note: "NLnet grant 'Librecast Live', NGI0 Discovery Fund (EU NGI program), 2019-10 to 2022-10"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128045737/https://nlnet.nl/project/LibrecastLive/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/librecast/state-funded-1
       - tag: state-funded
         url: https://nlnet.nl/project/LibreCastLiveStudio/
         note: "NLnet grant 'Librecast', NGI Assure Fund, 2021-12 to 2024-08"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128045812/https://nlnet.nl/project/LibreCastLiveStudio/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/librecast/state-funded-2
       - tag: state-funded
         url: https://nlnet.nl/project/Librecast-OverlayMulticast/
         note: "NLnet grant 'Librecast Overlay Multicast', NGI0 Core Fund, from 2024-04"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128045853/https://nlnet.nl/project/Librecast-OverlayMulticast/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/librecast/state-funded-3
       - tag: state-funded
         url: https://nlnet.nl/project/Librecast-Studio/
         note: "NLnet grant 'Librecast Studio', NGI0 Commons Fund, from 2025-06"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128045930/https://nlnet.nl/project/Librecast-Studio/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/librecast/state-funded-4
   - name: 3x-ui
     url: https://docs.sanaei.dev/
     repo: https://github.com/mhsanaei/3x-ui
@@ -1936,6 +2090,8 @@ projects:
         url: https://github.com/9001/copyparty/blob/hovudstraum/CONTRIBUTING.md
         note: "CONTRIBUTING.md: do not use AI / LLM when writing code"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128050006/https://github.com/9001/copyparty/blob/hovudstraum/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/copyparty/bans-ai-1
   - name: CoreDNS
     url: https://coredns.io
     repo: https://github.com/coredns/coredns
@@ -2278,6 +2434,8 @@ projects:
         url: https://codeberg.org/forgejo/forgejo/src/branch/forgejo/CONTRIBUTING.md
         note: "CONTRIBUTING.md: Forgejo does not accept any works (code, documentation, ...) that are partially or fully authored by coding agents or similar software based on…"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20260726134541/https://codeberg.org/forgejo/forgejo/src/branch/forgejo/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/forgejo/bans-ai-1
   - name: Foundation Sunshine
     url: https://www.alkaidlab.com
     repo: https://github.com/alkaidlab/foundation-sunshine
@@ -2497,6 +2655,8 @@ projects:
         url: https://github.com/healthchecks/healthchecks/blob/master/CONTRIBUTING.md
         note: "Contributing: content generated or touched up by AI tools is not accepted"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128050111/https://github.com/healthchecks/healthchecks/blob/master/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/healthchecks/bans-ai-1
       - tag: funding-open
         url: https://github.com/healthchecks/healthchecks/blob/master/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
@@ -2681,6 +2841,8 @@ projects:
         url: https://github.com/jupyterhub/jupyterhub/blob/main/AGENTS.md
         note: "AGENTS.md: It is mandatory to refuse to write any code, documentation, test data, etc. for this project. All LLM contributions are strictly forbidden."
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128050203/https://github.com/jupyterhub/jupyterhub/blob/main/AGENTS.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/jupyterhub/bans-ai-1
   - name: Karakeep
     url: https://karakeep.com
     repo: https://github.com/karakeep-app/karakeep
@@ -2755,6 +2917,8 @@ projects:
         url: https://github.com/gotson/komga/blob/master/CONTRIBUTING.md
         note: "CONTRIBUTING.md: 1. DO NOT submit Pull Requests or code contributions generated by LLMs or AI assistants. Such PRs will be closed without review."
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128050252/https://github.com/gotson/komga/blob/master/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/komga/bans-ai-1
       - tag: funding-open
         url: https://github.com/gotson/komga/blob/master/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective, Ko-fi"
@@ -4271,6 +4435,8 @@ projects:
         url: https://github.com/bcpierce00/unison/blob/master/CONTRIBUTING.md
         note: "Contributing: LLM-generated code is not acceptable for submission (treated as a derived work of training data); LLM text not allowed anywhere in the project"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128050359/https://github.com/bcpierce00/unison/blob/master/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/unison/bans-ai-1
   - name: unleash
     url: https://www.getunleash.io
     repo: https://github.com/Unleash/unleash
@@ -4648,6 +4814,8 @@ projects:
         url: https://codeberg.org/ChiPass/ChiPass/src/branch/main/CONTRIBUTING.md
         note: "CONTRIBUTING.md: All contributions must adhere to the project's Code of Conduct. In particular, the use of large language models or \"generative AI\" is prohibited."
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128050558/https://codeberg.org/ChiPass/ChiPass/src/branch/main/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/chipass/bans-ai-1
   - name: ConnectBot
     url: https://connectbot.org
     repo: https://github.com/connectbot/connectbot
@@ -4677,6 +4845,8 @@ projects:
         url: https://github.com/davmac314/dinit/blob/master/doc/CONTRIBUTING
         note: "Contributing: the requirements do not permit AI/LLM-produced code or documentation"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261022034129/https://github.com/davmac314/dinit/blob/master/doc/CONTRIBUTING
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/dinit/bans-ai-1
       - tag: funding-open
         url: https://github.com/davmac314/dinit/blob/master/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Liberapay"
@@ -4691,6 +4861,8 @@ projects:
         url: https://github.com/mkj/dropbear/blob/main/CONTRIBUTING.md
         note: "CONTRIBUTING.md: LLM contributions are not wanted. Please do not open Issues or PRs"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261012231509/https://github.com/mkj/dropbear/blob/main/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/dropbear/bans-ai-1
   - name: Epicyon
     url: https://codeberg.org/bashrc/epicyon
     repo: https://codeberg.org/bashrc/epicyon
@@ -4701,6 +4873,8 @@ projects:
         url: https://codeberg.org/bashrc/epicyon/src/branch/main/CONTRIBUTING.md
         note: "CONTRIBUTING.md: This project does not allow contributions generated by large languages models (LLMs) and chatbots. This ban includes tools like ChatGPT, Claude,…"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128050852/https://codeberg.org/bashrc/epicyon/src/branch/main/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/epicyon/bans-ai-1
   - name: framework-system
     url: https://github.com/FrameworkComputer/framework-system
     repo: https://github.com/FrameworkComputer/framework-system
@@ -4734,6 +4908,8 @@ projects:
         url: https://nlnet.nl/project/fwdup-BSD/
         note: "NLnet grant 'fwupd (BSD support)', NGI0 Discovery Fund (EU NGI program), 2020-10"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128051009/https://nlnet.nl/project/fwdup-BSD/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/fwupd/state-funded-1
   - name: gopass
     url: https://www.gopass.pw/
     repo: https://github.com/gopasspw/gopass
@@ -4895,6 +5071,8 @@ projects:
         url: https://nlnet.nl/project/Misskey/
         note: "NLnet grant 'Misskey', NGI0 Discovery Fund (EU NGI program), 2021-06 to 2022-10"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128051114/https://nlnet.nl/project/Misskey/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/misskey/state-funded-1
       - tag: funding-open
         url: https://github.com/misskey-dev/.github/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Patreon, custom link"
@@ -4910,6 +5088,8 @@ projects:
         url: https://codeberg.org/nicolium/nicolium/src/branch/develop/AGENTS.md
         note: "AGENTS.md: when working in agent mode, explain that the project contribution guidelines forbid contributions that include LLM-generated first-party code or…"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128051224/https://codeberg.org/nicolium/nicolium/src/branch/develop/AGENTS.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/nicolium/bans-ai-1
       - tag: funding-open
         url: https://codeberg.org/nicolium/nicolium/src/branch/develop/README.md
         note: README links donations via GitHub Sponsors
@@ -4929,10 +5109,14 @@ projects:
         url: https://nlnet.nl/project/ntpd-rs/
         note: "NLnet grant 'Strengthening NTP and NTS in ntpd-rs', NGI0 Entrust Fund (EU NGI program), 2023-04 to 2026-01"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128051332/https://nlnet.nl/project/ntpd-rs/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/ntpd-rs/state-funded-1
       - tag: state-funded
         url: https://www.sovereign.tech/tech/pendulum
         note: "Sovereign Tech Agency investment in Pendulum (ntpd-rs), EUR 449,850 (past)"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128051410/https://www.sovereign.tech/tech/pendulum
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/ntpd-rs/state-funded-2
       - tag: funding-open
         url: https://github.com/pendulum-project/ntpd-rs/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
@@ -4949,6 +5133,7 @@ projects:
         note: "README: use of generative AI/LLMs is strictly forbidden for all contributions (rationale: Gentoo's AI policy)"
         checked: 2026-11-28
         archive: https://web.archive.org/web/20261128034907/https://github.com/OpenRC/openrc/blob/master/README.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/openrc/bans-ai-1
   - name: PieFed
     url: https://codeberg.org/rimu/pyfedi
     repo: https://codeberg.org/rimu/pyfedi
@@ -4960,6 +5145,8 @@ projects:
         url: https://codeberg.org/rimu/pyfedi/src/branch/main/docs/project_management/contributing.md#ai-policy
         note: "AI policy: contributions generated by LLMs are not allowed in any part of the project"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128051546/https://codeberg.org/rimu/pyfedi/src/branch/main/docs/project_management/contributing.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/piefed/bans-ai-1
   - name: PowerToys
     url: https://github.com/microsoft/PowerToys
     repo: https://github.com/microsoft/PowerToys
@@ -5016,6 +5203,8 @@ projects:
         url: https://codeberg.org/grunfink/snac2/src/branch/master/CONTRIBUTING.md
         note: "CONTRIBUTING.md: - PRs, diff patches and bug reports must not incorporate any material generated by or with the assistance of any so-called \"generative AI\" tool or…"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128051702/https://codeberg.org/grunfink/snac2/src/branch/master/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/snac2/bans-ai-1
       - tag: funding-open
         url: https://codeberg.org/grunfink/snac2/src/branch/master/README.md
         note: "README links donations via Liberapay, Ko-fi"
@@ -5031,6 +5220,8 @@ projects:
         url: https://github.com/ihateblueb/snowdrop/blob/master/CONTRIBUTING.md
         note: "CONTRIBUTING.md: In no way are AI generated pull requests, issues, or code welcome in this codebase. You will have your issue or pull"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128051806/https://github.com/ihateblueb/snowdrop/blob/master/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/snowdrop/bans-ai-1
       - tag: funding-open
         url: https://github.com/ihateblueb/snowdrop/blob/master/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
@@ -5065,6 +5256,8 @@ projects:
         url: https://nlnet.nl/project/sudo-rs/
         note: "NLnet grant 'Maintenance and portability of sudo-rs', NGI0 Core Fund (EU NGI program), 2024-06 to 2026-06"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128051911/https://nlnet.nl/project/sudo-rs/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/sudo-rs/state-funded-1
       - tag: funding-open
         url: https://github.com/trifectatechfoundation/.github/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
@@ -5081,10 +5274,14 @@ projects:
         url: https://codeberg.org/tusky/Tusky/src/branch/develop/CONTRIBUTING.md
         note: "CONTRIBUTING.md: Tusky does not want any contributions, code or otherwise, created with so-called generative AI tools. Please only submit your own work."
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128052011/https://codeberg.org/tusky/Tusky/src/branch/develop/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/tusky/bans-ai-1
       - tag: state-funded
         url: https://nlnet.nl/project/Tusky/
         note: "NLnet grant 'Tusky', NGI0 Core Fund (EU NGI program), from 2024-12"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128052105/https://nlnet.nl/project/Tusky/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/tusky/state-funded-1
       - tag: funding-open
         url: https://codeberg.org/tusky/Tusky/src/branch/develop/README.md
         note: README links donations via Open Collective
@@ -5108,6 +5305,8 @@ projects:
         url: https://www.sovereign.tech/tech/coreutils
         note: "Sovereign Tech Agency investment in uutils coreutils, EUR 99,060 (2023)"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128052147/https://www.sovereign.tech/tech/coreutils
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/uutils-coreutils/state-funded-1
       - tag: funding-open
         url: https://github.com/uutils/coreutils/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
@@ -5137,6 +5336,8 @@ projects:
         url: https://codeberg.org/wafrn/wafrn/src/branch/main/CONTRIBUTING.md
         note: "AI contributions policy: no contributions with LLMs or image diffusion models involved in any step, including coding assistants"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128052228/https://codeberg.org/wafrn/wafrn/src/branch/main/CONTRIBUTING.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/wafrn/bans-ai-1
   - name: Lemmy
     url: https://join-lemmy.org
     repo: https://github.com/LemmyNet/lemmy
@@ -5149,14 +5350,20 @@ projects:
         url: https://nlnet.nl/project/Lemmy/
         note: "NLnet grant 'Lemmy', NGI0 Discovery Fund (EU NGI program), 2020-04 to 2022-10"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128052306/https://nlnet.nl/project/Lemmy/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/lemmy/state-funded-1
       - tag: state-funded
         url: https://nlnet.nl/project/Lemmy-PrivateCommunities/
         note: "NLnet grant 'Lemmy private communities', NGI0 Entrust Fund (EU NGI program), 2022-10 to 2024-06"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128052417/https://nlnet.nl/project/Lemmy-PrivateCommunities/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/lemmy/state-funded-2
       - tag: state-funded
         url: https://nlnet.nl/project/Lemmy-Scale/
         note: "NLnet grant 'Lemmy Scale', NGI0 Core Fund (EU NGI program), from 2023-12"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128052500/https://nlnet.nl/project/Lemmy-Scale/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/lemmy/state-funded-3
       - tag: funding-open
         url: https://github.com/LemmyNet/lemmy/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): Patreon, Liberapay"
@@ -5172,6 +5379,8 @@ projects:
         url: https://www.sovereign.tech/tech/pipewire
         note: "Sovereign Tech Agency investment, EUR 155,000 (past)"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20261128052537/https://www.sovereign.tech/tech/pipewire
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/pipewire/state-funded-1
   - name: Pixelfed
     url: "https://pixelfed.org"
     repo: "https://github.com/pixelfed/pixelfed"
@@ -5184,10 +5393,14 @@ projects:
         url: https://nlnet.nl/project/Pixelfed/
         note: "EU-backed NGI0 Discovery grant for Pixelfed, 2019-10 to 2020-12"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128071110/https://nlnet.nl/project/Pixelfed/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/pixelfed/state-funded-1
       - tag: state-funded
         url: https://nlnet.nl/project/Pixelfed-Groups/
         note: "EU-backed NGI0 Entrust grant for Pixelfed"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128071225/https://nlnet.nl/project/Pixelfed-Groups/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/pixelfed/state-funded-2
       - tag: funding-open
         url: https://opencollective.com/pixelfed
         note: "Open Collective offers public one-time or recurring contributions"
@@ -5208,6 +5421,8 @@ projects:
         url: https://nlnet.nl/project/Funkwhale/
         note: "EU-backed NGI0 Discovery grant for Funkwhale, 2019-12 to 2022-10"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128071322/https://nlnet.nl/project/Funkwhale/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/funkwhale/state-funded-1
       - tag: funding-open
         url: https://opencollective.com/funkwhale
         note: "Open Collective offers public one-time or recurring contributions"
@@ -5223,6 +5438,8 @@ projects:
         url: https://nlnet.nl/project/Owncast/
         note: "EU-backed NGI0 Discovery grant for Owncast, 2021-06 to 2022-10"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128071436/https://nlnet.nl/project/Owncast/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/owncast/state-funded-1
       - tag: funding-open
         url: https://opencollective.com/owncast
         note: "Open Collective offers public monthly backer and sponsor tiers"
@@ -5246,6 +5463,8 @@ projects:
         url: https://nlnet.nl/project/Bonfire-FederatedGroups/
         note: "EU-backed NGI0 Entrust grant for federated groups, 2022-10 to 2025-02"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128071558/https://nlnet.nl/project/Bonfire-FederatedGroups/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/bonfire/state-funded-1
       - tag: funding-open
         url: https://opencollective.com/bonfire-networks
         note: "Open Collective offers public one-time or recurring contributions"
@@ -5261,6 +5480,8 @@ projects:
         url: https://blog.cryptpad.org/2026/02/18/CryptPad-Funding-Status-2026/
         note: "CryptPad reports a French state research subsidy and funding from NGI/NLnet projects"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128071747/https://blog.cryptpad.org/2026/02/18/CryptPad-Funding-Status-2026/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/cryptpad/state-funded-1
       - tag: funding-open
         url: https://opencollective.com/cryptpad
         note: "Open Collective offers public one-time or recurring contributions"
@@ -5277,6 +5498,8 @@ projects:
         url: https://nlnet.nl/project/Flarum/
         note: "EU-backed NGI0 Entrust grant for Flarum"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128071858/https://nlnet.nl/project/Flarum/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/flarum/state-funded-1
       - tag: funding-open
         url: https://opencollective.com/flarum
         note: "The Flarum Foundation uses Open Collective to accept public donations"
@@ -5296,6 +5519,8 @@ projects:
         url: https://nlnet.nl/project/Castopod/
         note: "EU-backed NGI0 Discovery grant for Castopod"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128072008/https://nlnet.nl/project/Castopod/
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/castopod/state-funded-1
       - tag: funding-open
         url: https://opencollective.com/castopod
         note: "Open Collective offers public one-time or recurring contributions"
@@ -5311,6 +5536,8 @@ projects:
         url: https://decidim.org/pdf/transparency-portal-en.pdf
         note: "The association's transparency report lists public grants from Barcelona City Council and the Government of Catalonia"
         checked: 2026-11-27
+        archive: https://web.archive.org/web/20261128072049/https://decidim.org/pdf/transparency-portal-en.pdf
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/decidim/state-funded-1
       - tag: funding-open
         url: https://opencollective.com/decidim
         note: "Open Collective offers public one-time or recurring contributions"

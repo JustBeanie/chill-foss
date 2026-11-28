@@ -108,6 +108,14 @@ def excerpt(text: str, note: str, tag: str) -> str:
     return best if len(best) <= 600 else best[:599].rsplit(" ", 1)[0] + "…"
 
 
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+
+
+def redact(text: str) -> str:
+    """Proofs are about projects, not people: never republish personal contact details."""
+    return EMAIL_RE.sub("[email removed]", text)
+
+
 def wayback(url: str) -> str | None:
     save = "https://web.archive.org/save/" + url
     req = urllib.request.Request(save, headers={"User-Agent": UA})
@@ -228,11 +236,13 @@ def main() -> int:
         fetched = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
         status, body = fetch(raw_url(e["url"]))
         digest = hashlib.sha256(body).hexdigest()
-        quote = excerpt(to_text(body), e["note"], e["tag"]) if body else e["note"]
+        raw_quote = excerpt(to_text(body), e["note"], e["tag"]) if body else e["note"]
+        quote = redact(raw_quote)
+        personal = quote != raw_quote  # the passage itself shows someone's contact details
         archive = None if a.no_wayback else wayback(e["url"])
         shots = []
         if not a.no_screens:
-            if shot(e["url"], folder / "page.png"):
+            if not personal and shot(e["url"], folder / "page.png"):
                 shots.append("page.png")
             if card(name, e["tag"], e["url"], quote, fetched, digest, folder / "card.png"):
                 shots.append("card.png")
@@ -243,7 +253,8 @@ def main() -> int:
         meta_path.write_text(json.dumps({
             "project": name, "tag": e["tag"], "url": e["url"], "fetched_from": raw_url(e["url"]),
             "http_status": status, "fetched_utc": fetched, "sha256": digest, "bytes": len(body),
-            "wayback": archive, "screenshots": shots, "note": e["note"]}, indent=2), encoding="utf-8", newline="\n")
+            "wayback": archive, "screenshots": shots, "note": e["note"],
+            "redacted": "personal contact details removed; page screenshot skipped" if personal else None}, indent=2), encoding="utf-8", newline="\n")
         done += 1
         print(f"[{done}] {name} {e['tag']}-{n} http={status} wayback={'yes' if archive else 'no'} shots={len(shots)}", flush=True)
         if a.limit and done >= a.limit:
