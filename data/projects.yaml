@@ -4442,6 +4442,7 @@ projects:
     category: Social media
     tags: [state-funded]
     funder: "NLnet / EU Next Generation Internet"
+    alternatives: [Voyager]
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Lemmy/
