@@ -4498,7 +4498,7 @@ projects:
     category: Photos and media
     tags: [state-funded, funding-open]
     funder: "NLnet / EU Next Generation Internet"
-    alternatives: [Navidrome Music Server]
+    alternatives: [Tempus, Navidrome Music Server]
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Funkwhale/
