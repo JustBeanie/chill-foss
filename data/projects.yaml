@@ -1076,6 +1076,7 @@ projects:
     repo: https://invent.kde.org/graphics/krita
     category: Graphics and design
     tags: [bans-ai]
+    alternatives: [Drawpile]
     evidence:
       - tag: bans-ai
         url: https://invent.kde.org/graphics/krita/-/blob/master/README.md#ai-moratorium
