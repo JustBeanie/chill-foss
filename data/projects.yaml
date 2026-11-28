@@ -898,3 +898,25 @@ projects:
         url: https://nlnet.nl/project/Stalwart-Collaboration/
         note: "NLnet grant 'Stalwart Collaboration Server', NGI0 Core Fund (EU NGI programme), 2024-12 to 2026-05"
         checked: 2026-11-28
+  - name: Omarchy
+    url: https://omarchy.org
+    repo: https://github.com/omacom/omarchy
+    category: Operating systems
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/omacom/omarchy/tree/quattro/config/opencode
+        note: "Ships an OpenCode AI coding agent integration: config, app launcher, and a shell agents plugin"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/omacom/omarchy/commit/cafb6981b6ebfbac8fc7164b32f94f20397f731c
+        note: "Merged commit co-authored by Claude; 21 of the last 100 commits carry AI co-author trailers"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/omacom/omarchy/tree/quattro/.greptile
+        note: "Greptile AI code review configured for the repository"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/omacom/omarchy/blob/quattro/AGENTS.md
+        note: "Ships AGENTS.md and CLAUDE.md with task guides for AI agents"
+        checked: 2026-11-28
