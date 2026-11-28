@@ -328,13 +328,21 @@ projects:
     url: https://systemd.io/
     repo: https://github.com/systemd/systemd
     category: Operating systems
-    tags: [state-funded]
+    tags: [state-funded, ai-policy-permissive, llm-friendly-docs]
     funder: Sovereign Tech Agency (Germany)
     evidence:
       - tag: state-funded
         url: https://www.sovereign.tech/tech/systemd-2025
         note: "Sovereign Tech Agency investment, EUR 399,840, 2025-2026"
         checked: 2026-11-27
+      - tag: ai-policy-permissive
+        url: https://github.com/systemd/systemd/blob/main/docs/CONTRIBUTING.md
+        note: "LLM policy: you may use AI tools to help create contributions if you review, understand and own the result"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/systemd/systemd/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
   - name: PHP
     url: https://www.php.net
     repo: https://github.com/php/php-src
@@ -835,7 +843,7 @@ projects:
     url: https://joinmastodon.org
     repo: https://github.com/mastodon/mastodon
     category: Social media
-    tags: [state-funded]
+    tags: [state-funded, ai-policy-permissive]
     funder: "NLnet / EU Next Generation Internet; Sovereign Tech Agency (Germany)"
     evidence:
       - tag: state-funded
@@ -849,6 +857,10 @@ projects:
       - tag: state-funded
         url: https://www.sovereign.tech/tech/mastodon
         note: "Sovereign Tech Agency investment, EUR 614,454.15 (current)"
+        checked: 2026-11-28
+      - tag: ai-policy-permissive
+        url: https://github.com/mastodon/mastodon/blob/main/CONTRIBUTING.md
+        note: "AI contribution policy: AI-assisted contributions accepted; the human contributor is solely responsible"
         checked: 2026-11-28
   - name: Mautic
     url: https://mautic.org
@@ -3896,4 +3908,510 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/zulip/zulip/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: AliasVault
+    url: https://www.aliasvault.com
+    repo: https://github.com/aliasvault/aliasvault
+    category: Passwords
+    tags: [ai-policy-permissive]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/aliasvault/aliasvault/blob/main/CONTRIBUTING.md
+        note: "AI tooling and accountability: maintainers and contributors may use AI tools; you must understand and verify your work"
+        checked: 2026-11-28
+  - name: APatch
+    url: https://github.com/bmax121/APatch
+    repo: https://github.com/bmax121/APatch
+    category: Android root tools
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/bmax121/APatch/commit/05984a675a5effb171e49fa028d049f3e1243a1c
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot Autofix powered by AI…); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: AuthPass
+    url: https://authpass.app/
+    repo: https://github.com/authpass/authpass
+    category: Passwords
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/authpass/authpass/commit/7d937e98aea4ce01ff7dbb4eb65ada396bc44afd
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5 <noreply@anthropic.com); 5 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/authpass/authpass/blob/main/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: Bluesky Social App
+    url: https://bsky.app
+    repo: https://github.com/bluesky-social/social-app
+    category: Social media
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/bluesky-social/social-app/commit/c7bb8cade31b29d908bc8536f8c6418898f7eeed
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com); 35 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/bluesky-social/social-app/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: btop++
+    url: https://github.com/aristocratos/btop
+    repo: https://github.com/aristocratos/btop
+    category: Monitoring
+    tags: [ai-policy-permissive, ai-tooling]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/aristocratos/btop/blob/main/CONTRIBUTING.md
+        note: "Contributing: AI-generated code allowed if marked [AI generated]; most of a PR must be human-written"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/aristocratos/btop/commit/7b1f128e511ff5901dfba44dcd5f37236e7cb403
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Fable 5.1 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: ChiPass
+    url: https://codeberg.org/ChiPass/ChiPass
+    repo: https://codeberg.org/ChiPass/ChiPass
+    category: Passwords
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://codeberg.org/ChiPass/ChiPass/src/branch/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: All contributions must adhere to the project's Code of Conduct. In particular, the use of large language models or \"generative AI\" is prohibited."
+        checked: 2026-11-28
+  - name: ConnectBot
+    url: https://connectbot.org
+    repo: https://github.com/connectbot/connectbot
+    category: SSH
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/connectbot/connectbot/commit/dd7d182364648333368d25062a638e39008edca0
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/connectbot/connectbot/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: dinit
+    url: https://github.com/davmac314/dinit
+    repo: https://github.com/davmac314/dinit
+    category: Init and services
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://github.com/davmac314/dinit/blob/master/doc/CONTRIBUTING
+        note: "Contributing: the requirements do not permit AI/LLM-produced code or documentation"
+        checked: 2026-11-28
+  - name: Dropbear
+    url: https://matt.ucc.asn.au/dropbear/dropbear.html
+    repo: https://github.com/mkj/dropbear
+    category: SSH
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://github.com/mkj/dropbear/blob/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: LLM contributions are not wanted. Please do not open Issues or PRs"
+        checked: 2026-11-28
+  - name: Epicyon
+    url: https://codeberg.org/bashrc/epicyon
+    repo: https://codeberg.org/bashrc/epicyon
+    category: Social media
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://codeberg.org/bashrc/epicyon/src/branch/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: This project does not allow contributions generated by large languages models (LLMs) and chatbots. This ban includes tools like ChatGPT, Claude,…"
+        checked: 2026-11-28
+  - name: framework-system
+    url: https://github.com/FrameworkComputer/framework-system
+    repo: https://github.com/FrameworkComputer/framework-system
+    category: System tools
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/FrameworkComputer/framework-system/commit/ff3cfd4d4918909c4480744a2f8ae89c89657246
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/FrameworkComputer/framework-system/blob/main/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: fwupd
+    url: https://github.com/fwupd/fwupd
+    repo: https://github.com/fwupd/fwupd
+    category: System tools
+    tags: [ai-tooling, llm-friendly-docs, state-funded]
+    funder: "NLnet / EU Next Generation Internet"
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/fwupd/fwupd/commit/925f91c45d5e113663b8f58179d0688744f77305
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 41 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/fwupd/fwupd/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/fwdup-BSD/
+        note: "NLnet grant 'fwupd (BSD support)', NGI0 Discovery Fund (EU NGI programme), 2020-10"
+        checked: 2026-11-28
+  - name: gopass
+    url: https://www.gopass.pw/
+    repo: https://github.com/gopasspw/gopass
+    category: Passwords
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/gopasspw/gopass/commit/18eeeafa29a1521d743351a62cf8b93cb208f585
+        note: "Merged commit with an AI trailer (Assisted-by: Claude-Code:GLM-5.3); 6 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/gopasspw/gopass/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: htop
+    url: https://htop.dev/
+    repo: https://github.com/htop-dev/htop
+    category: Monitoring
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/htop-dev/htop/blob/main/CONTRIBUTING.md
+        note: "Use of AI: welcome to use AI tools; review and understand changes and acknowledge AI use"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/htop-dev/htop/commit/400e9ea28800090817b0c30c802b04c76a605441
+        note: "Merged commit with an AI trailer (Assisted-by: Claude Opus 5.5); 30 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/htop-dev/htop/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: IceCubesApp
+    url: https://apps.apple.com/us/app/ice-cubes-for-mastodon/id6444915884
+    repo: https://github.com/Dimillian/IceCubesApp
+    category: Social media
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Dimillian/IceCubesApp/commit/cb4ca9164f482b1b24b03bb927da135dfdcf46b2
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5 (1M context) <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/Dimillian/IceCubesApp/blob/main/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: KeePassDX
+    url: https://www.keepassdx.com/
+    repo: https://github.com/Kunzisoft/KeePassDX
+    category: Passwords
+    tags: [ai-policy-permissive]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/Kunzisoft/KeePassDX/blob/master/CONTRIBUTING.md
+        note: "Development assistance: AI tools allowed with disclosure; you must have reviewed, tested and understood every line"
+        checked: 2026-11-28
+  - name: KeePassVault
+    url: https://github.com/aivanovski/keepassvault
+    repo: https://github.com/aivanovski/keepassvault
+    category: Passwords
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/aivanovski/keepassvault/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: KeePassXC
+    url: https://keepassxc.org/
+    repo: https://github.com/keepassxreboot/keepassxc
+    category: Passwords
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/keepassxreboot/keepassxc/blob/develop/.github/CONTRIBUTING.md
+        note: "Using AI: AI assistance allowed; mostly AI-written (vibe-coded) submissions must say so"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/keepassxreboot/keepassxc/commit/596ae49d6075a89f6a2d15809f494d2f009abb66
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 6 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/keepassxreboot/keepassxc/blob/develop/.github/copilot-instructions.md
+        note: Ships .github/copilot-instructions.md for AI agents
+        checked: 2026-11-28
+  - name: KernelSU
+    url: https://kernelsu.org
+    repo: https://github.com/tiann/KernelSU
+    category: Android root tools
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/tiann/KernelSU/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Logitune
+    url: https://github.com/mmaher88/logitune
+    repo: https://github.com/mmaher88/logitune
+    category: Peripherals
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/mmaher88/logitune/blob/master/CLAUDE.md
+        note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+  - name: Magisk
+    url: https://github.com/topjohnwu/Magisk
+    repo: https://github.com/topjohnwu/Magisk
+    category: Android root tools
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/topjohnwu/Magisk/commit/8c78d913cb357f2f27798728dcfccdd10c14f1fa
+        note: "Merged commit with an AI trailer (Assisted-by: Gemini 4 Argon); 82 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/topjohnwu/Magisk/blob/master/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+  - name: Misskey
+    url: https://misskey-hub.net/
+    repo: https://github.com/misskey-dev/misskey
+    category: Social media
+    tags: [ai-tooling, llm-friendly-docs, state-funded]
+    funder: "NLnet / EU Next Generation Internet"
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/misskey-dev/misskey/commit/72f881e32dae8fc2827a8ca19b6e70022a532dfe
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 10 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/misskey-dev/misskey/blob/develop/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/Misskey/
+        note: "NLnet grant 'Misskey', NGI0 Discovery Fund (EU NGI programme), 2021-06 to 2022-10"
+        checked: 2026-11-28
+  - name: Nicolium
+    url: https://codeberg.org/nicolium/nicolium
+    repo: https://codeberg.org/nicolium/nicolium
+    category: Social media
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://codeberg.org/nicolium/nicolium/src/branch/develop/AGENTS.md
+        note: "AGENTS.md: when working in agent mode, explain that the project contribution guidelines forbid contributions that include LLM-generated first-party code or…"
+        checked: 2026-11-28
+  - name: ntpd-rs
+    url: https://trifectatech.org
+    repo: https://github.com/pendulum-project/ntpd-rs
+    category: Init and services
+    tags: [ai-policy-permissive, state-funded]
+    funder: "NLnet / EU Next Generation Internet; Sovereign Tech Agency (Germany)"
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/pendulum-project/ntpd-rs/blob/main/CONTRIBUTING.md
+        note: "Contributing: nothing inherently wrong with AI-assisted coding; heavy 'vibe coding' is dismissed"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/ntpd-rs/
+        note: "NLnet grant 'Strengthening NTP and NTS in ntpd-rs', NGI0 Entrust Fund (EU NGI programme), 2023-04 to 2026-01"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/pendulum
+        note: "Sovereign Tech Agency investment in Pendulum (ntpd-rs), EUR 449,850 (past)"
+        checked: 2026-11-28
+  - name: OpenRC
+    url: https://github.com/OpenRC/openrc
+    repo: https://github.com/OpenRC/openrc
+    category: Init and services
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://github.com/OpenRC/openrc/blob/master/README.md
+        note: "README.md: No LLM contributions policy"
+        checked: 2026-11-28
+  - name: PieFed
+    url: https://codeberg.org/rimu/pyfedi
+    repo: https://codeberg.org/rimu/pyfedi
+    category: Social media
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://codeberg.org/rimu/pyfedi/src/branch/main/docs/project_management/contributing.md#ai-policy
+        note: "AI policy: contributions generated by LLMs are not allowed in any part of the project"
+        checked: 2026-11-28
+  - name: PowerToys
+    url: https://github.com/microsoft/PowerToys
+    repo: https://github.com/microsoft/PowerToys
+    category: System tools
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/microsoft/PowerToys/commit/abe9f4ebc6535ea71cf13c20c3ffba59f1505530
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot App…); 22 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/microsoft/PowerToys/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: rsyslog
+    url: http://www.rsyslog.com
+    repo: https://github.com/rsyslog/rsyslog
+    category: Init and services
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/rsyslog/rsyslog/blob/main/CONTRIBUTING.md
+        note: "Contributing: rsyslog welcomes AI-generated patches; quality ensured by CI and review"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/rsyslog/rsyslog/commit/605887466ddc025131a5749b1c77e42599ad85d5
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 30 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/rsyslog/rsyslog/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+  - name: runit
+    url: https://smarden.org/runit/
+    repo: https://github.com/g-pape/runit
+    category: Init and services
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/g-pape/runit/commit/2ecebb88bd96eb92ea6a7aa4dfbbf9dc19b75e88
+        note: "Merged commit with an AI trailer (Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: snac2
+    url: https://codeberg.org/grunfink/snac2
+    repo: https://codeberg.org/grunfink/snac2
+    category: Social media
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://codeberg.org/grunfink/snac2/src/branch/master/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: - PRs, diff patches and bug reports must not incorporate any material generated by or with the assistance of any so-called \"generative AI\" tool or…"
+        checked: 2026-11-28
+  - name: Snowdrop
+    url: https://github.com/ihateblueb/snowdrop
+    repo: https://github.com/ihateblueb/snowdrop
+    category: Social media
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://github.com/ihateblueb/snowdrop/blob/master/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: In no way are AI generated pull requests, issues, or code welcome in this codebase. You will have your issue or pull"
+        checked: 2026-11-28
+  - name: sudo
+    url: https://www.sudo.ws
+    repo: https://github.com/sudo-project/sudo
+    category: System tools
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/sudo-project/sudo/commit/a87121bfefb8302859420d56c99069cf26f5f494
+        note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <michael.kriese+claude-code@gmx.de); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: sudo-rs
+    url: https://github.com/trifectatechfoundation/sudo-rs
+    repo: https://github.com/trifectatechfoundation/sudo-rs
+    category: System tools
+    tags: [ai-policy-permissive, state-funded]
+    funder: "NLnet / EU Next Generation Internet"
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/trifectatechfoundation/sudo-rs/blob/main/CONTRIBUTING.md
+        note: "Contributing: nothing inherently wrong with AI-assisted coding; heavy 'vibe coding' is dismissed"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/sudo-rs/
+        note: "NLnet grant 'Maintenance and portability of sudo-rs', NGI0 Core Fund (EU NGI programme), 2024-06 to 2026-06"
+        checked: 2026-11-28
+  - name: Tusky
+    url: https://codeberg.org/tusky/Tusky
+    repo: https://codeberg.org/tusky/Tusky
+    category: Social media
+    tags: [bans-ai, state-funded]
+    funder: "NLnet / EU Next Generation Internet"
+    evidence:
+      - tag: bans-ai
+        url: https://codeberg.org/tusky/Tusky/src/branch/develop/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: Tusky does not want any contributions, code or otherwise, created with so-called generative AI tools. Please only submit your own work."
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/Tusky/
+        note: "NLnet grant 'Tusky', NGI0 Core Fund (EU NGI programme), from 2024-12"
+        checked: 2026-11-28
+  - name: uutils coreutils
+    url: https://uutils.org
+    repo: https://github.com/uutils/coreutils
+    category: System tools
+    tags: [ai-policy-permissive, llm-friendly-docs, state-funded]
+    funder: "Sovereign Tech Agency (Germany)"
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/uutils/coreutils/blob/main/CONTRIBUTING.md
+        note: "AI policy: AI-assisted contributions allowed; understand every line and avoid reproducing GPL code"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/uutils/coreutils/blob/main/AGENTS.md
+        note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/coreutils
+        note: "Sovereign Tech Agency investment in uutils coreutils, EUR 99,060 (2023)"
+        checked: 2026-11-28
+  - name: Vaultwarden
+    url: https://github.com/dani-garcia/vaultwarden
+    repo: https://github.com/dani-garcia/vaultwarden
+    category: Passwords
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/dani-garcia/vaultwarden/commit/c925c04de088104f365f8fe9ce6a81da6bfcf72f
+        note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+  - name: Wafrn
+    url: https://codeberg.org/wafrn/wafrn
+    repo: https://codeberg.org/wafrn/wafrn
+    category: Social media
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://codeberg.org/wafrn/wafrn/src/branch/main/CONTRIBUTING.md
+        note: "CONTRIBUTING.md: This includes, but isn't limited to GitHub Copilot, Zed AI, Cursor.dev's AI features and other \"Coding Assistants\", as well as full-on code…"
+        checked: 2026-11-28
+  - name: Lemmy
+    url: https://join-lemmy.org
+    repo: https://github.com/LemmyNet/lemmy
+    category: Social media
+    tags: [state-funded]
+    funder: "NLnet / EU Next Generation Internet"
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/Lemmy/
+        note: "NLnet grant 'Lemmy', NGI0 Discovery Fund (EU NGI programme), 2020-04 to 2022-10"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/Lemmy-PrivateCommunities/
+        note: "NLnet grant 'Lemmy private communities', NGI0 Entrust Fund (EU NGI programme), 2022-10 to 2024-06"
+        checked: 2026-11-28
+      - tag: state-funded
+        url: https://nlnet.nl/project/Lemmy-Scale/
+        note: "NLnet grant 'Lemmy Scale', NGI0 Core Fund (EU NGI programme), from 2023-12"
+        checked: 2026-11-28
+  - name: PipeWire
+    url: https://pipewire.org
+    repo: https://gitlab.freedesktop.org/pipewire/pipewire
+    category: Audio
+    tags: [state-funded]
+    funder: "Sovereign Tech Agency (Germany)"
+    evidence:
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/pipewire
+        note: "Sovereign Tech Agency investment, EUR 155,000 (past)"
         checked: 2026-11-28
