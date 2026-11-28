@@ -2,8 +2,8 @@
 
 <p align="center">
   <a href="CHILL.md"><img src="badges/low-cortisol.svg" alt="cortisol: low" height="20"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0-6B8F71" alt="License: CC0" height="20"></a>
-  <a href="https://www.buymeacoffee.com/JustBeanie"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-JustBeanie-FFDD00?logo=buymeacoffee" alt="Buy Me a Coffee" height="20"></a>
+  <a href="LICENSE"><img src="badges/license-cc0.svg" alt="license: CC0" height="20"></a>
+  <a href="https://www.buymeacoffee.com/JustBeanie"><img src="badges/buy-me-a-coffee.svg" alt="Buy Me a Coffee: JustBeanie" height="20"></a>
 </p>
 
 <p align="center"><em>"Just trying to write some code and keep my cortisol low." ☕</em><br>— Mellow, resident capybara</p>

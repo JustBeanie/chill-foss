@@ -42,6 +42,8 @@ TAG_BADGES = {
 ADOPTER_BADGES = {
     "low-cortisol": ("cortisol", "low", SAGE),
     "chill-listed": ("chill-foss", "listed", "#4F8A8B"),
+    "license-cc0": ("license", "CC0", SAGE),
+    "buy-me-a-coffee": ("coffee", "JustBeanie", "#FFDD00"),
 }
 
 LEAF = (
