@@ -91,7 +91,7 @@ Every tag on an entry needs at least one evidence link, and every link must be a
 | `funding-limited` | The project's own text restricting who may fund or sponsor it |
 | `state-funded` | The project's own sponsor or funding page, or the funder's published grant listing that names the project |
 | `political-statement` | The project's own site or repo (README, homepage banner, release notes), or its community spaces at lower weight. See [Evidence weight](#evidence-weight) |
-| `hostile-maintainers` | The project's own spaces, maintainers' personal posts at lower weight, or qualifying public findings of illegal conduct by a maintainer, including conduct unrelated to the project. See [Evidence weight](#evidence-weight) |
+| `hostile-maintainers` | The project's own spaces, maintainers' personal posts at lower weight, or qualifying public findings of illegal conduct by a maintainer. See [Evidence weight](#evidence-weight) and [Relevance of off-project conduct](#relevance-of-off-project-conduct). |
 | `readded` | The catalog's record of the approved GitHub removal request. The generator assigns this flag. |
 
 ### Evidence weight
@@ -103,7 +103,7 @@ Each evidence item can say where it comes from with `source:`:
 | `project` (default) | The project's repo, website, docs, release notes, or official announcements |
 | `community` | Spaces the project runs: forum or Discourse, official chat, mailing list, official social accounts |
 | `social` | A maintainer's personal social media |
-| `public-record` | A public final court judgment or enforcement finding that establishes illegal conduct by a listed project's maintainer. The conduct can be unrelated to the project. |
+| `public-record` | A public final court judgment or enforcement finding that establishes illegal conduct by a listed project's maintainer. Off-project conduct can qualify under the [relevance standard](#relevance-of-off-project-conduct). |
 
 The validator counts each URL once per tag. Most tags need one qualifying link in the default `project` category. These three tags also accept other source categories.
 
@@ -186,7 +186,7 @@ Use the flag for a documented **pattern** of maintainer conduct that harms contr
 - **Hostility:** insults, public shaming or "denouncing" of contributors, abusive replies to good-faith issues and PRs.
 - **Arbitrary action:** closing, rejecting, banning, or deleting good-faith contributions with no reason given, or for reasons the project's own rules don't contain.
 - **Disruptive conduct:** spamming project spaces or breaking written project rules in ways that affect contributors.
-- **Illegal conduct.** Cite a public final court judgment or enforcement finding that establishes the conduct. Verify that the finding concerns a maintainer of the listed project. Conduct unrelated to the project can count. Allegations and pending cases are insufficient evidence.
+- **Illegal conduct.** Cite a public final court judgment or enforcement finding that establishes the conduct. Verify that the finding concerns a maintainer of the listed project. Allegations and pending cases are insufficient evidence. Apply the [relevance standard](#relevance-of-off-project-conduct) to off-project conduct.
 
 A curt "no", a rejected PR with a reason, a strict policy, or discretion used against spam is not hostility. That's why one incident is never enough.
 
@@ -200,6 +200,14 @@ This flag has a higher bar than the others:
 - Focus notes on the documented conduct and verify the person's role in the project. Use a maintainer's public name or project handle only when needed to verify the evidence. Keep private information out of entries and linked evidence. Use a redacted public finding or official summary when the underlying record contains private details.
 
 PRs adding this flag get extra review and may be held until a second person has checked the proof.
+
+### Relevance of off-project conduct
+
+A report can raise a legitimate concern about a project even when the conduct happened elsewhere. Explain what the public finding establishes and how the conduct could reasonably affect someone's trust in the project, safety, or willingness to use the software or participate. Reviewers assess relevance from the documented conduct and its practical effect on those choices.
+
+Close reports about minor personal matters with little bearing on those choices. Bringing up irrelevant conduct to target a maintainer, repeatedly submitting the same finding to pressure reviewers, or organizing a pile-on can be treated as brigading under the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+As of November 27, 2026, chill-foss has yet to review a case under this rule. We may revise this guidance after the first case.
 
 ### When the flag expires
 
