@@ -4450,3 +4450,26 @@ projects:
         url: https://www.sovereign.tech/tech/pipewire
         note: "Sovereign Tech Agency investment, EUR 155,000 (past)"
         checked: 2026-11-28
+  - name: Pixelfed
+    url: "https://pixelfed.org"
+    repo: "https://github.com/pixelfed/pixelfed"
+    category: Social media
+    tags: [state-funded, funding-open, ai-tooling]
+    funder: "NLnet / EU Next Generation Internet"
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/Pixelfed/
+        note: "EU-backed NGI0 Discovery grant for Pixelfed, 2019-10 to 2020-12"
+        checked: 2026-11-27
+      - tag: state-funded
+        url: https://nlnet.nl/project/Pixelfed-Groups/
+        note: "EU-backed NGI0 Entrust grant for Pixelfed"
+        checked: 2026-11-27
+      - tag: funding-open
+        url: https://opencollective.com/pixelfed
+        note: "Open Collective offers public one-time or recurring contributions"
+        checked: 2026-11-27
+      - tag: ai-tooling
+        url: https://github.com/pixelfed/pixelfed/commit/795473b
+        note: "A July 2026 timeline pagination fix credits Claude as co-author"
+        checked: 2026-11-27
