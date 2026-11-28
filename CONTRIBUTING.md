@@ -199,10 +199,9 @@ PRs adding this flag get extra review and may be held until a second person has 
 
 ### When the flag expires
 
-Count calendar months from the date of the latest verified incident in the documented pattern. Record incident dates in the evidence notes so reviewers can calculate the expiry. Multiple reports about the same incident count once.
+The flag expires one year after the date it was added to the catalog. A report submitted while the flag is active starts a new one-year term from the report's submission date once another distinct incident is verified under the evidence rules above. Duplicate reports about the same incident do not extend the flag.
 
-- **Six months** for the initial two verified incidents when no later incident is verified.
-- **Twelve months** when the documented pattern includes three or more verified incidents. A later verified incident restarts the clock from the date it occurred.
+Record the date the flag was added, the dates of the incidents, and the submission date of each report that extends the flag in the evidence notes.
 
 Remove the active catalog flag when the window ends. Remove it sooner if evidence shows the pattern has ended or the conduct's connection to the project has ended, for example when the maintainer steps down. Record the reason for removal in the correction or pull request.
 
