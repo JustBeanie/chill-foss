@@ -4,6 +4,8 @@
 
 This is a short, adoptable standard for running a free software project that people actually want to contribute to: one that stays about the software, keeps the stress low, and doesn't slowly rot.
 
+**It's an addition, not a replacement.** Keep your license, your existing docs, your process and your own rules, and layer these on top: a section in CONTRIBUTING, a short Code of Conduct, a FUNDING file, a badge. Nothing here asks you to tear anything down.
+
 Take as much of it as you like. It's CC0, so copy it into your repo, change the words, and don't credit us. If you adopt it, you can add the [badge](#badge).
 
 ---
