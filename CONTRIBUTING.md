@@ -10,10 +10,10 @@ Every rule here is for keeping cortisol low: for the people reading the list, fo
 |---|---|
 | **Primary sources only** | A link to the project's own policy ends the argument before it starts. Screenshots, rumours and "everyone knows" start arguments. |
 | **Every claim is archived** | Pages change and posts get deleted. An archived copy means nobody has to argue later about what a page used to say. |
-| **Flags describe projects, never people** | Naming individuals turns a list into a pile-on. We're here to help people choose software, not to target anyone. |
+| **Project flags can cite maintainer conduct** | Document actions that affect contributors. Use a maintainer's public name or handle only when needed to verify the conduct or their role. |
 | **Any cause, any side** for politics | A rule that only catches one side is just more politics. Applying it evenly is what makes it credible. |
 | **Community spaces count for less than the repo** | A project's README is a deliberate statement. Its forum is a crowd. What a project allows there still says something, so it counts, but for less. |
-| **Personal social media counts for half** (hostile maintainers only) | People say things off-duty. It can back up a pattern seen in the project's own spaces, but it can't carry a flag on its own. |
+| **Personal social media counts for half** (hostile maintainers only) | Personal posts can corroborate a documented pattern of conduct. |
 | **2+ incidents from 2+ different people** for hostile maintainers | One bad day or one grudge isn't a pattern. Requiring independent reporters keeps this flag from becoming a weapon. |
 | **Discretion isn't vagueness** | Projects need "we may close anything" to fight spam. We only flag discretion when it's used arbitrarily against real people, and that takes proof. |
 | **Vague rules get flagged, strict ones don't** | A clear ban is something you can plan around. A rule you can't see coming ("other indications of AI") is the most stressful kind. |
@@ -87,7 +87,7 @@ Every tag on an entry needs at least one evidence link, and every link must be a
 | `funding-limited` | The project's own text restricting who may fund or sponsor it |
 | `state-funded` | The project's own sponsor or funding page, or the funder's published grant listing that names the project |
 | `political-statement` | The project's own site or repo (README, homepage banner, release notes), or its community spaces at lower weight. See [Evidence weight](#evidence-weight) |
-| `hostile-maintainers` | The project's own spaces, or maintainers' personal social media at lower weight. See [Evidence weight](#evidence-weight) |
+| `hostile-maintainers` | The project's own spaces, maintainers' personal posts at lower weight, or official public findings of project-related illegal conduct. See [Evidence weight](#evidence-weight) |
 | `readded` | The catalog's record of the approved GitHub removal request. The generator assigns this flag. |
 
 ### Evidence weight
@@ -99,16 +99,17 @@ Each evidence item can say where it comes from with `source:`:
 | `project` (default) | The project's repo, website, docs, release notes, or official announcements |
 | `community` | Spaces the project runs: forum or Discourse, official chat, mailing list, official social accounts |
 | `social` | A maintainer's personal social media |
+| `public-record` | A public final court judgment or enforcement finding that establishes illegal conduct relevant to the project |
 
 Most tags accept `project` evidence only. Three take other sources at different weights. Each URL counts once, and a tag needs its total:
 
-| Tag | project | community | social | Needs |
-|---|---|---|---|---|
-| `ai-tooling` | 1 | 1 | — | 1 |
-| `political-statement` | 1 | ½ | — | 1 |
-| `hostile-maintainers` | 1 | 1 | ½ | 2 |
+| Tag | project | community | social | public-record | Needs |
+|---|---|---|---|---|---|
+| `ai-tooling` | 1 | 1 | — | — | 1 |
+| `political-statement` | 1 | ½ | — | — | 1 |
+| `hostile-maintainers` | 1 | 1 | ½ | 1 | 2 |
 
-The README marks community links with 💬 and social links with 📱, so readers can see what a flag rests on.
+The README marks community links with 💬, social links with 📱, and official public records with ⚖️.
 
 ### Archive your proof
 
@@ -120,7 +121,7 @@ Not acceptable as evidence:
 - Social-media posts, except where the weight table allows them
 - "The code looks AI-generated" or any other inference
 - News articles, unless they link to and accurately quote a primary source (link the primary source instead)
-- Anything about an individual's life outside the project (for `hostile-maintainers`, only conduct in the project's own spaces counts)
+- Off-project personal details or allegations. See the evidence rule for [off-project illegal conduct](#what-hostile-maintainers-means).
 
 Each evidence item has a `checked:` date. Set it to the day you opened the link and confirmed it.
 
@@ -176,20 +177,22 @@ The statement has to be there now. When it comes down, the flag comes off.
 
 ## What `hostile-maintainers` means
 
-Use the flag when a project's maintainers, acting for the project, show a **pattern** of hostility or arbitrary action toward contributors, whether or not AI is involved:
+Use the flag when documented maintainer conduct shows a **pattern** that harms contributors or disrupts participation.
 
 - **Hostility:** insults, public shaming or "denouncing" of contributors, abusive replies to good-faith issues and PRs.
 - **Arbitrary action:** closing, rejecting, banning, or deleting good-faith contributions with no reason given, or for reasons the project's own rules don't contain.
+- **Disruptive conduct:** spamming project spaces or breaking written project rules in ways that affect contributors.
+- **Off-project illegal conduct:** cite a public final court judgment or enforcement finding that establishes the conduct. Explain the concrete connection to the project, such as misuse of its funds. Allegations and pending cases are insufficient evidence.
 
 A curt "no", a rejected PR with a reason, a strict policy, or discretion used against spam is not hostility. That's why one incident is never enough.
 
 This flag has a higher bar than the others:
 
 - **At least 2 separate incidents, reported by at least 2 different people.** Each evidence item names a `reporter:`, the forge handle of the person affected or the witness who submitted it. The validator counts distinct reporters, and the README shows only the count, never the handles. One person's grievance, however real, isn't a pattern.
-- Proof must also weigh **at least 2** (the validator enforces this). Links in the project's own spaces (issue tracker, PR reviews, mailing list, forum, official posts) count 1 each. A maintainer's personal social media counts ½, so it can back up a pattern but never carry it alone.
+- Proof must also weigh **at least 2** (the validator enforces this). Sources from the project's own spaces and qualifying official public records count 1 each. A maintainer's personal social media counts ½ and can corroborate the pattern.
 - Every proof needs an `archive:` snapshot.
-- Notes describe what happened, not who did it. **Don't name individuals** in the entry.
-- The flag comes off when the project's spaces show the behavior has stopped, for example after a change of maintainers or a new conduct policy that's actually enforced.
+- Focus notes on what happened and its connection to the project. Use a maintainer's public name or project handle only when needed to verify the evidence. Keep private information out of entries and linked evidence. Use a redacted public finding or official summary when the underlying record contains private details.
+- Remove the flag when evidence shows the behavior has stopped or its connection to the project has ended, for example when the maintainer steps down or the project begins enforcing a new conduct policy.
 
 PRs adding this flag get extra review and may be held until a second person has checked the proof.
 
