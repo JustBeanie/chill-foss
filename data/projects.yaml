@@ -4542,3 +4542,23 @@ projects:
         url: https://opencollective.com/cryptpad
         note: "Open Collective offers public one-time or recurring contributions"
         checked: 2026-11-27
+  - name: Flarum
+    url: "https://flarum.org"
+    repo: "https://github.com/flarum/framework"
+    category: Communication
+    tags: [state-funded, funding-open, ai-features]
+    funder: "NLnet / EU Next Generation Internet"
+    alternatives: [Discourse]
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/Flarum/
+        note: "EU-backed NGI0 Entrust grant for Flarum"
+        checked: 2026-11-27
+      - tag: funding-open
+        url: https://opencollective.com/flarum
+        note: "The Flarum Foundation uses Open Collective to accept public donations"
+        checked: 2026-11-27
+      - tag: ai-features
+        url: https://github.com/flarum/ai
+        note: "Flarum publishes the source for its first-party AI extension"
+        checked: 2026-11-27
