@@ -4237,7 +4237,7 @@ projects:
     repo: https://codeberg.org/nicolium/nicolium
     category: Social media
     tags: [bans-ai]
-    alternatives: [IceCubesApp]
+    alternatives: [Elk]
     evidence:
       - tag: bans-ai
         url: https://codeberg.org/nicolium/nicolium/src/branch/develop/AGENTS.md
