@@ -318,6 +318,14 @@ def validate_changes(previous: dict, current: dict, current_projects: list[dict]
     ]
     current_keys = {key for project in current_projects for key in listing_keys(project)}
     current_requests = {project.get("removal_request") for project in current_projects}
+    previously_readded = {
+        project["removal_request"] for project in previous_projects if READDED in project["tags"]
+    }
+    removed_requests = {record["request"] for record in previous_records} - previously_readded
+    qualifying_flags = FLAGS.keys() - {READDED}
+    for project in current_projects:
+        if project.get("removal_request") in removed_requests and qualifying_flags.isdisjoint(project["tags"]):
+            errors.append(f"{project['name']}: relisting after removal requires a documented flag")
     for project in previous_projects:
         name = project["name"]
         if READDED in project["tags"]:
@@ -409,7 +417,7 @@ def render(projects: list[dict]) -> str:
 
     readded = sorted((p for p in projects if READDED in p["tags"]), key=key)
     out.append("## Readded projects\n")
-    out.append("These projects returned to the catalog after an approved removal request.\n")
+    out.append("These projects returned after an approved removal because current evidence supported a flag.\n")
     if readded:
         out.append("| Project | Category | Labels | Prior removal | Alternatives |")
         out.append("|---|---|---|---|---|")

@@ -27,7 +27,9 @@ The rules are the same for everyone, maintainers included. Moderation decisions 
 
 ## If something's off
 
-Open an issue titled "Conduct report", with as little detail as you like, and a maintainer will follow up privately.
+Use the [private conduct report form](https://docs.google.com/forms/d/e/1FAIpQLSdRp__V-rUN08Td-Bqqdirk8qtdTLdBj0O8YpvqqXzaCJfOhQ/viewform). Describe what happened and include any links that help maintainers understand it. Contact details are optional.
+
+One credible report is enough to start a private review. Publishing a catalog flag requires the [catalog evidence standard](CONTRIBUTING.md#what-hostile-maintainers-means).
 
 We start with a friendly nudge, then a warning, then a time-out, and only then a ban. We'll always tell you which rule it was about, and you can reply to talk it over.
 
