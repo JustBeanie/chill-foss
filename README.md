@@ -3,8 +3,9 @@
 <p align="center">
   <a href="CHILL.md"><img src="badges/low-cortisol.svg" alt="cortisol: low" height="20"></a>
   <a href="LICENSE"><img src="badges/license-cc0.svg" alt="license: CC0" height="20"></a>
-  <a href="https://www.buymeacoffee.com/JustBeanie"><img src="badges/buy-me-a-coffee.svg" alt="Buy Me a Coffee: JustBeanie" height="20"></a>
 </p>
+
+<p align="center"><a href="https://www.buymeacoffee.com/JustBeanie"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" width="180" align="middle"></a></p>
 
 <p align="center"><em>"Just trying to write some code and keep my cortisol low." ☕</em><br>— Mellow, resident capybara</p>
 
