@@ -57,7 +57,7 @@ Pull requests are welcome too. The GitHub repo is a mirror of the canonical repo
    - `Update <project>` for changed tags, evidence, or links
    - `Remove <project>` for removals (say why in the description)
 
-CI runs the same validation. A PR with a stale README or a missing evidence link will fail.
+GitHub runs catalog PR validation on a GitHub-hosted runner. Forgejo runs the same checks on changes maintainers bring into the private canonical repository. Both checks reject stale README tables and missing required evidence links.
 
 For an entry without tags, link to the project's free or open source license in the pull request.
 
