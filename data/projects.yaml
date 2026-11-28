@@ -941,6 +941,7 @@ projects:
     category: Communication
     tags: [state-funded]
     funder: NLnet / EU Next Generation Internet
+    alternatives: [Discourse]
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/NodeBB/
