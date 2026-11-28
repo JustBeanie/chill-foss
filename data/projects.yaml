@@ -4648,3 +4648,13 @@ projects:
         url: https://github.com/Droid-ify/client/blob/main/CONTRIBUTING.md#ai-contribution
         note: "The contribution guide allows AI-assisted work after discussing the issue and expected change with the project community"
         checked: 2026-11-27
+  - name: Seafile
+    url: https://www.seafile.com/en/download/
+    repo: https://github.com/haiwen/seafile
+    category: Productivity and file sync
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/haiwen/seadroid/blob/master/AGENTS.md
+        note: "The official Seafile Android client publishes AGENTS.md with build, testing, and review instructions"
+        checked: 2026-11-27
