@@ -107,12 +107,25 @@ def banner() -> str:
 """
 
 
+def chill_button() -> str:
+    """A 545x153 button shaped like the Buy Me a Coffee button, with Mellow, for project READMEs."""
+    w, h = 545, 153
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Keep it chill: the Low-Cortisol Project Standard">
+<title>Keep it chill</title>
+<rect width="{w}" height="{h}" rx="16" fill="{SAGE}"/>
+<g transform="translate(22 14) scale(0.78)">{logo_inner()}</g>
+<text x="166" y="98" font-family="Trebuchet MS,Segoe UI,Helvetica,Arial,sans-serif" font-size="58" font-weight="bold" fill="{CREAM}">Keep it chill</text>
+</svg>
+"""
+
+
 def main() -> None:
     BADGES.mkdir(exist_ok=True)
     for name, spec in {**TAG_BADGES, **ADOPTER_BADGES}.items():
         (BADGES / f"{name}.svg").write_text(badge(*spec), encoding="utf-8", newline="\n")
     (BRAND / "banner.svg").write_text(banner(), encoding="utf-8", newline="\n")
-    print(f"wrote {len(TAG_BADGES) + len(ADOPTER_BADGES)} badges and brand/banner.svg")
+    (BRAND / "chill-button.svg").write_text(chill_button(), encoding="utf-8", newline="\n")
+    print(f"wrote {len(TAG_BADGES) + len(ADOPTER_BADGES)} badges, brand/banner.svg and brand/chill-button.svg")
 
 
 if __name__ == "__main__":

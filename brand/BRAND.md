@@ -16,6 +16,7 @@ The mascot is **Mellow**, a capybara: the internet's most famously relaxed anima
 | `brand/logo.svg` | Mellow, the logo mark. Hand-drawn; edit this file directly |
 | `brand/logo-512.png` | Mellow as a 512px PNG for avatars and social previews |
 | `brand/banner.svg` | README header. Generated |
+| `brand/chill-button.svg` | "Keep it chill" button, shaped like the Buy Me a Coffee button. Use it at `width="180"` next to a coffee button, linking to `CHILL.md`. Generated |
 | `badges/*.svg` | Tag badges and adopter badges. Generated |
 
 Run `python tools/make_brand.py` after changing the logo, a color, or a badge label.
