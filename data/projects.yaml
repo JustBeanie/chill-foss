@@ -4724,3 +4724,13 @@ projects:
         url: https://github.com/aeharding/voyager/blob/main/.github/FUNDING.yml
         note: "Voyager links to its maintainer's public GitHub Sponsors page"
         checked: 2026-11-27
+  - name: Pixelix
+    url: https://app.pixelix.social/
+    repo: https://github.com/ghostbyte-dev/pixelix
+    category: Social media
+    tags: [funding-open]
+    evidence:
+      - tag: funding-open
+        url: https://app.pixelix.social/
+        note: "Pixelix invites public donations through Liberapay and Buy Me a Coffee"
+        checked: 2026-11-27
