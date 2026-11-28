@@ -306,15 +306,24 @@ projects:
         url: https://asahilinux.org/llm-policy/
         note: "Generative AI policy: material contributions using generative AI are broadly forbidden"
         checked: 2026-11-27
-  - name: postmarketOS
-    url: https://postmarketos.org
+  - name: Nura (formerly postmarketOS)
+    url: https://nura.eco
     repo: https://gitlab.postmarketos.org/postmarketOS
     category: Operating systems
-    tags: [bans-ai]
+    tags: [bans-ai, state-funded, funding-open]
+    funder: "NLnet / EU Next Generation Internet"
     evidence:
       - tag: bans-ai
         url: https://docs.nura.eco/policies-and-processes/development/ai-policy.html
         note: "AI policy: generative AI tools forbidden; AI-created contributions not accepted"
+        checked: 2026-11-27
+      - tag: state-funded
+        url: https://nlnet.nl/project/postmarketOS-daemons/
+        note: "EU-backed NGI Zero Core grant for postmarketOS development, 2024-04 to 2026-08"
+        checked: 2026-11-27
+      - tag: funding-open
+        url: https://opencollective.com/postmarketos
+        note: "The project's Open Collective under its former name accepts public donations"
         checked: 2026-11-27
   - name: OpenSSH
     url: https://www.openssh.com/
