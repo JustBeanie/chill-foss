@@ -4714,3 +4714,13 @@ projects:
         url: https://github.com/Acode-Foundation/acode-ai-agent
         note: "Acode publishes an optional first-party AI coding agent plugin"
         checked: 2026-11-27
+  - name: Voyager
+    url: https://getvoyager.app/
+    repo: https://github.com/aeharding/voyager
+    category: Social media
+    tags: [funding-open]
+    evidence:
+      - tag: funding-open
+        url: https://github.com/aeharding/voyager/blob/main/.github/FUNDING.yml
+        note: "Voyager links to its maintainer's public GitHub Sponsors page"
+        checked: 2026-11-27
