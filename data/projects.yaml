@@ -4734,3 +4734,21 @@ projects:
         url: https://app.pixelix.social/
         note: "Pixelix invites public donations through Liberapay and Buy Me a Coffee"
         checked: 2026-11-27
+  - name: Tempus
+    url: https://github.com/eddyizm/tempus
+    repo: https://github.com/eddyizm/tempus
+    category: Photos and media
+    tags: [funding-open, llm-friendly-docs, ai-tooling]
+    evidence:
+      - tag: funding-open
+        url: https://github.com/eddyizm/tempus#donate
+        note: "Tempus accepts donations through public funding links"
+        checked: 2026-11-27
+      - tag: llm-friendly-docs
+        url: https://github.com/eddyizm/tempus/blob/main/AGENTS.md
+        note: "The native Android music client publishes AGENTS.md"
+        checked: 2026-11-27
+      - tag: ai-tooling
+        url: https://github.com/eddyizm/tempus/commit/b538c2c4738eafbd5c6886661270841494bb1ae2
+        note: "A starred-track sync and download fix credits Claude as a co-author"
+        checked: 2026-11-27
