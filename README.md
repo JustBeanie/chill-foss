@@ -13,7 +13,7 @@ The catalog tracks these **stress flags**.
 - 🚫 **Bans AI contributions:** a written policy rejects all AI-assisted work. Good to know before you spend a weekend on a patch.
 - 🌫️ **Vague AI rules:** a written AI policy that can reject your work on grounds it never defines, like "other indications of AI" or merely "suspected" use. Plain maintainer discretion is fine, because spam is real. Clear rules are fine, even strict ones. Rules you can't follow are not.
 - 🏛️ **State funded:** a government or state-backed body has funded the project. Public grants serve the funder’s policy goals and can shape which work a project prioritizes.
-- 😤 **Hostile maintainers:** a documented pattern of conduct that harms contributors or disrupts participation, including hostility, spam, or breaking project rules. Official public findings of project-related illegal conduct can count. [Evidence rules](CONTRIBUTING.md#what-hostile-maintainers-means)
+- 😤 **Hostile maintainers:** a documented pattern of conduct that harms contributors or disrupts participation, including hostility, spam, or breaking project rules. Qualifying public findings of illegal conduct by a maintainer can also count, even when the conduct was unrelated to the project. [Evidence rules](CONTRIBUTING.md#what-hostile-maintainers-means)
 - 📢 **Politics in the repo:** a political message that has nothing to do with the software. On the project's own site or README it counts fully. In its community spaces (forum, official chat, official social accounts) it counts for less and is marked 💬, because what a project allows there says something too. Any cause, any side. I'm here for the code.
 - 🔁 **Readded:** the project returned after an approved removal request. The listing keeps this flag, and removal is available once.
 
@@ -44,7 +44,7 @@ Found an inaccurate or outdated entry? See the [corrections policy](CONTRIBUTING
 | <img src="badges/funding-none.svg" alt="No funding found" height="20"> | No funding of any kind found. Computed |
 | <img src="badges/state-funded.svg" alt="State funded" height="20"> | Receives grants from a government or state-backed body |
 | <img src="badges/political-statement.svg" alt="Political statement" height="20"> | The project's own site, README, or release notes carry a political message unrelated to the software |
-| <img src="badges/hostile-maintainers.svg" alt="Hostile maintainers" height="20"> | A documented pattern of maintainer conduct that harms contributors or disrupts participation |
+| <img src="badges/hostile-maintainers.svg" alt="Hostile maintainers" height="20"> | A documented pattern of qualifying maintainer conduct. Public findings of illegal conduct can count. |
 | <img src="badges/readded.svg" alt="Readded" height="20"> | Returned after an approved removal request. Counts toward High cortisol |
 | <img src="badges/low-cortisol.svg" alt="Low cortisol" height="20"> | Free and open source project with zero flags on record. Computed |
 | <img src="badges/high-cortisol.svg" alt="High cortisol" height="20"> | Two or more of the flags above. Computed, never set by hand |
@@ -127,7 +127,7 @@ Rules you can't follow are the most stressful kind. These projects have a writte
 
 ## Hostile maintainers
 
-These entries document a pattern of maintainer conduct that harms contributors or disrupts participation. Each flag needs at least 2 separate incidents reported by different people and evidence weighing at least 2. Qualifying public records are marked ⚖️. See the [evidence rules](CONTRIBUTING.md#what-hostile-maintainers-means).
+These entries document a pattern of qualifying maintainer conduct. Each flag needs at least 2 separate incidents reported by different people and evidence weighing at least 2. Qualifying public records are marked ⚖️. See the [evidence rules](CONTRIBUTING.md#what-hostile-maintainers-means).
 
 _Nothing here. Mellow is pleased._
 

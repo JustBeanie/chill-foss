@@ -71,6 +71,10 @@ Update `data/projects.yaml`, refresh the `checked:` date for evidence you verify
 
 For a material correction, explain what changed and why in the pull request. If there is a report thread, reply with the outcome and link to the merged change or the evidence supporting the existing entry. Reopen the report when new primary evidence changes the conclusion.
 
+## Discretionary decisions
+
+When this policy leaves a decision to chill-foss maintainers' discretion, the maintainers decide by anonymous vote. A proposal passes with a majority of votes cast. Publish the count for each option and the outcome in the related issue or pull request. Keep individual ballots and voter identities private.
+
 ## Evidence rules
 
 Every tag on an entry needs at least one evidence link, and every link must be a **primary source**:
@@ -87,7 +91,7 @@ Every tag on an entry needs at least one evidence link, and every link must be a
 | `funding-limited` | The project's own text restricting who may fund or sponsor it |
 | `state-funded` | The project's own sponsor or funding page, or the funder's published grant listing that names the project |
 | `political-statement` | The project's own site or repo (README, homepage banner, release notes), or its community spaces at lower weight. See [Evidence weight](#evidence-weight) |
-| `hostile-maintainers` | The project's own spaces, maintainers' personal posts at lower weight, or official public findings of project-related illegal conduct. See [Evidence weight](#evidence-weight) |
+| `hostile-maintainers` | The project's own spaces, maintainers' personal posts at lower weight, or qualifying public findings of illegal conduct by a maintainer, including conduct unrelated to the project. See [Evidence weight](#evidence-weight) |
 | `readded` | The catalog's record of the approved GitHub removal request. The generator assigns this flag. |
 
 ### Evidence weight
@@ -99,7 +103,7 @@ Each evidence item can say where it comes from with `source:`:
 | `project` (default) | The project's repo, website, docs, release notes, or official announcements |
 | `community` | Spaces the project runs: forum or Discourse, official chat, mailing list, official social accounts |
 | `social` | A maintainer's personal social media |
-| `public-record` | A public final court judgment or enforcement finding that establishes illegal conduct relevant to the project |
+| `public-record` | A public final court judgment or enforcement finding that establishes illegal conduct by a listed project's maintainer. The conduct can be unrelated to the project. |
 
 The validator counts each URL once per tag. Most tags need one qualifying link in the default `project` category. These three tags also accept other source categories.
 
@@ -177,12 +181,12 @@ The statement has to be there now. When it comes down, the flag comes off.
 
 ## What `hostile-maintainers` means
 
-Use the flag when documented maintainer conduct shows a **pattern** that harms contributors or disrupts participation.
+Use the flag for a documented **pattern** of maintainer conduct that harms contributors or disrupts participation. Qualifying public findings of illegal conduct can also count toward that pattern. The same evidence requirements apply to every entry.
 
 - **Hostility:** insults, public shaming or "denouncing" of contributors, abusive replies to good-faith issues and PRs.
 - **Arbitrary action:** closing, rejecting, banning, or deleting good-faith contributions with no reason given, or for reasons the project's own rules don't contain.
 - **Disruptive conduct:** spamming project spaces or breaking written project rules in ways that affect contributors.
-- **Off-project illegal conduct:** cite a public final court judgment or enforcement finding that establishes the conduct. Explain the concrete connection to the project, such as misuse of its funds. Allegations and pending cases are insufficient evidence.
+- **Illegal conduct.** Cite a public final court judgment or enforcement finding that establishes the conduct. Verify that the finding concerns a maintainer of the listed project. Conduct unrelated to the project can count. Allegations and pending cases are insufficient evidence.
 
 A curt "no", a rejected PR with a reason, a strict policy, or discretion used against spam is not hostility. That's why one incident is never enough.
 
@@ -193,17 +197,23 @@ This flag has a higher bar than the others:
 - **At least 2 separate incidents, reported by at least 2 different people.** Each evidence item names a `reporter:`, the forge handle of the person affected or the witness who submitted it. The validator counts distinct reporters, and the README shows only the count, never the handles. One person's grievance, however real, isn't a pattern.
 - Proof must also weigh **at least 2** (the validator enforces this). Sources from the project's own spaces and qualifying official public records count 1 each. A maintainer's personal social media counts ½ and can corroborate the pattern.
 - Every proof needs an `archive:` snapshot.
-- Focus notes on what happened and its connection to the project. Use a maintainer's public name or project handle only when needed to verify the evidence. Keep private information out of entries and linked evidence. Use a redacted public finding or official summary when the underlying record contains private details.
+- Focus notes on the documented conduct and verify the person's role in the project. Use a maintainer's public name or project handle only when needed to verify the evidence. Keep private information out of entries and linked evidence. Use a redacted public finding or official summary when the underlying record contains private details.
 
 PRs adding this flag get extra review and may be held until a second person has checked the proof.
 
 ### When the flag expires
 
-The flag expires one year after the date it was added to the catalog. A report submitted while the flag is active starts a new one-year term from the report's submission date once another distinct incident is verified under the evidence rules above. Duplicate reports about the same incident do not extend the flag.
+The standard term is one year from the date the flag was added to the catalog. A report submitted while the flag is active starts a new one-year term from the report's submission date once another distinct incident is verified under the evidence rules above. Duplicate reports about the same incident do not extend the flag.
 
 Record the date the flag was added, the dates of the incidents, and the submission date of each report that extends the flag in the evidence notes.
 
-Remove the active catalog flag when the window ends. Remove it sooner if evidence shows the pattern has ended or the conduct's connection to the project has ended, for example when the maintainer steps down. Record the reason for removal in the correction or pull request.
+Under the standard term, remove the active catalog flag when the window ends. Remove it sooner if evidence shows the pattern has ended or the conduct's connection to the project has ended, for example when the maintainer steps down. Record the reason for removal in the correction or pull request.
+
+### Retention based on a public finding
+
+A `hostile-maintainers` flag supported by a qualifying public finding of illegal conduct stays active by default with no scheduled expiry. This is the only exception to the expiry rules above. Discretionary removal follows the [anonymous vote policy](#discretionary-decisions).
+
+Correct any unsupported claim under the [corrections policy](#corrections-policy). If no qualifying public finding remains after the correction, apply the standard flag and expiry rules to the remaining evidence.
 
 ## Alternatives
 

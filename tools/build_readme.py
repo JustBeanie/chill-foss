@@ -50,7 +50,7 @@ FUNDING_TAGS = {"funding-open", "funding-limited", "state-funded"}
 #   project   - the project's repo, website, docs, release notes, official announcements (default)
 #   community - project-run spaces: forum/Discourse, official chat, mailing list, official social accounts
 #   social    - individual maintainers' personal social media
-#   public-record - official public finding of project-related illegal conduct
+#   public-record - official public finding of illegal conduct by a project maintainer
 SOURCES = {"project": "", "community": "💬", "social": "📱", "public-record": "⚖️"}
 # Per-tag weight of each source, and the total weight a tag needs. Tags not listed accept
 # project evidence only, and need one item. Each URL counts once.
@@ -505,8 +505,8 @@ def render(projects: list[dict]) -> str:
     hostile = sorted((p for p in projects if "hostile-maintainers" in p["tags"]), key=key)
     out.append("## Hostile maintainers\n")
     out.append(
-        "These entries document a pattern of maintainer conduct that harms contributors or disrupts "
-        f"participation. Each flag needs at least {REPORTERS_MIN['hostile-maintainers']} separate incidents "
+        "These entries document a pattern of qualifying maintainer conduct. "
+        f"Each flag needs at least {REPORTERS_MIN['hostile-maintainers']} separate incidents "
         f"reported by different people and evidence weighing at least {WEIGHTS['hostile-maintainers'][1]:g}. "
         "Qualifying public records are marked ⚖️. See the [evidence rules](CONTRIBUTING.md#what-hostile-maintainers-means).\n"
     )
