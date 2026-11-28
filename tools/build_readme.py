@@ -62,15 +62,18 @@ WEIGHTS = {
 DEFAULT_WEIGHT = ({"project": 1}, 1)
 ENTRY_KEYS = {"name", "url", "repo", "category", "tags", "evidence", "funder", "note", "alternatives", "removal_request"}
 EVIDENCE_KEYS = {"tag", "url", "note", "checked"}
-EVIDENCE_OPTIONAL = {"source", "archive", "reporter", "proof"}
-# Tags that need independent corroboration: every item names a reporter (the forge handle of the
-# person affected or who witnessed it), and the tag needs this many different reporters.
+EVIDENCE_OPTIONAL = {"source", "archive", "reporter", "proof", "court_judgment_vote"}
+# Tags whose ordinary evidence needs independent corroboration from different reporters.
 REPORTERS_MIN = {"hostile-maintainers": 2}
 # Tags whose evidence must carry an `archive:` snapshot URL (pages likely to change or vanish).
 ARCHIVE_REQUIRED = {"political-statement", "hostile-maintainers"}
 ARCHIVE_RE = re.compile(r"^https://(web\.archive\.org/web/\d{8,14}/|archive\.(?:ph|today|is)/)\S+$")
 URL_RE = re.compile(r"^https?://\S+$")
 REMOVAL_REQUEST_RE = re.compile(r"https://github\.com/JustBeanie/chill-foss/issues/[1-9][0-9]*", re.IGNORECASE)
+COURT_JUDGMENT_VOTE_RE = re.compile(
+    r"https://github\.com/JustBeanie/chill-foss/(?:issues|pull)/[1-9][0-9]*(?:#[A-Za-z0-9_-]+)?",
+    re.IGNORECASE,
+)
 
 
 EMPTY = "_Nothing here. Mellow is pleased._"
@@ -229,6 +232,7 @@ def validate(data) -> tuple[list[dict], list[str]]:
             errors.append(f"{where}: `evidence` must be a list")
             evidence = []
         covered = set()
+        has_standalone_judgment = False
         for j, e in enumerate(evidence):
             ew = f"{where} evidence[{j}]"
             if not isinstance(e, dict):
@@ -238,11 +242,18 @@ def validate(data) -> tuple[list[dict], list[str]]:
                 errors.append(f"{ew}: unknown key `{key}`")
             if e.get("archive") and not ARCHIVE_RE.match(str(e["archive"])):
                 errors.append(f"{ew}: `archive` must be a web.archive.org/web/<timestamp>/ or archive.ph URL")
-            if e.get("tag") in REPORTERS_MIN and not str(e.get("reporter") or "").strip():
+            src = e.get("source", "project")
+            if "court_judgment_vote" in e:
+                if e.get("tag") != "hostile-maintainers" or src != "public-record":
+                    errors.append(f"{ew}: `court_judgment_vote` is only for `hostile-maintainers` public-record evidence")
+                elif not COURT_JUDGMENT_VOTE_RE.fullmatch(str(e["court_judgment_vote"])):
+                    errors.append(f"{ew}: `court_judgment_vote` must link to a chill-foss GitHub issue or pull request")
+                else:
+                    has_standalone_judgment = True
+            elif e.get("tag") in REPORTERS_MIN and not str(e.get("reporter") or "").strip():
                 errors.append(f"{ew}: `{e['tag']}` evidence needs a `reporter` (forge handle of who was affected or saw it)")
             if e.get("tag") in ARCHIVE_REQUIRED and not e.get("archive"):
                 errors.append(f"{ew}: `{e['tag']}` evidence needs an `archive` snapshot URL")
-            src = e.get("source", "project")
             if src not in SOURCES:
                 errors.append(f"{ew}: `source` must be one of {', '.join(SOURCES)}")
             elif e.get("tag") in TAGS and src not in WEIGHTS.get(e["tag"], DEFAULT_WEIGHT)[0]:
@@ -265,7 +276,7 @@ def validate(data) -> tuple[list[dict], list[str]]:
             if t in TAGS and t not in covered:
                 errors.append(f"{where}: tag `{t}` has no evidence")
         for t in tags:
-            if t not in TAGS:
+            if t not in TAGS or (t == "hostile-maintainers" and has_standalone_judgment):
                 continue
             weights, need = WEIGHTS.get(t, DEFAULT_WEIGHT)
             best: dict[str, float] = {}
@@ -339,6 +350,8 @@ def evidence_links(p: dict, tags: set[str]) -> str:
             link += f"<sup>[🗄]({e['archive']} \"Archived copy\")</sup>"
         if e.get("proof"):
             link += f"<sup>[📸]({e['proof']} \"Saved excerpt and screenshots\")</sup>"
+        if e.get("court_judgment_vote"):
+            link += f"<sup>[Vote tally]({e['court_judgment_vote']})</sup>"
         links.append(link)
     return " ".join(links)
 
@@ -505,8 +518,9 @@ def render(projects: list[dict]) -> str:
     hostile = sorted((p for p in projects if "hostile-maintainers" in p["tags"]), key=key)
     out.append("## Hostile maintainers\n")
     out.append(
-        "These entries document a pattern of qualifying maintainer conduct. "
-        f"Each flag needs at least {REPORTERS_MIN['hostile-maintainers']} separate incidents "
+        "These entries document qualifying maintainer conduct. A final public court judgment can qualify "
+        "on its own after a maintainer vote. The ordinary evidence route needs "
+        f"at least {REPORTERS_MIN['hostile-maintainers']} separate incidents "
         f"reported by different people and evidence weighing at least {WEIGHTS['hostile-maintainers'][1]:g}. "
         "Qualifying public records are marked ⚖️. See the [evidence rules](CONTRIBUTING.md#what-hostile-maintainers-means).\n"
     )
@@ -517,7 +531,7 @@ def render(projects: list[dict]) -> str:
             n_rep = len({str(e.get("reporter")).strip().lstrip("@").casefold() for e in p["evidence"]
                          if e["tag"] == "hostile-maintainers" and e.get("reporter")})
             out.append(
-                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} | {n_rep} "
+                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} | {n_rep or '—'} "
                 f"| {evidence_links(p, {'hostile-maintainers'})} | {alt_cell(p, by_name)} |"
             )
     else:

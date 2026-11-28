@@ -24,7 +24,9 @@ Some people would rather their tools stay about the tools. The flag records that
 
 ## What counts as hostile maintainers?
 
-A documented pattern of maintainer conduct that harms contributors or disrupts participation. Examples include hostility, spam, breaking written project rules, and taking arbitrary action against good-faith contributions. A qualifying public finding of off-project illegal conduct can count when the conduct could reasonably affect trust, safety, or someone's decision to use or participate in the project. The flag requires at least two separate incidents reported by two different people. A public maintainer name or handle may be used when needed to verify the evidence. [Evidence and review rules](CONTRIBUTING.md#what-hostile-maintainers-means)
+A documented pattern of maintainer conduct that harms contributors or disrupts participation. Examples include hostility, spam, breaking written project rules, and taking arbitrary action against good-faith contributions. A qualifying public finding of off-project illegal conduct can count when the conduct could reasonably affect trust, safety, or someone's decision to use or participate in the project. Ordinarily, the flag needs two separate incidents reported by two different people. A public maintainer name or handle may be used when needed to verify the evidence. [Evidence and review rules](CONTRIBUTING.md#what-hostile-maintainers-means)
+
+A serious final public court judgment can support the flag on its own after an anonymous vote by chill-foss maintainers. The approving tally is public. [Court judgment exception](CONTRIBUTING.md#when-one-court-judgment-is-enough)
 
 Routine moderation can catch good-faith contributors by mistake. Review the context and require strong primary evidence of a repeated pattern before flagging arbitrary moderation.
 
