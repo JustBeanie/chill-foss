@@ -264,7 +264,6 @@ projects:
     url: https://www.gentoo.org
     category: Operating systems
     tags: [bans-ai]
-    alternatives: [Omarchy]
     evidence:
       - tag: bans-ai
         url: https://wiki.gentoo.org/wiki/Project:Council/AI_policy
