@@ -6,6 +6,8 @@ Thanks for helping. This list is useful only if every line of it holds up, so th
 
 Use whatever tools you like to research, draft, or write your pull request. You don't need to disclose it. You are still responsible for what you submit: check every link yourself and make sure every claim says what the source says.
 
+Keep it chill for the reviewer: one project per PR, no bulk dumps of dozens of entries, and no changes you can't explain. Oversized or unexplained PRs may be closed without a full review.
+
 ## Where to contribute
 
 The canonical repository is on Forgejo at `git.beanie.zip/JustBeanie/chill-foss`. The GitHub copy is a read-only mirror, so issues and pull requests go to Forgejo.
@@ -35,13 +37,14 @@ Every tag on an entry needs at least one evidence link, and every link must be a
 | `bans-ai` | The written policy itself: the policy file, a governance or council decision, or an official mailing-list announcement |
 | `state-funded` | The project's own sponsor or funding page, or the funder's published grant listing that names the project |
 | `political-statement` | The page on the project's own site or repo where the statement appears (README, homepage banner, release notes) |
+| `hostile-maintainers` | **Two or more** links to the project's own issue tracker, PR reviews, mailing list, forum, or official posts. See [below](#what-hostile-maintainers-means) |
 
 Not acceptable as evidence:
 
 - Social-media posts, screenshots, or chat logs
 - "The code looks AI-generated" or any other inference
 - News articles, unless they link to and accurately quote a primary source (link the primary source instead)
-- Anything about an individual contributor rather than the project
+- Anything about an individual's life outside the project (for `hostile-maintainers`, only conduct in the project's own spaces counts)
 
 Each evidence item has a `checked:` date. Set it to the day you opened the link and confirmed it.
 
@@ -62,6 +65,20 @@ Use the flag when the project's **own** website, README, repo banner, or release
 - Funding or sponsorship policies (these may belong under `state-funded` instead)
 
 The statement has to be there now. When it comes down, the flag comes off.
+
+## What `hostile-maintainers` means
+
+Use the flag when a project's maintainers, acting for the project, show a **pattern** of hostility toward contributors: insults, public shaming or "denouncing" of contributors, or abusive replies to good-faith issues and PRs. A curt "no", a rejected PR, a closed issue, or a strict policy is not hostility.
+
+This flag has a higher bar than the others:
+
+- **At least two separate primary links** (the validator enforces this), showing a pattern rather than one bad day.
+- Links must point to the **project's own spaces**: its issue tracker, PR reviews, mailing list, forum, or an official post or policy. Personal social-media accounts never count.
+- Notes describe what happened, not who did it. **Don't name individuals** in the entry.
+- Use archived links (for example web.archive.org) when the original might be edited or deleted. Include the original URL in the note.
+- The flag comes off when the project's spaces show the behavior has stopped, for example after a change of maintainers or a new conduct policy that's actually enforced.
+
+PRs adding this flag get extra review and may be held until a second person has checked the proof.
 
 ## Alternatives
 

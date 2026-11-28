@@ -20,6 +20,10 @@ Who funds a project can influence what the project prioritizes, and that informa
 
 Some people would rather their tools stay about the tools. The flag records that a project uses its own site or repo for a political message, whatever the cause, and links to where it appears. It covers every side the same way. It does not rate the message.
 
+## What counts as hostile maintainers?
+
+A documented pattern of maintainers, acting for the project, treating contributors badly in the project's own spaces: insults, public shaming, abusive replies to good-faith work. A rejection or a strict policy doesn't count. It needs at least two separate primary links, it never uses personal social media, and entries don't name individuals. The bar is high on purpose, because this flag is about people's behavior, and getting it wrong would be unfair to them and bad for the list. Details are in [CONTRIBUTING](CONTRIBUTING.md#what-hostile-maintainers-means).
+
 ## What are "chill projects" and "high cortisol"?
 
 Chill projects welcome AI and have no flags on record. High cortisol is the opposite end: two or more flags. Both are computed from the data, so they can't drift out of sync with the evidence.

@@ -20,7 +20,14 @@ A low-cortisol project removes friction wherever it can. It sets a few calm rule
 
 Review a contribution on whether it's correct, tested, readable, and wanted. How someone wrote it (editor, language server, autocomplete, AI assistant) is their business. The contributor is responsible for every line, however it was produced.
 
-**In practice:** AI-assisted contributions are welcome. Disclosure is optional. Low-effort spam gets closed for being low effort, not for the tool behind it.
+Welcoming AI doesn't mean anything goes. AI makes it cheap to produce a huge diff, and a huge diff nobody can review is pure stress. Chill projects set limits on the **contribution**, not the tool.
+
+**In practice:**
+- AI-assisted contributions are welcome. Disclosure is optional.
+- **Keep it reviewable.** One focused change per PR. If it's large, split it or open an issue first to agree on the plan. Maintainers may close drive-by mega-PRs without a full review.
+- **It has to make sense.** The contributor can explain every change and why it's needed. No invented APIs, no unrelated churn, no reformatting files you didn't need to touch, no tests weakened to make them pass.
+- **No unreviewed bot traffic.** Automated PRs, issues, and comments need a human who has read them and stands behind them.
+- Low-effort spam gets closed for being low effort, not for the tool behind it.
 
 ### 2. Keep the repo about the software
 
@@ -46,6 +53,8 @@ Silence is the most stressful response a contributor can get. Even "not now" is 
 
 **In practice:** label new issues and PRs within a week, even if it's only `needs triage` or `help wanted`. Close what you won't do, with a one-line reason. Mark stale work stale instead of letting it sit forever.
 
+**Let AI do the tidying.** AI is good at keeping things organized: triaging and labelling issues, spotting duplicates, summarizing long threads, drafting changelogs and release notes, keeping docs in step with the code. A human still makes the decisions, but nobody should spend an evening hand-sorting a backlog.
+
 ### 6. Make the first contribution easy
 
 **In practice:** a `CONTRIBUTING.md` that gets someone from clone to passing tests in five minutes. Issues labelled `good first issue` and `help wanted`. CI that tells contributors what's wrong in plain words. An `AGENTS.md` or `llms.txt` so contributors' tools understand the project too.
@@ -66,10 +75,11 @@ Unwritten rules cause the most stress, because nobody knows which ones apply unt
 
 ## Self-check
 
-Score one point for each line that's true. **8 or more is low cortisol.**
+Score one point for each line that's true. **9 or more is low cortisol.**
 
 - [ ] The contribution policy accepts AI-assisted work, with disclosure optional or lightly encouraged
 - [ ] Contributions are reviewed on quality, with no tool-based gatekeeping
+- [ ] The policy sets limits on the contribution itself: focused, reviewable PRs that the author can explain
 - [ ] The project's site, README, and release notes carry no political or cause messaging
 - [ ] The project has never shipped protestware
 - [ ] Funding sources are listed in one public place
@@ -95,6 +105,17 @@ help write your contribution. Disclosure is optional. You are responsible
 for everything you submit: make sure you understand it, that it's tested,
 and that you have the right to contribute it. Contributions are reviewed on
 quality, not on how they were produced.
+
+A few limits keep reviews sane:
+
+- One focused change per pull request. For anything large, open an issue
+  first so we can agree on the approach, then send it in reviewable pieces.
+- Be ready to explain every change and why it's needed.
+- Don't touch unrelated code, reformat files you didn't change, or weaken
+  tests to make them pass.
+- Automated PRs, issues, and comments need a human who has read them.
+
+Oversized or unexplained changes may be closed without a full review.
 ```
 
 ### `README.md` — project scope

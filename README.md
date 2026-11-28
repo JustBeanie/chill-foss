@@ -10,6 +10,7 @@ Some projects have decided differently. That's fine, it's their project. I just 
 
 - 🚫 **Bans AI contributions:** a written policy rejects all AI-assisted work. Good to know before you spend a weekend on a patch.
 - 🏛️ **State funded:** a government or state-backed body pays the bills. Public record, and worth knowing who's paying.
+- 😤 **Hostile maintainers:** a documented pattern of flaming contributors in the project's own spaces. Needs at least two separate proofs, never personal social media.
 - 📢 **Politics in the repo:** a political message on the project's own site or README that has nothing to do with the software. Any cause, any side. I'm here for the code.
 
 Two or more flags earn the **high cortisol** badge. Zero flags and a welcoming attitude earn a spot in **Chill projects**, which is where to start.
@@ -29,6 +30,7 @@ Every entry links to a primary source: a policy file, a docs page, release notes
 | <img src="badges/bans-ai.svg" alt="Bans AI contributions" height="20"> | A written policy rejects AI-assisted contributions outright |
 | <img src="badges/state-funded.svg" alt="State funded" height="20"> | Receives grants from a government or state-backed body |
 | <img src="badges/political-statement.svg" alt="Political statement" height="20"> | The project's own site, README, or release notes carry a political message unrelated to the software |
+| <img src="badges/hostile-maintainers.svg" alt="Hostile maintainers" height="20"> | A documented pattern of hostility toward contributors in the project's own spaces, with at least 2 separate primary links |
 | <img src="badges/high-cortisol.svg" alt="High cortisol" height="20"> | Two or more of the flags above. Computed, never set by hand |
 
 Evidence links are numbered; hover one to see what it shows.
@@ -42,8 +44,11 @@ Low cortisol, high vibes. These projects welcome AI and have **no flags on recor
 | Project | Category | Tags |
 |---|---|---|
 | [Aider](https://aider.chat) ([source](https://github.com/Aider-AI/aider)) | Developer tools | <img src="badges/ai-features.svg" alt="AI features" height="20"> <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> |
+| [AmbleGPT](https://github.com/mhaowork/amblegpt) ([source](https://github.com/mhaowork/amblegpt)) | Security cameras | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 | [Bun](https://bun.sh) ([source](https://github.com/oven-sh/bun)) | Web frameworks and runtimes | <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
+| [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ([source](https://github.com/homeassistant-ai/ha-mcp)) | Home automation | <img src="badges/ai-features.svg" alt="AI features" height="20"> <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
 | [Home Assistant](https://www.home-assistant.io) ([source](https://github.com/home-assistant/core)) | Home automation | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
+| [Home Assistant OIDC Auth](https://github.com/christiaangoossens/hass-oidc-auth) ([source](https://github.com/christiaangoossens/hass-oidc-auth)) | Home automation | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
 | [Immich](https://immich.app) ([source](https://github.com/immich-app/immich)) | Photos and media | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 | [Jan](https://jan.ai) ([source](https://github.com/janhq/jan)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 | [Linux kernel](https://www.kernel.org) ([source](https://git.kernel.org)) | Operating systems | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> |
@@ -54,7 +59,11 @@ Low cortisol, high vibes. These projects welcome AI and have **no flags on recor
 | [Nextcloud](https://nextcloud.com) ([source](https://github.com/nextcloud/server)) | Productivity and file sync | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 | [Ollama](https://ollama.com) ([source](https://github.com/ollama/ollama)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 | [Open WebUI](https://openwebui.com) ([source](https://github.com/open-webui/open-webui)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
+| [openpilot](https://comma.ai/openpilot) ([source](https://github.com/commaai/openpilot)) | Automotive | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
+| [Spook](https://spook.boo) ([source](https://github.com/frenck/spook)) | Home automation | <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
 | [Svelte](https://svelte.dev) ([source](https://github.com/sveltejs/svelte)) | Web frameworks and runtimes | <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
+| [textgen (oobabooga)](https://github.com/oobabooga/textgen) ([source](https://github.com/oobabooga/textgen)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
+| [ToneWatch](https://github.com/JustBeanie/tonewatch) ([source](https://github.com/JustBeanie/tonewatch)) | Radio | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
 | [Zed](https://zed.dev) ([source](https://github.com/zed-industries/zed)) | Editors | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 
 ## High cortisol
@@ -64,6 +73,12 @@ Projects with 2 or more different stress flags. Approach with a cup of chamomile
 _Nothing listed yet._
 
 ## Welcomes AI
+
+### Automotive
+
+| Project | Tags | Evidence | Flags |
+|---|---|---|---|
+| [openpilot](https://comma.ai/openpilot) ([source](https://github.com/commaai/openpilot)) | <img src="badges/ai-features.svg" alt="AI features" height="20"> | [1](https://github.com/commaai/openpilot "Driver-assistance system for 300+ cars, driven by models trained on fleet driving data") |  |
 
 ### Developer tools
 
@@ -81,7 +96,10 @@ _Nothing listed yet._
 
 | Project | Tags | Evidence | Flags |
 |---|---|---|---|
+| [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ([source](https://github.com/homeassistant-ai/ha-mcp)) | <img src="badges/ai-features.svg" alt="AI features" height="20"> <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> | [1](https://github.com/homeassistant-ai/ha-mcp "MCP server for managing Home Assistant with AI assistants") [2](https://github.com/homeassistant-ai/ha-mcp/blob/master/.coderabbit.yaml "CodeRabbit AI code review configured for the repository") [3](https://github.com/homeassistant-ai/ha-mcp/blob/master/AGENTS.md "Ships AGENTS.md and CLAUDE.md for AI agents") |  |
 | [Home Assistant](https://www.home-assistant.io) ([source](https://github.com/home-assistant/core)) | <img src="badges/ai-features.svg" alt="AI features" height="20"> | [1](https://www.home-assistant.io/integrations/openai_conversation/ "LLM conversation agents and AI tasks for voice and automations") |  |
+| [Home Assistant OIDC Auth](https://github.com/christiaangoossens/hass-oidc-auth) ([source](https://github.com/christiaangoossens/hass-oidc-auth)) | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> | [1](https://github.com/christiaangoossens/hass-oidc-auth/blob/main/CONTRIBUTING.md "AI use: reviewed, understood AI-assisted work welcome; fully vibe-coded or bot-only contributions declined") [2](https://github.com/christiaangoossens/hass-oidc-auth/blob/main/AGENTS.md "Ships AGENTS.md for AI agents") |  |
+| [Spook](https://spook.boo) ([source](https://github.com/frenck/spook)) | <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> | [1](https://github.com/frenck/spook/blob/main/AGENTS.md "Ships AGENTS.md and CLAUDE.md describing the codebase, commands, and conventions for AI agents") |  |
 
 ### Local AI
 
@@ -93,6 +111,7 @@ _Nothing listed yet._
 | [LocalAI](https://localai.io) ([source](https://github.com/mudler/LocalAI)) | <img src="badges/ai-features.svg" alt="AI features" height="20"> | [1](https://localai.io "Self-hosted AI on your own hardware with OpenAI-compatible APIs") |  |
 | [Ollama](https://ollama.com) ([source](https://github.com/ollama/ollama)) | <img src="badges/ai-features.svg" alt="AI features" height="20"> | [1](https://github.com/ollama/ollama "README: run open models locally or in the cloud, with a REST API") |  |
 | [Open WebUI](https://openwebui.com) ([source](https://github.com/open-webui/open-webui)) | <img src="badges/ai-features.svg" alt="AI features" height="20"> | [1](https://github.com/open-webui/open-webui "README: self-hosted AI interface for Ollama and OpenAI-compatible APIs") |  |
+| [textgen (oobabooga)](https://github.com/oobabooga/textgen) ([source](https://github.com/oobabooga/textgen)) | <img src="badges/ai-features.svg" alt="AI features" height="20"> | [1](https://github.com/oobabooga/textgen "Open-source desktop app for local LLMs with an OpenAI/Anthropic-compatible API") |  |
 
 ### Networking
 
@@ -123,6 +142,18 @@ _Nothing listed yet._
 | Project | Tags | Evidence | Flags |
 |---|---|---|---|
 | [CPython](https://www.python.org) ([source](https://github.com/python/cpython)) | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> | [1](https://devguide.python.org/getting-started/ai-tools/index.html "Devguide: AI tools permitted; disclosure appreciated but not required") | <img src="badges/state-funded.svg" alt="State funded" height="20"> |
+
+### Radio
+
+| Project | Tags | Evidence | Flags |
+|---|---|---|---|
+| [ToneWatch](https://github.com/JustBeanie/tonewatch) ([source](https://github.com/JustBeanie/tonewatch)) | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> | [1](https://github.com/JustBeanie/tonewatch/blob/main/AGENTS.md "Built with autonomous coding agents working task by task from PLAN.md, in small reviewable PRs") [2](https://github.com/JustBeanie/tonewatch/blob/main/AGENTS.md "Ships AGENTS.md with the resume protocol and PR rules for agents") |  |
+
+### Security cameras
+
+| Project | Tags | Evidence | Flags |
+|---|---|---|---|
+| [AmbleGPT](https://github.com/mhaowork/amblegpt) ([source](https://github.com/mhaowork/amblegpt)) | <img src="badges/ai-features.svg" alt="AI features" height="20"> | [1](https://github.com/mhaowork/amblegpt "Analyzes video surveillance footage with GPT") |  |
 
 ### Web frameworks and runtimes
 
@@ -161,6 +192,12 @@ Who pays for a project is public record and worth knowing. This section records 
 | [Rust](https://www.rust-lang.org) ([source](https://github.com/rust-lang/rust)) | Programming languages | Sovereign Tech Agency (Germany), via the Rust Foundation | [1](https://www.sovereign.tech/tech/rust-foundation "Sovereign Tech Agency investment in the Rust Foundation, EUR 826,957, 2025-2027") |  | Help wanted |
 | [systemd](https://systemd.io/) ([source](https://github.com/systemd/systemd)) | Operating systems | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/systemd-2025 "Sovereign Tech Agency investment, EUR 399,840, 2025-2026") |  | Help wanted |
 | [Tor Project](https://www.torproject.org) ([source](https://gitlab.torproject.org)) | Privacy | US Department of State (DRL); Open Technology Fund (US) | [1](https://www.torproject.org/about/sponsors/ "Tor's own sponsors page lists the US State Department (DRL) and the Open Technology Fund") |  | Help wanted |
+
+## Hostile maintainers
+
+Nothing spikes cortisol like getting flamed for a good-faith PR. These projects have a documented pattern of hostility toward contributors in their own spaces, backed by at least 2 separate primary links. Personal social media never counts. See the [FAQ](FAQ.md#what-counts-as-hostile-maintainers).
+
+_Nothing listed yet._
 
 ## Politics in the repo
 

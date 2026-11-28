@@ -13,6 +13,7 @@ BADGES = {
     "state-funded": ("funding", "state", "#e65100"),
     "political-statement": ("politics", "in repo", "#4e342e"),
     "high-cortisol": ("cortisol", "high", "#000000"),
+    "hostile-maintainers": ("maintainers", "hostile", "#880e4f"),
 }
 LEFT = "#555"
 

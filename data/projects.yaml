@@ -362,3 +362,89 @@ projects:
         url: https://nlnet.nl/project/GoToSocial-1.0
         note: "NGI0 Commons Fund grant from 2025-10, with additional funding from the Swiss SERI"
         checked: 2026-11-27
+  - name: Spook
+    url: https://spook.boo
+    repo: https://github.com/frenck/spook
+    category: Home automation
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/frenck/spook/blob/main/AGENTS.md
+        note: "Ships AGENTS.md and CLAUDE.md describing the codebase, commands, and conventions for AI agents"
+        checked: 2026-11-28
+  - name: ha-mcp
+    url: https://github.com/homeassistant-ai/ha-mcp
+    repo: https://github.com/homeassistant-ai/ha-mcp
+    category: Home automation
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/homeassistant-ai/ha-mcp
+        note: "MCP server for managing Home Assistant with AI assistants"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/homeassistant-ai/ha-mcp/blob/master/.coderabbit.yaml
+        note: "CodeRabbit AI code review configured for the repository"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/homeassistant-ai/ha-mcp/blob/master/AGENTS.md
+        note: "Ships AGENTS.md and CLAUDE.md for AI agents"
+        checked: 2026-11-28
+  - name: Home Assistant OIDC Auth
+    url: https://github.com/christiaangoossens/hass-oidc-auth
+    repo: https://github.com/christiaangoossens/hass-oidc-auth
+    category: Home automation
+    tags: [ai-policy-permissive, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/christiaangoossens/hass-oidc-auth/blob/main/CONTRIBUTING.md
+        note: "AI use: reviewed, understood AI-assisted work welcome; fully vibe-coded or bot-only contributions declined"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/christiaangoossens/hass-oidc-auth/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-11-28
+  - name: ToneWatch
+    url: https://github.com/JustBeanie/tonewatch
+    repo: https://github.com/JustBeanie/tonewatch
+    category: Radio
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/JustBeanie/tonewatch/blob/main/AGENTS.md
+        note: "Built with autonomous coding agents working task by task from PLAN.md, in small reviewable PRs"
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/JustBeanie/tonewatch/blob/main/AGENTS.md
+        note: "Ships AGENTS.md with the resume protocol and PR rules for agents"
+        checked: 2026-11-28
+  - name: openpilot
+    url: https://comma.ai/openpilot
+    repo: https://github.com/commaai/openpilot
+    category: Automotive
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/commaai/openpilot
+        note: "Driver-assistance system for 300+ cars, driven by models trained on fleet driving data"
+        checked: 2026-11-28
+  - name: textgen (oobabooga)
+    url: https://github.com/oobabooga/textgen
+    repo: https://github.com/oobabooga/textgen
+    category: Local AI
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/oobabooga/textgen
+        note: "Open-source desktop app for local LLMs with an OpenAI/Anthropic-compatible API"
+        checked: 2026-11-28
+  - name: AmbleGPT
+    url: https://github.com/mhaowork/amblegpt
+    repo: https://github.com/mhaowork/amblegpt
+    category: Security cameras
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/mhaowork/amblegpt
+        note: "Analyzes video surveillance footage with GPT"
+        checked: 2026-11-28

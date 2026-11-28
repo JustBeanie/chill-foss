@@ -30,7 +30,10 @@ FLAGS = {
     "bans-ai": "Bans AI contributions",
     "state-funded": "State funded",
     "political-statement": "Political statement",
+    "hostile-maintainers": "Hostile maintainers",
 }
+# Tags that need stronger proof: at least this many evidence items with distinct URLs.
+PROOF_MIN = {"hostile-maintainers": 2}
 TAGS = {**POSITIVE, **FLAGS}
 ENTRY_KEYS = {"name", "url", "repo", "category", "tags", "evidence", "funder", "note", "alternatives"}
 EVIDENCE_KEYS = {"tag", "url", "note", "checked"}
@@ -138,6 +141,11 @@ def validate(data) -> tuple[list[dict], list[str]]:
         for t in tags:
             if t in TAGS and t not in covered:
                 errors.append(f"{where}: tag `{t}` has no evidence")
+        for t, need in PROOF_MIN.items():
+            if t in tags:
+                urls = {e.get("url") for e in evidence if isinstance(e, dict) and e.get("tag") == t}
+                if len(urls) < need:
+                    errors.append(f"{where}: `{t}` needs at least {need} evidence links with different URLs")
     return projects, errors
 
 
@@ -254,6 +262,26 @@ def render(projects: list[dict]) -> str:
                 f"| {name_cell(p)} | {cell(p['category'])} | {cell(p['funder'])} "
                 f"| {evidence_links(p, {'state-funded'})} | {cell(p.get('note', ''))} "
                 f"| {alt_cell(p, by_name)} |"
+            )
+    else:
+        out.append("_Nothing listed yet._")
+    out.append("")
+
+    hostile = sorted((p for p in projects if "hostile-maintainers" in p["tags"]), key=key)
+    out.append("## Hostile maintainers\n")
+    out.append(
+        "Nothing spikes cortisol like getting flamed for a good-faith PR. These projects have a "
+        f"documented pattern of hostility toward contributors in their own spaces, backed by at "
+        f"least {PROOF_MIN['hostile-maintainers']} separate primary links. Personal social media "
+        "never counts. See the [FAQ](FAQ.md#what-counts-as-hostile-maintainers).\n"
+    )
+    if hostile:
+        out.append("| Project | Category | Proof | Alternatives |")
+        out.append("|---|---|---|---|")
+        for p in hostile:
+            out.append(
+                f"| {name_cell(p)} | {cell(p['category'])} "
+                f"| {evidence_links(p, {'hostile-maintainers'})} | {alt_cell(p, by_name)} |"
             )
     else:
         out.append("_Nothing listed yet._")
