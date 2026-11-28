@@ -15,7 +15,7 @@ Every rule here is for keeping cortisol low: for the people reading the list, fo
 | **Community spaces count for less than the repo** | A project's README is a deliberate statement. Its forum is a crowd. What a project allows there still says something, so it counts, but for less. |
 | **Personal social media counts for half** (hostile maintainers only) | Personal posts can corroborate a documented pattern of conduct. |
 | **2+ incidents from 2+ different people** for hostile maintainers | One bad day or one grudge isn't a pattern. Requiring independent reporters keeps this flag from becoming a weapon. |
-| **Discretion isn't vagueness** | Projects need "we may close anything" to fight spam. We only flag discretion when it's used arbitrarily against real people, and that takes proof. |
+| **Moderation discretion needs context** | Good-faith contributions can get caught in spam cleanup. A flag for arbitrary moderation requires strong primary evidence of a repeated pattern. |
 | **Vague rules get flagged, strict ones don't** | A clear ban is something you can plan around. A rule you can't see coming ("other indications of AI") is the most stressful kind. |
 | **Funding labels are information, not judgment** | Open donations, limits on who can donate, or nothing found: it's useful to know who can pay for a project and who can't. Only state funding counts as a flag. |
 | **State funding can shape priorities** | Public grants usually fund specific work. The catalog names each funder and links to the funding record. |
@@ -136,7 +136,7 @@ Use the flag when a project's written AI policy lets it reject a contribution on
 - Catch-alls such as "or other indications of AI-generated output"
 - Rejecting work that is merely "suspected" of AI use, with no stated test
 
-Plain maintainer discretion ("we may close anything at our discretion") is **not** vague on its own. Projects need it to fight spam. If discretion gets used arbitrarily against real contributors, that's a matter for [`hostile-maintainers`](#what-hostile-maintainers-means), with proof.
+Projects use discretion to handle spam and routine moderation. To assess vagueness, look at the written AI-specific rejection criteria. Reports of arbitrary moderation follow the [`hostile-maintainers` evidence rules](#what-hostile-maintainers-means).
 
 A strict policy is fine when its criteria are concrete. "No unnecessary code", "no APIs that don't exist", "no leftover prompt comments" and even an outright ban are all clear rules. A project can carry both `bans-ai` and `vague-ai-policy` when its ban is enforced on suspicion.
 
@@ -186,15 +186,25 @@ Use the flag when documented maintainer conduct shows a **pattern** that harms c
 
 A curt "no", a rejected PR with a reason, a strict policy, or discretion used against spam is not hostility. That's why one incident is never enough.
 
+Good-faith contributions can get caught in spam cleanup. Check the written rules, the surrounding discussion, and any explanation or correction the project provided. Require strong primary evidence of repeated arbitrary treatment before applying the flag.
+
 This flag has a higher bar than the others:
 
 - **At least 2 separate incidents, reported by at least 2 different people.** Each evidence item names a `reporter:`, the forge handle of the person affected or the witness who submitted it. The validator counts distinct reporters, and the README shows only the count, never the handles. One person's grievance, however real, isn't a pattern.
 - Proof must also weigh **at least 2** (the validator enforces this). Sources from the project's own spaces and qualifying official public records count 1 each. A maintainer's personal social media counts ½ and can corroborate the pattern.
 - Every proof needs an `archive:` snapshot.
 - Focus notes on what happened and its connection to the project. Use a maintainer's public name or project handle only when needed to verify the evidence. Keep private information out of entries and linked evidence. Use a redacted public finding or official summary when the underlying record contains private details.
-- Remove the flag when evidence shows the behavior has stopped or its connection to the project has ended, for example when the maintainer steps down or the project begins enforcing a new conduct policy.
 
 PRs adding this flag get extra review and may be held until a second person has checked the proof.
+
+### When the flag expires
+
+Count calendar months from the date of the latest verified incident in the documented pattern. Record incident dates in the evidence notes so reviewers can calculate the expiry. Multiple reports about the same incident count once.
+
+- **Six months** for the initial two verified incidents when no later incident is verified.
+- **Twelve months** when the documented pattern includes three or more verified incidents. A later verified incident restarts the clock from the date it occurred.
+
+Remove the active catalog flag when the window ends. Remove it sooner if evidence shows the pattern has ended or the conduct's connection to the project has ended, for example when the maintainer steps down. Record the reason for removal in the correction or pull request.
 
 ## Alternatives
 

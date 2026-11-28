@@ -26,6 +26,12 @@ Some people would rather their tools stay about the tools. The flag records that
 
 A documented pattern of maintainer conduct that harms contributors or disrupts participation. Examples include hostility, spam, breaking written project rules, and taking arbitrary action against good-faith contributions. Off-project illegal conduct counts when an official public finding establishes it and the conduct has a direct connection to the project. The flag requires at least two separate incidents reported by two different people. A public maintainer name or handle may be used when needed to verify the evidence. [Evidence and review rules](CONTRIBUTING.md#what-hostile-maintainers-means)
 
+Routine moderation can catch good-faith contributors by mistake. Review the context and require strong primary evidence of a repeated pattern before flagging arbitrary moderation.
+
+## How long does a hostile-maintainers flag stay active?
+
+Six months for two verified incidents, or twelve months for three or more in the documented pattern. Count from the latest verified incident. A flag can come off sooner when evidence shows the pattern or its connection to the project has ended. [Flag expiry rules](CONTRIBUTING.md#when-the-flag-expires)
+
 ## What's a vague AI policy?
 
 A written AI rule that can reject your work on grounds it never defines: "other indications" of AI, or merely "suspected" AI use. Plain "at our discretion" wording doesn't count, because projects need discretion to fight spam. When discretion gets used arbitrarily against real people, that falls under hostile maintainers, with proof from several people. You can't follow a rule you can't see. Strict but concrete rules, even outright bans, aren't vague. GNOME's extension guidelines show the difference well: four of their five warning signs are concrete and fair, and the fifth is a catch-all.
