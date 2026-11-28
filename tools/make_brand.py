@@ -29,6 +29,7 @@ TAG_BADGES = {
     "bans-ai": ("AI", "banned", "#C0634A"),
     "vague-ai-policy": ("AI policy", "vague", "#A07A45"),
     "state-funded": ("funding", "state", "#D9A441"),
+    "funding-influenced": ("funding", "influenced", "#B5573B"),
     "political-statement": ("politics", "in repo", "#8E6C8A"),
     "hostile-maintainers": ("maintainers", "hostile", "#8B3A52"),
     "readded": ("listing", "readded", "#A56565"),

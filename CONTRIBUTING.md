@@ -18,6 +18,7 @@ Every rule here is for keeping cortisol low: for the people reading the list, fo
 | **Moderation discretion needs context** | Good-faith contributions can get caught in spam cleanup. A flag for arbitrary moderation requires strong primary evidence of a repeated pattern. |
 | **Vague rules get flagged, strict ones don't** | A clear ban is something you can plan around. A rule you can't see coming ("other indications of AI") is the most stressful kind. |
 | **Funding labels are information, not judgment** | Open donations, limits on who can donate, or nothing found: it's useful to know who can pay for a project and who can't. Only state funding counts as a flag. |
+| **Documented funder influence is a flag** | Funding on its own is context. Proof that a funder changed what a project did is a stress flag, because the people using the software didn't get a say. |
 | **State funding can shape priorities** | Public grants usually fund specific work. The catalog names each funder and links to the funding record. |
 | **Alternatives must be unflagged list entries** | Suggesting a replacement that has its own problems just moves the stress somewhere else. |
 | **Computed sections (Chill, High cortisol)** | Nobody hand-picks the winners and losers. The data decides, so the labels can't drift from the evidence. |
@@ -167,6 +168,24 @@ The catalog records private-sector and individual funding for context. The `fund
 ## What `state-funded` means
 
 Use the flag when a government or a state-backed body (a national agency, a state-funded foundation, an EU program) has funded the project. Name the body in `funder:`. The flag records who pays. Do not add claims about a funder's motives. A `note:` is allowed only to state a concrete, sourced fact, such as a grant condition or a documented funder-driven change, and its source must be among the evidence links.
+
+## What `funding-influenced` means
+
+Use the flag when there's documented proof that someone who funded the project changed what the project did or does. That includes:
+
+- A feature added, removed, or delayed at a funder's request
+- A policy, license, or default changed as a condition of funding
+- A project saying its sponsor or funder sets its priorities or roadmap
+
+These don't count on their own:
+
+- Being funded by anyone, including governments (that's `state-funded` or a funding label)
+- Grant-funded work the project proposed itself
+- Sponsors being thanked, listed, or given a logo spot
+
+Evidence has to show the cause, not just the timing. Acceptable sources are the project's own announcements, changelogs, or meeting minutes, published grant or contract terms, and official public records, which count fully. The project's community spaces count for half. Every item needs an `archive:` snapshot. Quote the part that shows the funder's role in the note.
+
+The flag comes off when the project reverses the change or shows the funder no longer has that say.
 
 ## What `political-statement` means
 

@@ -13,6 +13,7 @@ The catalog tracks these **stress flags**.
 - 🚫 **Bans AI contributions:** a written policy rejects all AI-assisted work. Good to know before you spend a weekend on a patch.
 - 🌫️ **Vague AI rules:** a written AI policy that can reject your work on grounds it never defines, like "other indications of AI" or merely "suspected" use. Plain maintainer discretion is fine, because spam is real. Clear rules are fine, even strict ones. Rules you can't follow are not.
 - 🏛️ **State funded:** a government or state-backed body has funded the project. Public grants serve the funder’s policy goals and can shape which work a project prioritizes.
+- 💸 **Funding influence:** documented proof that a funder changed what the project did. Taking money is one thing. Letting it steer the project isn't chill.
 - 😤 **Hostile maintainers:** a documented pattern of conduct that harms contributors or disrupts participation, including hostility, spam, or breaking project rules. A serious final public court judgment can also qualify on its own after a maintainer vote. Off-project conduct can count when it could reasonably affect someone's decision to trust, use, or participate in the project. [Evidence rules](CONTRIBUTING.md#what-hostile-maintainers-means)
 - 📢 **Politics in the repo:** a political message that has nothing to do with the software. On the project's own site or README it counts fully. In its community spaces (forum, official chat, official social accounts) it counts for less and is marked 💬, because what a project allows there says something too. Any cause, any side. I'm here for the code.
 - 🔁 **Readded:** the project returned after an approved removal because current evidence supported a flag. The listing keeps `readded`, and removal is available once.
@@ -43,6 +44,7 @@ Found an inaccurate or outdated entry? See the [corrections policy](CONTRIBUTING
 | <img src="badges/funding-limited.svg" alt="Limits who can fund it" height="20"> | The project restricts who may fund or sponsor it. Informational |
 | <img src="badges/funding-none.svg" alt="No funding found" height="20"> | No funding of any kind found. Computed |
 | <img src="badges/state-funded.svg" alt="State funded" height="20"> | Receives grants from a government or state-backed body |
+| <img src="badges/funding-influenced.svg" alt="Funding influenced" height="20"> | A documented case of a funder changing what the project did |
 | <img src="badges/political-statement.svg" alt="Political statement" height="20"> | The project's own site, README, or release notes carry a political message unrelated to the software |
 | <img src="badges/hostile-maintainers.svg" alt="Hostile maintainers" height="20"> | A documented pattern of qualifying maintainer conduct or an approved standalone court judgment |
 | <img src="badges/readded.svg" alt="Readded" height="20"> | Returned after an approved removal because evidence supported a flag. Counts toward High cortisol |
@@ -188,6 +190,12 @@ The table names the public funders and links to the evidence. See [why state fun
 | [Tor Project](https://www.torproject.org) ([source](https://gitlab.torproject.org)) | Privacy | <img src="badges/state-funded.svg" alt="State funded" height="20"> | US Department of State (DRL); Open Technology Fund (US) | [1](https://www.torproject.org/about/sponsors/ "Tor's own sponsors page lists the US State Department (DRL) and the Open Technology Fund") |  | Help wanted |
 | [Tusky](https://codeberg.org/tusky/Tusky) ([source](https://codeberg.org/tusky/Tusky)) | Social media | <img src="badges/bans-ai.svg" alt="Bans AI contributions" height="20"> <img src="badges/state-funded.svg" alt="State funded" height="20"> <img src="badges/high-cortisol.svg" alt="High cortisol" height="20"> | NLnet / EU Next Generation Internet | [1](https://nlnet.nl/project/Tusky/ "NLnet grant 'Tusky', NGI0 Core Fund (EU NGI program), from 2024-12") |  | [Fedilab](https://fedilab.app) |
 | [uutils coreutils](https://uutils.org) ([source](https://github.com/uutils/coreutils)) | System tools | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> <img src="badges/state-funded.svg" alt="State funded" height="20"> | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/coreutils "Sovereign Tech Agency investment in uutils coreutils, EUR 99,060 (2023)") |  | Help wanted |
+
+## Funding influence
+
+Whoever pays shouldn't steer. These projects have a documented case of a funder changing what the project did: a feature added, dropped or delayed at a funder's request, a policy changed as a funding condition, or a roadmap the project says its sponsor sets. Being funded isn't enough on its own. See the [evidence rules](CONTRIBUTING.md#what-funding-influenced-means).
+
+_Nothing here. Mellow is pleased._
 
 ## Readded projects
 

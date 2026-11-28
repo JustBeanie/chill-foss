@@ -18,6 +18,10 @@ We flag state funding because governments and state-backed bodies fund work that
 
 Private-sector and individual funding arrangements vary widely in their terms and how much influence they give the funder. The catalog treats them as informational. [High-cortisol threshold](#what-are-chill-projects-and-high-cortisol)
 
+## What's the funding-influence flag?
+
+Plenty of good projects take money. The flag is for the cases where the money steered: a documented example of a funder getting a feature added or dropped, a policy changed as a condition, or a sponsor setting the roadmap. It needs proof of cause from the project's own records, published grant terms, or official public records, and an archived copy. Being funded isn't enough on its own.
+
 ## Why flag political statements?
 
 Some people would rather their tools stay about the tools. The flag records that a project uses its own site or repo for a political message, or hosts official ones in its community spaces (which count for half), whatever the cause, and links to an archived copy of where it appears. It covers every side the same way. It does not rate the message.

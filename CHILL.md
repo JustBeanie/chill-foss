@@ -46,7 +46,7 @@ Who pays for development shapes priorities. Say who funds the project, and on wh
 
 **Everything else is your call.** Donations, sponsors, fiscal hosts: taking money from anyone can be chill, and turning some sources down can be chill too, depending on the project and the reasons. There's no single right answer, so chill-foss labels funding as open, limited, or none found for information only.
 
-**In practice:** a `FUNDING.md` or README section that names every sponsor and fiscal host, with any conditions attached. No government or state-backed funding. Funders never get a say over the roadmap, and you say so.
+**In practice:** a `FUNDING.md` or README section that names every sponsor and fiscal host, with any conditions attached. No government or state-backed funding. Funders never get a say over the roadmap, and you say so. If a funder ever does steer the project, that's documented influence, and chill-foss flags it.
 
 ### 4. A short Code of Conduct, enforced the same way for everyone
 

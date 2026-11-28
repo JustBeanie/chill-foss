@@ -34,6 +34,7 @@ FLAGS = {
     "bans-ai": "Bans AI contributions",
     "vague-ai-policy": "Vague AI policy",
     "state-funded": "State funded",
+    "funding-influenced": "Funding influenced",
     "political-statement": "Political statement",
     "hostile-maintainers": "Hostile maintainers",
     READDED: "Readded",
@@ -44,7 +45,7 @@ NEUTRAL = {
     "funding-limited": "Limits who can fund it",
 }
 TAGS = {**POSITIVE, **NEUTRAL, **FLAGS}
-FUNDING_TAGS = {"funding-open", "funding-limited", "state-funded"}
+FUNDING_TAGS = {"funding-open", "funding-limited", "state-funded", "funding-influenced"}
 
 # Evidence sources:
 #   project   - the project's repo, website, docs, release notes, official announcements (default)
@@ -57,6 +58,7 @@ SOURCES = {"project": "", "community": "💬", "social": "📱", "public-record"
 WEIGHTS = {
     "ai-tooling": ({"project": 1, "community": 1}, 1),
     "political-statement": ({"project": 1, "community": 0.5}, 1),
+    "funding-influenced": ({"project": 1, "community": 0.5, "public-record": 1}, 1),
     "hostile-maintainers": ({"project": 1, "community": 1, "social": 0.5, "public-record": 1}, 2),
 }
 DEFAULT_WEIGHT = ({"project": 1}, 1)
@@ -66,7 +68,7 @@ EVIDENCE_OPTIONAL = {"source", "archive", "reporter", "proof", "court_judgment_v
 # Tags whose ordinary evidence needs independent corroboration from different reporters.
 REPORTERS_MIN = {"hostile-maintainers": 2}
 # Tags whose evidence must carry an `archive:` snapshot URL (pages likely to change or vanish).
-ARCHIVE_REQUIRED = {"political-statement", "hostile-maintainers"}
+ARCHIVE_REQUIRED = {"political-statement", "hostile-maintainers", "funding-influenced"}
 ARCHIVE_RE = re.compile(r"^https://(web\.archive\.org/web/\d{8,14}/|archive\.(?:ph|today|is)/)\S+$")
 URL_RE = re.compile(r"^https?://\S+$")
 REMOVAL_REQUEST_RE = re.compile(r"https://github\.com/JustBeanie/chill-foss/issues/[1-9][0-9]*", re.IGNORECASE)
@@ -523,6 +525,26 @@ def render(projects: list[dict]) -> str:
         out.append(EMPTY)
     out.append("")
 
+    influenced = sorted((p for p in projects if "funding-influenced" in p["tags"]), key=key)
+    out.append("## Funding influence\n")
+    out.append(
+        "Whoever pays shouldn't steer. These projects have a documented case of a funder changing "
+        "what the project did: a feature added, dropped or delayed at a funder's request, a policy "
+        "changed as a funding condition, or a roadmap the project says its sponsor sets. Being funded "
+        "isn't enough on its own. See the [evidence rules](CONTRIBUTING.md#what-funding-influenced-means).\n"
+    )
+    if influenced:
+        out.append("| Project | Category | Labels | What happened | Alternatives |")
+        out.append("|---|---|---|---|---|")
+        for p in influenced:
+            out.append(
+                f"| {name_cell(p)} | {cell(p['category'])} | {all_badges(p)} "
+                f"| {evidence_links(p, {'funding-influenced'})} | {alt_cell(p, by_name)} |"
+            )
+    else:
+        out.append(EMPTY)
+    out.append("")
+
     hostile = sorted((p for p in projects if "hostile-maintainers" in p["tags"]), key=key)
     out.append("## Hostile maintainers\n")
     out.append(
@@ -570,7 +592,7 @@ def render(projects: list[dict]) -> str:
 
 # Warnings first (high cortisol leads), then the good stuff.
 SECTION_ORDER = ["High cortisol", "Bans AI contributions", "Vague AI rules", "Hostile maintainers",
-                 "Politics in the repo", "State funded", "Readded projects", "Alternatives", "Chill projects", "Welcomes AI"]
+                 "Politics in the repo", "State funded", "Funding influence", "Readded projects", "Alternatives", "Chill projects", "Welcomes AI"]
 
 
 def order_sections(text: str) -> str:
