@@ -62,12 +62,16 @@ projects:
     url: https://openwebui.com
     repo: https://github.com/open-webui/open-webui
     category: Local AI
-    tags: [ai-features]
+    tags: [ai-features, funding-open]
     evidence:
       - tag: ai-features
         url: https://github.com/open-webui/open-webui
         note: "README: self-hosted AI interface for Ollama and OpenAI-compatible APIs"
         checked: 2026-11-27
+      - tag: funding-open
+        url: https://github.com/open-webui/open-webui/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Jan
     url: https://jan.ai
     repo: https://github.com/janhq/jan
@@ -82,7 +86,7 @@ projects:
     url: https://localai.io
     repo: https://github.com/mudler/LocalAI
     category: Local AI
-    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    tags: [ai-features, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-features
         url: https://localai.io
@@ -95,6 +99,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/mudler/LocalAI/blob/master/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/mudler/LocalAI/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
         checked: 2026-11-28
   - name: llamafile
     url: https://github.com/mozilla-ai/llamafile
@@ -110,12 +118,16 @@ projects:
     url: https://zed.dev
     repo: https://github.com/zed-industries/zed
     category: Editors
-    tags: [ai-features]
+    tags: [ai-features, funding-open]
     evidence:
       - tag: ai-features
         url: https://zed.dev/docs/ai/overview
         note: "Docs: agent panel, inline assistant, edit prediction, local models"
         checked: 2026-11-27
+      - tag: funding-open
+        url: https://github.com/zed-industries/zed/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Aider
     url: https://aider.chat
     repo: https://github.com/Aider-AI/aider
@@ -134,7 +146,7 @@ projects:
     url: https://www.home-assistant.io
     repo: https://github.com/home-assistant/core
     category: Home automation
-    tags: [ai-features, ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-features, ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-features
         url: https://www.home-assistant.io/integrations/openai_conversation/
@@ -152,11 +164,15 @@ projects:
         url: https://github.com/home-assistant/core/blob/dev/AGENTS.md
         note: Ships AGENTS.md plus Claude and Gemini config
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/home-assistant/core/blob/dev/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-11-28
   - name: Immich
     url: https://immich.app
     repo: https://github.com/immich-app/immich
     category: Photos and media
-    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    tags: [ai-features, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-features
         url: https://docs.immich.app/features/searching
@@ -170,11 +186,15 @@ projects:
         url: https://github.com/immich-app/immich/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/immich-app/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-11-28
   - name: Nextcloud
     url: https://nextcloud.com
     repo: https://github.com/nextcloud/server
     category: Productivity and file sync
-    tags: [ai-features, state-funded, ai-tooling, llm-friendly-docs]
+    tags: [ai-features, state-funded, ai-tooling, llm-friendly-docs, funding-open]
     funder: "NLnet / EU Next Generation Internet"
     alternatives: [Seafile]
     evidence:
@@ -194,16 +214,24 @@ projects:
         url: https://github.com/nextcloud/server/blob/master/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/nextcloud/server/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-11-28
   - name: Svelte
     url: https://svelte.dev
     repo: https://github.com/sveltejs/svelte
     category: Web frameworks and runtimes
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://svelte.dev/llms.txt
         note: Official llms.txt with full and condensed docs for LLMs
         checked: 2026-11-27
+      - tag: funding-open
+        url: https://github.com/sveltejs/svelte/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
+        checked: 2026-11-28
   - name: Bun
     url: https://bun.sh
     repo: https://github.com/oven-sh/bun
@@ -238,7 +266,7 @@ projects:
     url: https://curl.se
     repo: https://github.com/curl/curl
     category: Networking
-    tags: [ai-policy-permissive, state-funded]
+    tags: [ai-policy-permissive, state-funded, funding-open]
     funder: Sovereign Tech Agency (Germany)
     evidence:
       - tag: ai-policy-permissive
@@ -249,11 +277,15 @@ projects:
         url: https://www.sovereign.tech/tech/curl
         note: "Sovereign Tech Agency investment, EUR 195,000, 2022-2023"
         checked: 2026-11-27
+      - tag: funding-open
+        url: https://github.com/curl/curl/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
+        checked: 2026-11-28
   - name: CPython
     url: https://www.python.org
     repo: https://github.com/python/cpython
     category: Programming languages
-    tags: [ai-policy-permissive, state-funded]
+    tags: [ai-policy-permissive, state-funded, funding-open]
     funder: "Sovereign Tech Agency (Germany), via the PSF"
     evidence:
       - tag: ai-policy-permissive
@@ -264,6 +296,10 @@ projects:
         url: https://www.sovereign.tech/tech/python-software-foundation
         note: "Sovereign Tech Agency grant to the PSF for securing CPython and PyPI, EUR 86,000, 2025-2026"
         checked: 2026-11-27
+      - tag: funding-open
+        url: https://github.com/python/.github/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link, GitHub Sponsors"
+        checked: 2026-11-28
   - name: Gentoo
     url: https://www.gentoo.org
     category: Operating systems
@@ -287,7 +323,7 @@ projects:
     url: https://servo.org
     repo: https://github.com/servo/servo
     category: Browsers
-    tags: [bans-ai, state-funded]
+    tags: [bans-ai, state-funded, funding-open]
     funder: "Sovereign Tech Agency (Germany)"
     alternatives: [Ladybird]
     evidence:
@@ -298,6 +334,10 @@ projects:
       - tag: state-funded
         url: https://www.sovereign.tech/tech/servo
         note: "Sovereign Tech Agency investment, EUR 545,400 (current)"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/servo/servo/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
         checked: 2026-11-28
   - name: Asahi Linux
     url: https://asahilinux.org
@@ -343,7 +383,7 @@ projects:
     url: https://systemd.io/
     repo: https://github.com/systemd/systemd
     category: Operating systems
-    tags: [state-funded, ai-policy-permissive, llm-friendly-docs]
+    tags: [state-funded, ai-policy-permissive, llm-friendly-docs, funding-open]
     funder: Sovereign Tech Agency (Germany)
     evidence:
       - tag: state-funded
@@ -357,6 +397,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/systemd/systemd/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/systemd/systemd/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
         checked: 2026-11-28
   - name: PHP
     url: https://www.php.net
@@ -400,13 +444,17 @@ projects:
     url: https://www.rust-lang.org
     repo: https://github.com/rust-lang/rust
     category: Programming languages
-    tags: [state-funded]
+    tags: [state-funded, funding-open]
     funder: "Sovereign Tech Agency (Germany), via the Rust Foundation"
     evidence:
       - tag: state-funded
         url: https://www.sovereign.tech/tech/rust-foundation
         note: "Sovereign Tech Agency investment in the Rust Foundation, EUR 826,957, 2025-2027"
         checked: 2026-11-27
+      - tag: funding-open
+        url: https://github.com/rust-lang/rust/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
+        checked: 2026-11-28
   - name: F-Droid
     url: https://f-droid.org
     repo: https://gitlab.com/fdroid
@@ -465,17 +513,21 @@ projects:
     url: https://spook.boo
     repo: https://github.com/frenck/spook
     category: Home automation
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/frenck/spook/blob/main/AGENTS.md
         note: "Ships AGENTS.md and CLAUDE.md describing the codebase, commands, and conventions for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/frenck/spook#readme
+        note: README links donations via GitHub Sponsors
+        checked: 2026-11-28
   - name: ha-mcp
     url: https://github.com/homeassistant-ai/ha-mcp
     repo: https://github.com/homeassistant-ai/ha-mcp
     category: Home automation
-    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    tags: [ai-features, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-features
         url: https://github.com/homeassistant-ai/ha-mcp
@@ -488,6 +540,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/homeassistant-ai/ha-mcp/blob/master/AGENTS.md
         note: "Ships AGENTS.md and CLAUDE.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/homeassistant-ai/ha-mcp#readme
+        note: README links donations via GitHub Sponsors
         checked: 2026-11-28
   - name: Home Assistant OIDC Auth
     url: https://github.com/christiaangoossens/hass-oidc-auth
@@ -551,11 +607,15 @@ projects:
     url: https://apps.gnome.org/Calendar/
     repo: https://gitlab.gnome.org/GNOME/gnome-calendar
     category: Productivity and file sync
-    tags: [bans-ai]
+    tags: [bans-ai, funding-open]
     evidence:
       - tag: bans-ai
         url: https://gitlab.gnome.org/GNOME/gnome-calendar/-/blob/main/CONTRIBUTING.md
         note: "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://gitlab.gnome.org/GNOME/gnome-calendar/-/blob/main/README.md
+        note: README links donations via donate page
         checked: 2026-11-28
   - name: Fractal
     url: https://gitlab.gnome.org/World/fractal
@@ -634,7 +694,7 @@ projects:
     url: https://github.com/dns-inspector/dns-inspector
     repo: https://github.com/dns-inspector/dns-inspector
     category: Networking
-    tags: [bans-ai, vague-ai-policy]
+    tags: [bans-ai, vague-ai-policy, funding-open]
     evidence:
       - tag: bans-ai
         url: https://github.com/dns-inspector/dns-inspector/blob/app-store/.github/CONTRIBUTING.md#ai-generated-content
@@ -644,47 +704,67 @@ projects:
         url: https://github.com/dns-inspector/dns-inspector/blob/app-store/.github/CONTRIBUTING.md#ai-generated-content
         note: "Rejects contributions where AI is merely 'suspected' to have been used, with no stated test for suspicion"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/dns-inspector/dns-inspector/blob/app-store/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Cartero
     url: https://cartero.danirod.es/
     repo: https://github.com/danirod/cartero
     category: Developer tools
-    tags: [bans-ai]
+    tags: [bans-ai, funding-open]
     evidence:
       - tag: bans-ai
         url: https://github.com/danirod/cartero/blob/trunk/README.md
         note: "README: usage of generative AI is prohibited for contributions"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/danirod/cartero/blob/trunk/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Ko-fi"
+        checked: 2026-11-28
   - name: oryx
     url: https://github.com/pythops/oryx
     repo: https://github.com/pythops/oryx
     category: Networking
-    tags: [bans-ai]
+    tags: [bans-ai, funding-open]
     evidence:
       - tag: bans-ai
         url: https://github.com/pythops/oryx/blob/main/Readme.md#-contributing
         note: "Contributing: strict no LLM"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/pythops/oryx/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: bluetui
     url: https://github.com/pythops/bluetui
     repo: https://github.com/pythops/bluetui
     category: Networking
-    tags: [bans-ai]
+    tags: [bans-ai, funding-open]
     alternatives: [Blueman]
     evidence:
       - tag: bans-ai
         url: https://github.com/pythops/bluetui/blob/master/Readme.md
         note: "Contributing: strict no LLM"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/pythops/bluetui/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: impala
     url: https://github.com/pythops/impala
     repo: https://github.com/pythops/impala
     category: Networking
-    tags: [bans-ai]
+    tags: [bans-ai, funding-open]
     alternatives: [wifitui]
     evidence:
       - tag: bans-ai
         url: https://github.com/pythops/impala/blob/main/Readme.md
         note: "Contributing: strict no LLM"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/pythops/impala/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: Miasma
     url: https://github.com/austin-weeks/miasma
@@ -765,11 +845,15 @@ projects:
     url: https://blueman-project.github.io/blueman/
     repo: https://github.com/blueman-project/blueman
     category: Networking
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/blueman-project/blueman/commit/96ffff566ccafa315e66f14bf705fa701dd08a1e
         note: "Merged commit with a Co-authored-by: Claude trailer"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/blueman-project/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
         checked: 2026-11-28
   - name: wifitui
     url: https://github.com/shazow/wifitui
@@ -838,7 +922,7 @@ projects:
     url: https://about.gitea.com
     repo: https://github.com/go-gitea/gitea
     category: Developer tools
-    tags: [state-funded, ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [state-funded, ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     funder: NLnet / EU Next Generation Internet
     evidence:
       - tag: state-funded
@@ -856,6 +940,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/go-gitea/gitea/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/go-gitea/gitea/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
         checked: 2026-11-28
   - name: Jitsi Meet
     url: https://jitsi.org/jitsi-meet/
@@ -877,7 +965,7 @@ projects:
     url: https://joinmastodon.org
     repo: https://github.com/mastodon/mastodon
     category: Social media
-    tags: [state-funded, ai-policy-permissive]
+    tags: [state-funded, ai-policy-permissive, funding-open]
     funder: "NLnet / EU Next Generation Internet; Sovereign Tech Agency (Germany)"
     alternatives: [Fedilab]
     evidence:
@@ -897,11 +985,15 @@ projects:
         url: https://github.com/mastodon/mastodon/blob/main/CONTRIBUTING.md
         note: "AI contribution policy: AI-assisted contributions accepted; the human contributor is solely responsible"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/mastodon/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link, GitHub Sponsors, Patreon, Open Collective"
+        checked: 2026-11-28
   - name: Mautic
     url: https://mautic.org
     repo: https://github.com/mautic/mautic
     category: Email
-    tags: [state-funded]
+    tags: [state-funded, funding-open]
     funder: NLnet / EU Next Generation Internet
     evidence:
       - tag: state-funded
@@ -911,6 +1003,10 @@ projects:
       - tag: state-funded
         url: https://nlnet.nl/project/Mautic-privacy/
         note: "NLnet grant 'Mautic Privacy Project', NGI0 Commons Fund (EU NGI program), from 2026-08"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/mautic/mautic/blob/7.x/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
         checked: 2026-11-28
   - name: Meilisearch
     url: https://www.meilisearch.com
@@ -928,7 +1024,7 @@ projects:
     url: https://mitmproxy.org
     repo: https://github.com/mitmproxy/mitmproxy
     category: Security
-    tags: [state-funded, ai-tooling, llm-friendly-docs]
+    tags: [state-funded, ai-tooling, llm-friendly-docs, funding-open]
     funder: NLnet / EU Next Generation Internet
     evidence:
       - tag: state-funded
@@ -942,6 +1038,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/mitmproxy/mitmproxy/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/mitmproxy/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: NodeBB
     url: https://nodebb.org
@@ -967,7 +1067,7 @@ projects:
     url: https://openvpn.net/community/
     repo: https://github.com/OpenVPN/openvpn
     category: VPN
-    tags: [state-funded]
+    tags: [state-funded, funding-open]
     funder: Open Technology Fund (US)
     alternatives: [nebula, headscale]
     evidence:
@@ -979,11 +1079,15 @@ projects:
         url: https://www.opentech.fund/projects-we-support/supported-projects/increasing-resiliency-of-openvpn-deployments/
         note: "OTF: Increasing Resiliency of OpenVPN Deployments, USD 390,000 (2023)"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/OpenVPN/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
+        checked: 2026-11-28
   - name: PeerTube
     url: https://joinpeertube.org
     repo: https://github.com/Chocobozzz/PeerTube
     category: Photos and media
-    tags: [state-funded, llm-friendly-docs]
+    tags: [state-funded, llm-friendly-docs, funding-open]
     funder: NLnet / EU Next Generation Internet
     alternatives: [NewPipe, Fedilab]
     evidence:
@@ -1011,11 +1115,15 @@ projects:
         url: https://github.com/Chocobozzz/PeerTube/blob/develop/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/Chocobozzz/PeerTube/blob/develop/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-11-28
   - name: solidtime
     url: https://www.solidtime.io
     repo: https://github.com/solidtime-io/solidtime
     category: Time tracking
-    tags: [state-funded]
+    tags: [state-funded, funding-open]
     funder: NLnet / EU Next Generation Internet
     alternatives: [Kimai, TimeTagger]
     evidence:
@@ -1023,11 +1131,15 @@ projects:
         url: https://nlnet.nl/project/Solidtime/
         note: "NLnet grant 'solidtime', NGI0 Commons Fund (EU NGI program), from 2025-06"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/solidtime-io/solidtime/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Stalwart
     url: https://stalw.art
     repo: https://github.com/stalwartlabs/stalwart
     category: Email
-    tags: [state-funded, bans-ai]
+    tags: [state-funded, bans-ai, funding-open]
     funder: NLnet / EU Next Generation Internet
     alternatives: [docker-mailserver, Mail-in-a-Box]
     evidence:
@@ -1042,6 +1154,10 @@ projects:
       - tag: bans-ai
         url: https://github.com/stalwartlabs/stalwart/blob/main/CONTRIBUTING.md
         note: "CONTRIBUTING.md: AI-generated code is not accepted in this project."
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/stalwartlabs/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective, GitHub Sponsors"
         checked: 2026-11-28
   - name: Omarchy
     url: https://omarchy.org
@@ -1118,27 +1234,35 @@ projects:
     url: https://hypr.land
     repo: https://github.com/hyprwm/Hyprland
     category: Desktop environments
-    tags: [ai-policy-permissive]
+    tags: [ai-policy-permissive, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/hyprwm/.github/blob/main/policies/AI_USAGE.md
         note: "AI usage policy: whitelist allowing local AI-written patches with detailed disclosure; no autonomous agents or AI-written PR text"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/hyprwm/Hyprland/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Ko-fi"
+        checked: 2026-11-28
   - name: Ladybird
     url: https://ladybird.org
     repo: https://github.com/LadybirdBrowser/ladybird
     category: Browsers
-    tags: [ai-policy-permissive]
+    tags: [ai-policy-permissive, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/LadybirdBrowser/ladybird/blob/master/Documentation/CodePolicy.md#on-usage-of-ai-and-llms
         note: "Code policy: AI assistance is usually fine if the output meets project standards and doesn't replace understanding"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/LadybirdBrowser/ladybird/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link, Open Collective"
+        checked: 2026-11-28
   - name: Vim
     url: https://www.vim.org
     repo: https://github.com/vim/vim
     category: Editors
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/vim/vim/blob/master/CONTRIBUTING.md
@@ -1151,6 +1275,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/vim/vim/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/vim/vim/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
         checked: 2026-11-28
   - name: GNU Emacs
     url: https://www.gnu.org/software/emacs/
@@ -1182,7 +1310,7 @@ projects:
     url: https://esphome.io
     repo: https://github.com/esphome/esphome
     category: Home automation
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/esphome/esphome/commit/738ccefc1c43ef8a7c3b3d3191378ddf57b92e18
@@ -1192,11 +1320,15 @@ projects:
         url: https://github.com/esphome/esphome/blob/dev/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md and Copilot instructions"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/esphome/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-11-28
   - name: Music Assistant
     url: https://music-assistant.io
     repo: https://github.com/music-assistant/server
     category: Media server
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/music-assistant/.github/blob/main/AI_POLICY.md
@@ -1210,21 +1342,29 @@ projects:
         url: https://github.com/music-assistant/server/blob/dev/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md and Copilot instructions"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/music-assistant/server/blob/dev/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-11-28
   - name: HACS
     url: https://hacs.xyz
     repo: https://github.com/hacs/integration
     category: Home automation
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/hacs/integration/commit/a15e87ec0d1c82e58f1ddbaf17669d3eaa261eb8
         note: "Merged commit co-authored by Claude; 28 of the last 100 carry AI trailers"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/hacs/.github/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Z-Wave JS
     url: https://zwave-js.github.io/zwave-js/
     repo: https://github.com/zwave-js/zwave-js
     category: Home automation
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/zwave-js/zwave-js/blob/master/AI_POLICY.md
@@ -1237,6 +1377,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/zwave-js/zwave-js/blob/master/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md and Copilot instructions"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/zwave-js/zwave-js/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective, custom link"
         checked: 2026-11-28
   - name: zigpy
     url: https://github.com/zigpy/zigpy
@@ -1280,7 +1424,7 @@ projects:
     url: https://ohmyz.sh
     repo: https://github.com/ohmyzsh/ohmyzsh
     category: Developer tools
-    tags: [ai-policy-permissive, ai-tooling]
+    tags: [ai-policy-permissive, ai-tooling, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/ohmyzsh/ohmyzsh/blob/master/CONTRIBUTING.md#a-note-on-ai-assisted-contributions
@@ -1290,11 +1434,15 @@ projects:
         url: https://github.com/ohmyzsh/ohmyzsh/commit/535aaaf9246b26b59f8ca554113a4ba217449047
         note: Merged commit co-authored by Claude
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/ohmyzsh/ohmyzsh/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
+        checked: 2026-11-28
   - name: RustDesk
     url: https://rustdesk.com
     repo: https://github.com/rustdesk/rustdesk
     category: Remote desktop
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/rustdesk/rustdesk/commit/a0c0963c483fc8f1aeed4547787d1673adcb583c
@@ -1303,6 +1451,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/rustdesk/rustdesk/blob/master/AGENTS.md
         note: Ships AGENTS.md and GEMINI.md
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/rustdesk/rustdesk/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Ko-fi"
         checked: 2026-11-28
   - name: Librecast
     url: https://librecast.net
@@ -1331,27 +1483,35 @@ projects:
     url: https://docs.sanaei.dev/
     repo: https://github.com/mhsanaei/3x-ui
     category: VPN
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/MHSanaei/3x-ui/blob/main/CLAUDE.md
         note: Ships CLAUDE.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/mhsanaei/3x-ui/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Buy Me a Coffee, custom link"
+        checked: 2026-11-28
   - name: ActivityWatch
     url: https://activitywatch.net/
     repo: https://github.com/ActivityWatch/activitywatch
     category: Time tracking
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/ActivityWatch/activitywatch/commit/d14cd44980b60789761c51ec47cd7713c34fa2b3
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 4.8 <noreply@anthropic.com); 1 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/ActivityWatch/activitywatch/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Patreon, Open Collective, Liberapay, custom link"
+        checked: 2026-11-28
   - name: Actual
     url: https://actualbudget.org
     repo: https://github.com/actualbudget/actual
     category: Finance
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/actualbudget/actual/commit/567b878139e5e8eda7e78d20e24bccfe00d651a4
@@ -1360,6 +1520,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/actualbudget/actual/blob/master/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/actualbudget/actual/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective, GitHub Sponsors"
         checked: 2026-11-28
   - name: Adaptive Lighting
     url: https://adaptive-lighting.nijho.lt
@@ -1385,7 +1549,7 @@ projects:
     url: https://aiostreams.org/
     repo: https://github.com/Viren070/AIOStreams
     category: Search
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/Viren070/AIOStreams/commit/89f03f6f1e6696dcee032e47c06ca5211249e776
@@ -1395,11 +1559,15 @@ projects:
         url: https://github.com/Viren070/AIOStreams/blob/main/CLAUDE.md
         note: Ships CLAUDE.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/Viren070/AIOStreams/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Ko-fi"
+        checked: 2026-11-28
   - name: antigravity-claude-proxy
     url: https://github.com/badrisnarayanan/antigravity-claude-proxy
     repo: https://github.com/badrisnarayanan/antigravity-claude-proxy
     category: Local AI
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/badrisnarayanan/antigravity-claude-proxy/commit/92c59a542dc37389ffce2f4781a63357d7734054
@@ -1408,6 +1576,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/badrisnarayanan/antigravity-claude-proxy/blob/main/CLAUDE.md
         note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/badrisnarayanan/antigravity-claude-proxy/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Buy Me a Coffee"
         checked: 2026-11-28
   - name: apisix
     url: https://apisix.apache.org/blog/
@@ -1433,7 +1605,7 @@ projects:
     url: https://archivebox.io
     repo: https://github.com/ArchiveBox/ArchiveBox
     category: Bookmarks
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/ArchiveBox/ArchiveBox/blob/dev/.github/workflows/claude.yml
@@ -1442,6 +1614,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/ArchiveBox/ArchiveBox/blob/dev/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/ArchiveBox/ArchiveBox/blob/dev/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
         checked: 2026-11-28
   - name: Argo CD
     url: https://argo-cd.readthedocs.io
@@ -1461,17 +1637,21 @@ projects:
     url: https://astrbot.app
     repo: https://github.com/AstrBotDevs/AstrBot
     category: Automation
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/AstrBotDevs/AstrBot/blob/master/AGENTS.md
         note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/AstrBotDevs/AstrBot/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective, custom link"
+        checked: 2026-11-28
   - name: aurral
     url: https://aurral.org
     repo: https://github.com/lklynet/aurral
     category: Media server
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/lklynet/aurral/commit/16b18cd7c5d7ddf5e7f881add8b258725a81768b
@@ -1481,11 +1661,15 @@ projects:
         url: https://github.com/lklynet/aurral/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/lklynet/aurral/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Buy Me a Coffee"
+        checked: 2026-11-28
   - name: Battery Notes
     url: https://codechimp.org/HA-Battery-Notes/
     repo: https://github.com/andrew-codechimp/HA-Battery-Notes
     category: Home automation
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/andrew-codechimp/HA-Battery-Notes/commit/3fd4563bde1e06ea13b1985c219539bb2cb25230
@@ -1495,15 +1679,23 @@ projects:
         url: https://github.com/andrew-codechimp/HA-Battery-Notes/blob/main/AGENTS.md
         note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/andrew-codechimp/HA-Battery-Notes#readme
+        note: README links donations via Buy Me a Coffee
+        checked: 2026-11-28
   - name: BentoPDF
     url: https://bentopdf.com/
     repo: https://github.com/alam00000/bentopdf
     category: Document management
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/alam00000/bentopdf/commit/d86de593caefd6d32bc64d3054a71e4abcaa2d99
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/alam00000/bentopdf/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Ko-fi"
         checked: 2026-11-28
   - name: bisheng
     url: http://www.bisheng.ai
@@ -1551,7 +1743,7 @@ projects:
     url: https://github.com/jarun/buku
     repo: https://github.com/jarun/Buku
     category: Bookmarks
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/jarun/buku/commit/468048b60b133266f79b6ebac89448ef5f1985f2
@@ -1560,6 +1752,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/jarun/buku/blob/master/llms.txt
         note: Ships llms.txt for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/jarun/Buku/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: Buzz
     url: https://github.com/block/buzz
@@ -1583,7 +1779,7 @@ projects:
     url: https://caddyserver.com
     repo: https://github.com/caddyserver/caddy
     category: Web servers
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/caddyserver/caddy/blob/master/.github/CONTRIBUTING.md
@@ -1596,6 +1792,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/caddyserver/caddy/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/caddyserver/caddy/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: Cal.dyi
     url: https://cal.diy
@@ -1615,11 +1815,15 @@ projects:
     url: https://calibre-ebook.com
     repo: https://github.com/kovidgoyal/calibre
     category: File management
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/kovidgoyal/calibre/commit/7650d3e40d8152dc864aa09bfbe1637e1df2df90
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/kovidgoyal/calibre/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Patreon, Liberapay, custom link"
         checked: 2026-11-28
   - name: Canvas LMS
     url: https://github.com/instructure/canvas-lms/wiki
@@ -1639,11 +1843,15 @@ projects:
     url: https://casdoor.ai
     repo: https://github.com/casdoor/casdoor
     category: Identity and auth
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/casdoor/casdoor/blob/master/CLAUDE.md
         note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/casdoor/casdoor/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
         checked: 2026-11-28
   - name: cert-manager
     url: https://cert-manager.io
@@ -1679,7 +1887,7 @@ projects:
     url: https://cloudreve.org
     repo: https://github.com/cloudreve/cloudreve
     category: File sharing
-    tags: [ai-policy-permissive, ai-tooling]
+    tags: [ai-policy-permissive, ai-tooling, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/cloudreve/cloudreve/blob/master/CONTRIBUTING.md
@@ -1688,6 +1896,10 @@ projects:
       - tag: ai-tooling
         url: https://github.com/cloudreve/cloudreve/commit/78994b9719eddfc78090366cb3d3c2534ecc3ae1
         note: "Merged commit with an AI trailer (Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com); 5 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/cloudreve/cloudreve/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
         checked: 2026-11-28
   - name: code-server
     url: https://coder.com
@@ -1738,7 +1950,7 @@ projects:
     url: https://getcroc.com
     repo: https://github.com/schollz/croc
     category: Productivity and file sync
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/schollz/croc/commit/be950002207550dcad237d0f45237ee8b90071be
@@ -1747,6 +1959,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/schollz/croc/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/schollz/croc/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: CrowdSec
     url: https://docs.crowdsec.net
@@ -1766,11 +1982,15 @@ projects:
     url: https://ctfd.io
     repo: https://github.com/CTFd/CTFd
     category: Education
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/CTFd/CTFd/commit/8864bc0cea5b67d9ae96978b5d559e70330ff071
         note: "Merged commit with an AI trailer (Co-authored-by: Copilot Autofix powered by AI…); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/CTFd/CTFd/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: CyberChef
     url: https://gchq.github.io/CyberChef
@@ -1790,11 +2010,15 @@ projects:
     url: https://dashbeam.net
     repo: https://github.com/tonyantony300/dashbeam
     category: Productivity and file sync
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/tonyantony300/dashbeam/commit/f853b2587448806967f4c4d685fab8a151267f20
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/tonyantony300/dashbeam/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: Databasus
     url: https://databasus.com
@@ -1830,11 +2054,15 @@ projects:
     url: https://dietpi.com/
     repo: https://github.com/MichaIng/DietPi
     category: Self-hosting
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/MichaIng/DietPi/commit/1b7197ff0a806dcd429e727972512e77b7376108
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 5 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/MichaIng/DietPi/blob/dev/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Patreon, custom link"
         checked: 2026-11-28
   - name: Discourse
     url: https://www.discourse.org
@@ -1854,7 +2082,7 @@ projects:
     url: https://docker-mailserver.github.io/docker-mailserver/latest/
     repo: https://github.com/docker-mailserver/docker-mailserver
     category: Email
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/docker-mailserver/docker-mailserver/blob/master/CODE_OF_CONDUCT.md
@@ -1867,6 +2095,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/docker-mailserver/docker-mailserver/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/docker-mailserver/docker-mailserver/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: Docs
     url: https://docs.la-suite.eu/
@@ -1882,7 +2114,7 @@ projects:
     url: https://element.io
     repo: https://github.com/vector-im/element-web
     category: Communication
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/element-hq/element-web/commit/49bfb14ac31808f74a941eb9e6c7035a54847831
@@ -1892,21 +2124,29 @@ projects:
         url: https://github.com/element-hq/element-web/blob/develop/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/vector-im/element-web/blob/develop/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Patreon, Liberapay"
+        checked: 2026-11-28
   - name: Endurain
     url: https://codeberg.org/endurain-project/endurain
     repo: https://codeberg.org/endurain-project/endurain
     category: Health and fitness
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://codeberg.org/endurain-project/endurain/src/branch/master/.github/copilot-instructions.md
         note: Ships .github/copilot-instructions.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://codeberg.org/endurain-project/endurain/src/branch/master/README.md
+        note: "README links donations via Liberapay, Patreon, Buy Me a Coffee"
+        checked: 2026-11-28
   - name: etherpad
     url: https://etherpad.org
     repo: https://github.com/ether/etherpad
     category: Document management
-    tags: [ai-policy-permissive, ai-tooling]
+    tags: [ai-policy-permissive, ai-tooling, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/ether/etherpad/blob/develop/CONTRIBUTING.md
@@ -1916,11 +2156,15 @@ projects:
         url: https://github.com/ether/etherpad/commit/9f78b1e5fd31479cc2fc2df1abe75e06f5273575
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 31 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/ether/etherpad/blob/develop/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: excalidraw
     url: https://excalidraw.com
     repo: https://github.com/excalidraw/excalidraw
     category: Collaboration
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/excalidraw/excalidraw/commit/aac07cad0996d8ea96a202a21f4d679b1d90f2a4
@@ -1930,25 +2174,37 @@ projects:
         url: https://github.com/excalidraw/excalidraw/blob/master/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/excalidraw/excalidraw/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
+        checked: 2026-11-28
   - name: Fabric
     url: https://danielmiessler.com/p/fabric-origin-story
     repo: https://github.com/danielmiessler/fabric
     category: Productivity and file sync
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/danielmiessler/Fabric/commit/85c987b513844da747e12f512f02d6117564de28
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 4 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/danielmiessler/fabric/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Buy Me a Coffee"
+        checked: 2026-11-28
   - name: FileBrowser Quantum
     url: https://filebrowserquantum.com
     repo: https://github.com/gtsteffaniak/filebrowser
     category: File management
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/gtsteffaniak/filebrowser/commit/d029aad001f0a4f4c0a1cd5ea09a298216e6192b
         note: "Merged commit with an AI trailer (Co-authored-by: Cursor <cursoragent@cursor.com); 13 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/gtsteffaniak/filebrowser#readme
+        note: README links donations via donate page
         checked: 2026-11-28
   - name: firecrawl
     url: https://firecrawl.dev
@@ -1978,11 +2234,15 @@ projects:
     url: https://github.com/FlareSolverr/FlareSolverr
     repo: https://github.com/FlareSolverr/FlareSolverr
     category: Networking
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/FlareSolverr/FlareSolverr/commit/ff74b50b6039f9edcabfbc628e0d237edea564e0
         note: "Merged commit with an AI trailer (Co-authored-by: google-labs-jules[bot]…); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/FlareSolverr/FlareSolverr#readme
+        note: README links donations via Ko-fi
         checked: 2026-11-28
   - name: Flux
     url: https://fluxcd.io
@@ -2022,11 +2282,15 @@ projects:
     url: https://www.alkaidlab.com
     repo: https://github.com/alkaidlab/foundation-sunshine
     category: Photos and media
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/AlkaidLab/foundation-sunshine/blob/master/.coderabbit.yaml
         note: AI review or agent automation configured (.coderabbit.yaml)
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/alkaidlab/foundation-sunshine/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
         checked: 2026-11-28
   - name: Frappe LMS
     url: https://frappe.io/learning
@@ -2046,17 +2310,21 @@ projects:
     url: https://www.freqtrade.io
     repo: https://github.com/freqtrade/freqtrade
     category: Automation
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/freqtrade/freqtrade/commit/9b14cd5ff868aa7fadf8471344b4676ef3d67e7c
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 1 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/freqtrade/freqtrade/blob/develop/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Frigate
     url: https://frigate.video
     repo: https://github.com/blakeblackshear/frigate
     category: Home automation
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/blakeblackshear/frigate/blob/dev/CONTRIBUTING.md
@@ -2070,11 +2338,15 @@ projects:
         url: https://github.com/blakeblackshear/frigate/blob/dev/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/blakeblackshear/frigate/blob/dev/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: frp
     url: https://github.com/fatedier/frp
     repo: https://github.com/fatedier/frp
     category: Web servers
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/fatedier/frp/commit/f8be1cdfe21f417a7cf80501784a49f9c22b3911
@@ -2084,35 +2356,51 @@ projects:
         url: https://github.com/fatedier/frp/blob/dev/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/fatedier/frp/blob/dev/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
+        checked: 2026-11-28
   - name: Gitea Mirror
     url: https://gitea-mirror.raylabs.io
     repo: https://github.com/RayLabsHQ/gitea-mirror
     category: Backup and storage
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/RayLabsHQ/gitea-mirror/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/RayLabsHQ/gitea-mirror/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Glance
     url: https://github.com/glanceapp/glance
     repo: https://github.com/glanceapp/glance
     category: Dashboards
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/glanceapp/glance/commit/cc874ad2064893504af1ef1bfd48fbe457752901
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude <noreply@anthropic.com); 2 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/glanceapp/glance/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Patreon"
+        checked: 2026-11-28
   - name: gluetun
     url: https://github.com/qdm12/gluetun-wiki
     repo: https://github.com/passteque/gluetun
     category: VPN
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/passteque/gluetun/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/passteque/gluetun/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: go2rtc
     url: https://go2rtc.org
@@ -2166,7 +2454,7 @@ projects:
     url: https://www.halo.run
     repo: https://github.com/halo-dev/halo
     category: Knowledge management
-    tags: [ai-policy-permissive, llm-friendly-docs]
+    tags: [ai-policy-permissive, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/halo-dev/halo/blob/main/CONTRIBUTING.md
@@ -2176,11 +2464,15 @@ projects:
         url: https://github.com/halo-dev/halo/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/halo-dev/halo#readme
+        note: README links donations via Open Collective
+        checked: 2026-11-28
   - name: headscale
     url: https://github.com/juanfont/headscale
     repo: https://github.com/juanfont/headscale
     category: Networking
-    tags: [ai-policy-permissive, llm-friendly-docs]
+    tags: [ai-policy-permissive, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/juanfont/headscale/blob/main/AI_POLICY.md
@@ -2190,16 +2482,24 @@ projects:
         url: https://github.com/juanfont/headscale/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/juanfont/headscale/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Ko-fi"
+        checked: 2026-11-28
   - name: Healthchecks
     url: https://healthchecks.io
     repo: https://github.com/healthchecks/healthchecks
     category: DevOps
-    tags: [bans-ai]
+    tags: [bans-ai, funding-open]
     alternatives: [Uptime Kuma]
     evidence:
       - tag: bans-ai
         url: https://github.com/healthchecks/healthchecks/blob/master/CONTRIBUTING.md
         note: "Contributing: content generated or touched up by AI tools is not accepted"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/healthchecks/healthchecks/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: hermes-agent
     url: https://hermes-agent.nousresearch.com
@@ -2219,17 +2519,21 @@ projects:
     url: https://get-hermes.ai/setup
     repo: https://github.com/nesquena/hermes-webui
     category: Messaging
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/nesquena/hermes-webui/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/nesquena/hermes-webui/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Homarr
     url: https://homarr.dev
     repo: https://github.com/homarr-labs/homarr
     category: Dashboards
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/homarr-labs/homarr/commit/d61c8249ba87a00887b21cadc040d5f2b6ebe63f
@@ -2239,11 +2543,15 @@ projects:
         url: https://github.com/homarr-labs/homarr/blob/dev/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/homarr-labs/homarr/blob/dev/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
+        checked: 2026-11-28
   - name: HomeBridge
     url: https://homebridge.io
     repo: https://github.com/homebridge/homebridge
     category: Home automation
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/homebridge/homebridge/commit/bd22b19a0c7f42827758d7420e839f682ffd7dd6
@@ -2253,21 +2561,29 @@ projects:
         url: https://github.com/homebridge/homebridge/blob/latest/CLAUDE.md
         note: "Ships CLAUDE.md, .github/copilot-instructions.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/homebridge/homebridge/blob/latest/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: homelable
     url: https://homelable.net
     repo: https://github.com/Pouzor/homelable
     category: Dashboards
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/Pouzor/homelable/commit/432ffd6c93464d8eac275fa95fa4dabf457674b2
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com); 9 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/Pouzor/homelable/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Ko-fi, Buy Me a Coffee"
+        checked: 2026-11-28
   - name: Homepage by gethomepage
     url: https://gethomepage.dev
     repo: https://github.com/gethomepage/homepage
     category: Dashboards
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/gethomepage/homepage/commit/62604334039572d4c4d81ff501a3f6ed81e9e0db
@@ -2277,51 +2593,71 @@ projects:
         url: https://github.com/gethomepage/homepage/blob/dev/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/gethomepage/homepage/blob/dev/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective, Patreon"
+        checked: 2026-11-28
   - name: Homer
     url: https://homer-demo.netlify.app/
     repo: https://github.com/bastienwirtz/homer
     category: Bookmarks
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/homer-dashboard/homer/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/bastienwirtz/homer/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Buy Me a Coffee"
+        checked: 2026-11-28
   - name: Hyperion.NG
     url: https://hyperion-project.org/
     repo: https://github.com/hyperion-project/hyperion.ng
     category: Home automation
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/hyperion-project/hyperion.ng/commit/8879922520c3fcc89e784c58af2381c56f139aad
         note: "Merged commit with an AI trailer (Co-authored-by: Copilot Autofix powered by AI…); 1 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/hyperion-project/hyperion.ng/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-11-28
   - name: Hysteria
     url: https://hysteria.network/
     repo: https://github.com/hynetworks/hysteria
     category: Privacy
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/HyNetworks/hysteria/commit/d481bf277dc39aa6565131e74d09db7ff371ddd3
         note: "Merged commit with an AI trailer (Co-authored-by: Codex <codex@openai.com); 3 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/hynetworks/hysteria/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
+        checked: 2026-11-28
   - name: iSponsorBlockTV
     url: https://github.com/dmunozv04/iSponsorBlockTV
     repo: https://github.com/dmunozv04/iSponsorBlockTV
     category: Photos and media
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/dmunozv04/iSponsorBlockTV/commit/c64c7968c4e76c83e7568f04e0276aa54bc18186
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/dmunozv04/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-11-28
   - name: juice-shop
     url: https://owasp-juice.shop
     repo: https://github.com/juice-shop/juice-shop
     category: Education
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/juice-shop/juice-shop/commit/e79c14da9aded225ebc973d01c49ce3a0ebd2867
@@ -2330,6 +2666,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/juice-shop/juice-shop/blob/master/AGENTS.md
         note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/juice-shop/juice-shop/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link, GitHub Sponsors"
         checked: 2026-11-28
   - name: jupyterhub
     url: https://jupyterhub.readthedocs.io
@@ -2345,7 +2685,7 @@ projects:
     url: https://karakeep.com
     repo: https://github.com/karakeep-app/karakeep
     category: Knowledge management
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/karakeep-app/karakeep/commit/3cf1ab7f9265815125284c2405d0c9d00b9ba954
@@ -2355,15 +2695,23 @@ projects:
         url: https://github.com/karakeep-app/karakeep/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/karakeep-app/karakeep/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Buy Me a Coffee, GitHub Sponsors"
+        checked: 2026-11-28
   - name: Kavita
     url: http://www.kavitareader.com
     repo: https://github.com/Kareadita/Kavita
     category: Media server
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/Kareadita/Kavita/blob/develop/.github/copilot-instructions.md
         note: Ships .github/copilot-instructions.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/Kareadita/Kavita/blob/develop/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
         checked: 2026-11-28
   - name: keycloak
     url: https://www.keycloak.org
@@ -2387,21 +2735,29 @@ projects:
     url: https://www.kimai.org
     repo: https://github.com/kimai/kimai
     category: Time tracking
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/kimai/kimai/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/kimai/kimai/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
+        checked: 2026-11-28
   - name: Komga
     url: https://komga.org
     repo: https://github.com/gotson/komga
     category: File management
-    tags: [bans-ai]
+    tags: [bans-ai, funding-open]
     evidence:
       - tag: bans-ai
         url: https://github.com/gotson/komga/blob/master/CONTRIBUTING.md
         note: "CONTRIBUTING.md: 1. DO NOT submit Pull Requests or code contributions generated by LLMs or AI assistants. Such PRs will be closed without review."
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/gotson/komga/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective, Ko-fi"
         checked: 2026-11-28
   - name: kopia
     url: https://kopia.io
@@ -2469,7 +2825,7 @@ projects:
     url: https://librechat.ai/
     repo: https://github.com/danny-avila/LibreChat
     category: Messaging
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/LibreChat-AI/LibreChat/commit/439018968accdc8af1b06d79e9f5f43ce2aca9e5
@@ -2479,15 +2835,23 @@ projects:
         url: https://github.com/LibreChat-AI/LibreChat/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/danny-avila/LibreChat/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: LibreSpeed
     url: https://librespeed.org
     repo: https://github.com/librespeed/speedtest
     category: Networking
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/librespeed/speedtest/commit/3751e2f6a216616699c94ed63e08d9705f39def6
         note: "Merged commit with an AI trailer (Co-authored-by: copilot-swe-agent[bot]…); 20 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/librespeed/speedtest#readme
+        note: "README links donations via Liberapay, PayPal, donate page"
         checked: 2026-11-28
   - name: LightRAG
     url: https://arxiv.org/abs/2410.05779
@@ -2507,7 +2871,7 @@ projects:
     url: https://lichess.org
     repo: https://github.com/lichess-org/lila
     category: Education
-    tags: [ai-policy-permissive, llm-friendly-docs]
+    tags: [ai-policy-permissive, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/lichess-org/lila/blob/master/AI_POLICY.md
@@ -2516,6 +2880,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/lichess-org/lila/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/lichess-org/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
         checked: 2026-11-28
   - name: linkding
     url: https://linkding.link/
@@ -2531,11 +2899,15 @@ projects:
     url: https://linkwarden.app
     repo: https://github.com/linkwarden/linkwarden
     category: Bookmarks
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/linkwarden/linkwarden/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/linkwarden/linkwarden/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective, GitHub Sponsors, Buy Me a Coffee"
         checked: 2026-11-28
   - name: Litestream
     url: https://litestream.io
@@ -2559,7 +2931,7 @@ projects:
     url: https://livecodes.io
     repo: https://github.com/live-codes/livecodes
     category: Education
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/live-codes/livecodes/commit/949cd4bf3aaaf9bd38eb404bea3297f085c26830
@@ -2568,6 +2940,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/live-codes/livecodes/blob/develop/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/live-codes/livecodes#readme
+        note: README links donations via a sponsor page
         checked: 2026-11-28
   - name: livekit
     url: https://docs.livekit.io
@@ -2631,17 +3007,21 @@ projects:
     url: https://mailpit.axllent.org
     repo: https://github.com/axllent/mailpit
     category: Email
-    tags: [ai-policy-permissive]
+    tags: [ai-policy-permissive, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/axllent/mailpit/blob/develop/CONTRIBUTING.md
         note: "CONTRIBUTING.md: Note that while assistance from AI tools is perfectly acceptable, \"vibe coded\" pull requests will most likely not be accepted."
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/axllent/mailpit/blob/develop/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, thanks.dev"
+        checked: 2026-11-28
   - name: matrix-docker-ansible-deploy
     url: https://github.com/spantaleev/matrix-docker-ansible-deploy
     repo: https://github.com/spantaleev/matrix-docker-ansible-deploy
     category: Self-hosting
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/spantaleev/matrix-docker-ansible-deploy/commit/0301f4228014bfe5d9376c5f5784b5216a4da466
@@ -2650,6 +3030,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/spantaleev/matrix-docker-ansible-deploy/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/spantaleev/matrix-docker-ansible-deploy/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Liberapay, Ko-fi"
         checked: 2026-11-28
   - name: Mediary Scout
     url: https://mediaryscout.app
@@ -2665,7 +3049,7 @@ projects:
     url: https://usememos.com
     repo: https://github.com/usememos/memos
     category: Notes
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/usememos/memos/commit/fe700aa90f4bcff5540b47d53dbd55a97dcee17e
@@ -2675,11 +3059,15 @@ projects:
         url: https://github.com/usememos/memos/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/usememos/memos/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Meshtastic
     url: https://meshtastic.org
     repo: https://github.com/meshtastic/firmware
     category: Networking
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/meshtastic/firmware/commit/eb99f95814128956ec6e708ecde9bf564fd93efb
@@ -2688,6 +3076,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/meshtastic/firmware/blob/develop/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/meshtastic/firmware/blob/develop/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
         checked: 2026-11-28
   - name: MetalLB
     url: https://metallb.io
@@ -2741,7 +3133,7 @@ projects:
     url: https://opensecurity.in
     repo: https://github.com/MobSF/Mobile-Security-Framework-MobSF
     category: DevOps
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/MobSF/Mobile-Security-Framework-MobSF/commit/c372ea7ef8d0cbe7a265785f54ef7d43038da3ad
@@ -2751,15 +3143,23 @@ projects:
         url: https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
+        checked: 2026-11-28
   - name: Moodle
     url: https://moodle.org/
     repo: https://github.com/moodle/moodle
     category: Education
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/moodle/moodle/commit/15b2a9904c7b471e048d867b5b33907181afe376
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com); 10 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/moodle/moodle/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
         checked: 2026-11-28
   - name: MoviePilot
     url: https://movie-pilot.org
@@ -2779,17 +3179,21 @@ projects:
     url: https://github.com/piitaya/lovelace-mushroom
     repo: https://github.com/piitaya/lovelace-mushroom
     category: Home automation
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/piitaya/lovelace-mushroom/commit/e6a7fcdfc2dc163df53173f8a80f004404840885
         note: "Merged commit with an AI trailer (Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com); 1 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/piitaya/lovelace-mushroom/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Buy Me a Coffee, custom link"
+        checked: 2026-11-28
   - name: MyIP
     url: https://ipcheck.ing
     repo: https://github.com/jason5ng32/MyIP
     category: Networking
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/jason5ng32/MyIP/commit/7a2877e6a1efb4681e43c5a1f4ad60593ea13ac3
@@ -2798,6 +3202,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/jason5ng32/MyIP/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/jason5ng32/MyIP/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: nanobot
     url: https://nanobot.wiki
@@ -2813,7 +3221,7 @@ projects:
     url: https://nats.io
     repo: https://github.com/nats-io/nats-server
     category: Messaging
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/nats-io/nats-server/blob/main/CONTRIBUTING.md
@@ -2827,11 +3235,15 @@ projects:
         url: https://github.com/nats-io/nats-server/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/nats-io/nats-server/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-11-28
   - name: Navidrome Music Server
     url: https://www.navidrome.org
     repo: https://github.com/navidrome/navidrome
     category: Photos and media
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/navidrome/navidrome/blob/master/CONTRIBUTING.md
@@ -2844,6 +3256,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/navidrome/navidrome/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/navidrome/navidrome/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Ko-fi, GitHub Sponsors, Open Collective, Liberapay"
         checked: 2026-11-28
   - name: nebula
     url: https://github.com/slackhq/nebula
@@ -2859,11 +3275,15 @@ projects:
     url: https://neko.m1k1o.net/
     repo: https://github.com/m1k1o/neko
     category: Photos and media
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/m1k1o/neko/commit/8100f0f46b48904d6cbb28bc05047149b70d4a3d
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Fable 5.1 <noreply@anthropic.com); 5 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/m1k1o/neko/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: nextcloud-aio-mastercontainer
     url: https://nextcloud.com/blog/how-to-install-the-nextcloud-all-in-one-on-linux/
@@ -2893,7 +3313,7 @@ projects:
     url: https://nginxproxymanager.com
     repo: https://github.com/NginxProxyManager/nginx-proxy-manager
     category: Web servers
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/NginxProxyManager/nginx-proxy-manager/commit/97087860c6c0ad76569ca52848a566da6ece989c
@@ -2902,6 +3322,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/NginxProxyManager/nginx-proxy-manager/blob/develop/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/NginxProxyManager/nginx-proxy-manager#readme
+        note: README links donations via Buy Me a Coffee
         checked: 2026-11-28
   - name: nginx-proxy
     url: https://github.com/nginx-proxy/nginx-proxy
@@ -2917,7 +3341,7 @@ projects:
     url: https://nginxui.com
     repo: https://github.com/0xJacky/nginx-ui
     category: Web servers
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/0xJacky/nginx-ui/commit/9f8ec70e0653421ad156f0837645345b608041d2
@@ -2926,6 +3350,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/0xJacky/nginx-ui/blob/dev/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/0xJacky/nginx-ui/blob/dev/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: Node RED
     url: http://nodered.org
@@ -2941,11 +3369,15 @@ projects:
     url: https://ntfy.sh
     repo: https://github.com/binwiederhier/ntfy
     category: Home automation
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/binwiederhier/ntfy/commit/c6f194ef085a8dc5b225283bb12248111cbe3376
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/binwiederhier/ntfy/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Liberapay"
         checked: 2026-11-28
   - name: Ollama GUI
     url: https://ollama-gui.vercel.app/
@@ -2965,7 +3397,7 @@ projects:
     url: https://omniroute.online
     repo: https://github.com/diegosouzapw/omniroute
     category: Developer tools
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.55/.coderabbit.yaml
@@ -2975,11 +3407,15 @@ projects:
         url: https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.55/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/diegosouzapw/omniroute/blob/release/v3.8.55/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: OmniVoice-Studio
     url: https://voicestudio.sh
     repo: https://github.com/debpalash/OmniVoice-Studio
     category: Local AI
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/debpalash/VoiceStudio/blob/main/.coderabbit.yaml
@@ -2988,6 +3424,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/debpalash/VoiceStudio/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/debpalash/OmniVoice-Studio/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Ko-fi, custom link"
         checked: 2026-11-28
   - name: Omnivore
     url: https://github.com/omnivore-app/omnivore
@@ -3017,7 +3457,7 @@ projects:
     url: https://openathlete.org
     repo: https://github.com/openathleteorg/openathlete
     category: Health and fitness
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/openathleteorg/openathlete/commit/7bd21422bb889945ad1a5cdd81b16cc0397fa5b6
@@ -3026,6 +3466,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/openathleteorg/openathlete/blob/main/CLAUDE.md
         note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/openathleteorg/openathlete/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Buy Me a Coffee"
         checked: 2026-11-28
   - name: OpenBao
     url: https://openbao.org/
@@ -3055,7 +3499,7 @@ projects:
     url: https://opengym.ch
     repo: https://github.com/duartesantos8/opengym
     category: Health and fitness
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/DuarteSantos8/openGym/commit/fe7a1ba8ee0fe02821a2088d8c54f10616710ebf
@@ -3064,6 +3508,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/DuarteSantos8/openGym/blob/main/CLAUDE.md
         note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/duartesantos8/opengym/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Buy Me a Coffee, Ko-fi"
         checked: 2026-11-28
   - name: openhands
     url: https://openhands.dev
@@ -3097,7 +3545,7 @@ projects:
     url: https://www.mausbot.com/
     repo: https://github.com/milind-soni/openmausbot
     category: Automation
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/milind-soni/OpenMausBot/commit/e1cc6a290d024203be40f41928f5cf1ee3ba83b6
@@ -3106,6 +3554,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/milind-soni/OpenMausBot/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/milind-soni/openmausbot/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: OpenSearch
     url: https://opensearch.org/docs/latest/opensearch/index/
@@ -3149,7 +3601,7 @@ projects:
     url: http://docs.paperless-ngx.com/
     repo: https://github.com/paperless-ngx/paperless-ngx
     category: File management
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/paperless-ngx/paperless-ngx/blob/dev/CONTRIBUTING.md
@@ -3163,15 +3615,23 @@ projects:
         url: https://github.com/paperless-ngx/paperless-ngx/blob/dev/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/paperless-ngx/paperless-ngx/blob/dev/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: PatchMon
     url: https://patchmon.net
     repo: https://github.com/PatchMon/PatchMon
     category: Server management
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/PatchMon/PatchMon/commit/92e33710b5845dd776cf2add8dc6bbd05adf25d6
         note: "Merged commit with an AI trailer (Co-authored-by: Cursor <cursoragent@cursor.com); 3 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/PatchMon/PatchMon/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Buy Me a Coffee"
         checked: 2026-11-28
   - name: penpot
     url: https://penpot.app
@@ -3191,11 +3651,15 @@ projects:
     url: https://pikvm.org
     repo: https://github.com/pikvm/pikvm
     category: Server management
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/pikvm/pikvm/commit/3d5b8a3441177ad1db282ad362333ee0c33dca76
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 4.8 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/pikvm/pikvm/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Patreon, Ko-fi"
         checked: 2026-11-28
   - name: Plane
     url: http://plane.so
@@ -3215,21 +3679,29 @@ projects:
     url: https://plausible.io
     repo: https://github.com/plausible/analytics
     category: Privacy
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/plausible/analytics/commit/fb0f0a251d99387781a5b04ea7527084d6c1a903
         note: "Merged commit with an AI trailer (Co-authored-by: Cursor <cursoragent@cursor.com); 2 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/plausible/analytics/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Pocket ID
     url: https://pocket-id.org
     repo: https://github.com/pocket-id/pocket-id
     category: Identity and auth
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/pocket-id/pocket-id/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/pocket-id/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: Project N.O.M.A.D.
     url: https://www.projectnomad.us
@@ -3287,7 +3759,7 @@ projects:
     url: https://puter.com
     repo: https://github.com/heyputer/puter
     category: File management
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/HeyPuter/puter/commit/3b6b2c2f4f0d6dbdeb2b637df08022c2802fb8cd
@@ -3296,6 +3768,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/HeyPuter/puter/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/heyputer/puter/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: qdrant
     url: https://qdrant.tech
@@ -3315,7 +3791,7 @@ projects:
     url: https://getqui.com
     repo: https://github.com/autobrr/qui
     category: Dashboards
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/autobrr/qui/blob/develop/.coderabbit.yaml
@@ -3324,6 +3800,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/autobrr/qui/blob/develop/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/autobrr/qui/blob/develop/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Buy Me a Coffee, Ko-fi"
         checked: 2026-11-28
   - name: Rakazo
     url: https://rakazo.com
@@ -3343,11 +3823,15 @@ projects:
     url: https://rxresu.me
     repo: https://github.com/AmruthPillai/Reactive-Resume
     category: Document management
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/reactive-resume/reactive-resume/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/AmruthPillai/Reactive-Resume/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
         checked: 2026-11-28
   - name: Renovate
     url: https://mend.io/renovate
@@ -3377,7 +3861,7 @@ projects:
     url: https://romm.app
     repo: https://github.com/rommapp/romm
     category: Photos and media
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/rommapp/romm/commit/d8d9fa7884dedc04a9a5cbc4de4532784503460d
@@ -3386,6 +3870,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/rommapp/romm/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/rommapp/romm/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
         checked: 2026-11-28
   - name: Roundcube Webmail
     url: https://roundcube.net
@@ -3415,7 +3903,7 @@ projects:
     url: https://github.com/AnalogJ/scrutiny
     repo: https://github.com/AnalogJ/scrutiny
     category: Server management
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/AnalogJ/scrutiny/blob/master/AI_POLICY.md
@@ -3429,11 +3917,15 @@ projects:
         url: https://github.com/AnalogJ/scrutiny/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/AnalogJ/.github/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
+        checked: 2026-11-28
   - name: Securo
     url: https://usesecuro.com/
     repo: https://github.com/securo-finance/securo
     category: Finance
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/securo-finance/securo/commit/54e5001d1f3798c6244f93750e150f7bf715e19d
@@ -3442,6 +3934,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/securo-finance/securo/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/securo-finance/securo/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Buy Me a Coffee"
         checked: 2026-11-28
   - name: server
     url: https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html
@@ -3457,7 +3953,7 @@ projects:
     url: https://simplex.chat
     repo: https://github.com/simplex-chat/simplex-chat
     category: File sharing
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/simplex-chat/simplex-chat/commit/9ef95e3f6d07650381cbc024911d6f958a76582f
@@ -3467,15 +3963,23 @@ projects:
         url: https://github.com/simplex-chat/simplex-chat/blob/master/CLAUDE.md
         note: Ships CLAUDE.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/simplex-chat/simplex-chat/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
+        checked: 2026-11-28
   - name: SiYuan
     url: https://b3log.org/siyuan
     repo: https://github.com/siyuan-note/siyuan
     category: Knowledge management
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/siyuan-note/siyuan/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/siyuan-note/siyuan/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
         checked: 2026-11-28
   - name: SNMP Exporter
     url: https://github.com/prometheus/snmp_exporter
@@ -3491,17 +3995,21 @@ projects:
     url: https://sonarr.tv
     repo: https://github.com/Sonarr/Sonarr
     category: Downloads
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/Sonarr/Sonarr/blob/develop/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/Sonarr/Sonarr#readme
+        note: "README links donations via Open Collective, donate page"
+        checked: 2026-11-28
   - name: spacedrive
     url: https://spacedrive.com
     repo: https://github.com/spacedriveapp/spacedrive
     category: File management
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/spacedriveapp/spacedrive/commit/31dd8101da51a4f90695f54544c6ee1cb393f12c
@@ -3511,25 +4019,37 @@ projects:
         url: https://github.com/spacedriveapp/spacedrive/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/spacedriveapp/spacedrive/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
+        checked: 2026-11-28
   - name: spliit
     url: https://spliit.app
     repo: https://github.com/spliit-app/spliit
     category: Finance
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/spliit-app/spliit/commit/28d360d2372b51782d8be92de03d73e220b19dc6
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 44 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/spliit-app/spliit/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
+        checked: 2026-11-28
   - name: SRS
     url: https://ossrs.io
     repo: https://github.com/ossrs/srs
     category: Media server
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/ossrs/srs/commit/38429be57e291f3ab0c4edb74092b238cba0fcfa
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 91 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/ossrs/srs/blob/develop/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective"
         checked: 2026-11-28
   - name: sshuttle
     url: https://github.com/sshuttle/sshuttle
@@ -3559,11 +4079,15 @@ projects:
     url: https://stashapp.cc/
     repo: https://github.com/stashapp/stash
     category: Photos and media
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/stashapp/stash/commit/4d6ab70ae453bf14f5f4ab103b829ec03b57d927
         note: "Merged commit with an AI trailer (Co-authored-by: Copilot Autofix powered by AI…); 8 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/stashapp/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
         checked: 2026-11-28
   - name: step-ca
     url: https://smallstep.com/certificates
@@ -3593,7 +4117,7 @@ projects:
     url: http://super-productivity.com?ref=github
     repo: https://github.com/super-productivity/super-productivity
     category: Notes
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/super-productivity/super-productivity/commit/a5ff4af2aafd5e7f7682304231682a295dffe157
@@ -3602,6 +4126,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/super-productivity/super-productivity/blob/master/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/super-productivity/super-productivity/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
   - name: Sure
     url: https://sure.am
@@ -3621,47 +4149,63 @@ projects:
     url: https://tasmota.github.io/docs
     repo: https://github.com/arendst/Tasmota
     category: Home automation
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/arendst/Tasmota/commit/4df7aff83c83f5fdec7f7b95079be408a5af162e
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 4 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/arendst/Tasmota#readme
+        note: README links donations via PayPal
+        checked: 2026-11-28
   - name: Termix
     url: https://termix.site/
     repo: https://github.com/Termix-SSH/Termix
     category: Server management
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/Termix-SSH/Termix/commit/7fd85ccbfe52afaac0007bf5b23295aecc447496
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 8 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/Termix-SSH/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-11-28
   - name: TimeTagger
     url: https://timetagger.app
     repo: https://github.com/almarklein/timetagger
     category: Time tracking
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/almarklein/timetagger/commit/501a8b00849666d36e5c19c3daae4bd3a95f0db4
         note: "Merged commit with an AI trailer (Co-authored-by: Evan Smith <evan.smith@shield.ai); 1 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/almarklein/timetagger/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-11-28
   - name: Tipi
     url: https://www.runtipi.io/
     repo: https://github.com/runtipi/runtipi
     category: Server management
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/runtipi/runtipi/blob/develop/AGENTS.md
         note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/runtipi/runtipi/blob/develop/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Buy Me a Coffee"
+        checked: 2026-11-28
   - name: Traefik
     url: https://traefik.io
     repo: https://github.com/traefik/traefik
     category: Web servers
-    tags: [ai-policy-permissive, llm-friendly-docs]
+    tags: [ai-policy-permissive, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/traefik/traefik/blob/master/AGENTS.md
@@ -3671,11 +4215,15 @@ projects:
         url: https://github.com/traefik/traefik/blob/master/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/traefik/traefik/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Trilium Notes
     url: https://triliumnotes.org
     repo: https://github.com/TriliumNext/Trilium
     category: Notes
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/TriliumNext/Trilium/commit/9083b96d5057471310fa04bd4e831bc405df2ee3
@@ -3685,15 +4233,23 @@ projects:
         url: https://github.com/TriliumNext/Trilium/blob/main/CLAUDE.md
         note: Ships CLAUDE.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/TriliumNext/Trilium/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link, Liberapay, Buy Me a Coffee"
+        checked: 2026-11-28
   - name: Tube Archivist
     url: https://www.tubearchivist.com
     repo: https://github.com/tubearchivist/tubearchivist
     category: Downloads
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/tubearchivist/tubearchivist/blob/develop/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/tubearchivist/tubearchivist/blob/develop/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Ko-fi, custom link"
         checked: 2026-11-28
   - name: Umami
     url: https://umami.is
@@ -3719,7 +4275,7 @@ projects:
     url: https://www.getunleash.io
     repo: https://github.com/Unleash/unleash
     category: DevOps
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/Unleash/unleash/commit/af55c6d72aae67283dfb269415ade29d762a0659
@@ -3729,11 +4285,15 @@ projects:
         url: https://github.com/Unleash/unleash/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/Unleash/unleash/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Uptime Kuma
     url: https://uptime.kuma.pet
     repo: https://github.com/louislam/uptime-kuma
     category: Monitoring
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/louislam/uptime-kuma/blob/master/.github/PULL_REQUEST_TEMPLATE.md
@@ -3746,6 +4306,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/louislam/uptime-kuma/blob/master/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/louislam/uptime-kuma/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
         checked: 2026-11-28
   - name: v2rayA
     url: https://github.com/v2rayA/v2rayA
@@ -3775,7 +4339,7 @@ projects:
     url: https://www.verdaccio.org/
     repo: https://github.com/verdaccio/verdaccio
     category: Developer tools
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/verdaccio/verdaccio/commit/f062e3de8dbc43fa59e885a1efd87de95c89bfcd
@@ -3784,6 +4348,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/verdaccio/verdaccio/blob/master/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/verdaccio/verdaccio/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Open Collective, GitHub Sponsors"
         checked: 2026-11-28
   - name: Vibe AStock
     url: https://github.com/simonlin1212/vibe-astock
@@ -3799,7 +4367,7 @@ projects:
     url: https://vllm.ai
     repo: https://github.com/vllm-project/vllm
     category: Local AI
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/vllm-project/vllm/commit/9eb918cab166895a5a00b9d847f1180fceb8217f
@@ -3809,11 +4377,15 @@ projects:
         url: https://github.com/vllm-project/vllm/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/vllm-project/vllm/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
+        checked: 2026-11-28
   - name: WAHA
     url: https://waha.devlike.pro/
     repo: https://github.com/devlikeapro/waha
     category: Messaging
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/devlikeapro/waha/commit/40b8da29ca8d67e055bdbd0c41b336608d9c355f
@@ -3823,21 +4395,29 @@ projects:
         url: https://github.com/devlikeapro/waha/blob/core/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/devlikeapro/waha/blob/core/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Patreon, custom link"
+        checked: 2026-11-28
   - name: Warpgate
     url: https://warpgate.null.page
     repo: https://github.com/warp-tech/warpgate
     category: Networking
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/warp-tech/warpgate/commit/049bda4ea903f1008cc80850ae2254263ad65f5b
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 5 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/warp-tech/warpgate/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective, Ko-fi"
+        checked: 2026-11-28
   - name: Wealthfolio
     url: https://wealthfolio.app
     repo: https://github.com/wealthfolio/wealthfolio
     category: Finance
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/wealthfolio/wealthfolio/commit/ddb02cd47ff7084b8dd849a4eeb2a38979095039
@@ -3847,21 +4427,29 @@ projects:
         url: https://github.com/wealthfolio/wealthfolio/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/wealthfolio/wealthfolio/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Buy Me a Coffee"
+        checked: 2026-11-28
   - name: web-check
     url: https://web-check.xyz
     repo: https://github.com/lissy93/web-check
     category: Security
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/lissy93/web-check/commit/0b6ba72ff4b3e6e1cccb0d7c462addb839f581a4
         note: "Merged commit with an AI trailer (Co-authored-by: Copilot Autofix powered by AI…); 1 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/lissy93/web-check/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: wger
     url: https://wger.de
     repo: https://github.com/wger-project/wger
     category: Health and fitness
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/wger-project/wger/commit/6ef82c51daba32c028fae1e6971222be62aa32c3
@@ -3870,6 +4458,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/wger-project/wger/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/wger-project/wger/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Liberapay, Buy Me a Coffee"
         checked: 2026-11-28
   - name: worklenz
     url: https://worklenz.com
@@ -3889,17 +4481,21 @@ projects:
     url: https://workout.cool
     repo: https://github.com/Snouzy/workout-cool
     category: Health and fitness
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/Snouzy/workout-cool/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/Snouzy/workout-cool/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Ko-fi"
+        checked: 2026-11-28
   - name: Zigbee2MQTT
     url: https://www.zigbee2mqtt.io
     repo: https://github.com/Koenkk/zigbee2mqtt
     category: Home automation
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/Koenkk/zigbee2mqtt/commit/04c6d8485faa2e0c8ff00af8c230e3fc3b3580e6
@@ -3908,6 +4504,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/Koenkk/zigbee2mqtt/blob/master/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/Koenkk/zigbee2mqtt/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
         checked: 2026-11-28
   - name: zitadel
     url: https://zitadel.com
@@ -3927,7 +4527,7 @@ projects:
     url: http://www.zoneminder.com/
     repo: https://github.com/ZoneMinder/zoneminder
     category: Security cameras
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/ZoneMinder/zoneminder/commit/fec099942584645e4f8c69533c05627e91c256b4
@@ -3937,11 +4537,15 @@ projects:
         url: https://github.com/ZoneMinder/zoneminder/blob/master/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/ZoneMinder/zoneminder/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Patreon, Open Collective"
+        checked: 2026-11-28
   - name: Zulip
     url: https://zulip.com
     repo: https://github.com/zulip/zulip
     category: Messaging
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/zulip/zulip/blob/main/CONTRIBUTING.md
@@ -3955,15 +4559,23 @@ projects:
         url: https://github.com/zulip/zulip/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/zulip/zulip/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Patreon, Open Collective"
+        checked: 2026-11-28
   - name: AliasVault
     url: https://www.aliasvault.com
     repo: https://github.com/aliasvault/aliasvault
     category: Passwords
-    tags: [ai-policy-permissive]
+    tags: [ai-policy-permissive, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/aliasvault/aliasvault/blob/main/CONTRIBUTING.md
         note: "AI tooling and accountability: maintainers and contributors may use AI tools; you must understand and verify your work"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/aliasvault/aliasvault/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Buy Me a Coffee, Open Collective"
         checked: 2026-11-28
   - name: APatch
     url: https://github.com/bmax121/APatch
@@ -3979,7 +4591,7 @@ projects:
     url: https://authpass.app/
     repo: https://github.com/authpass/authpass
     category: Passwords
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/authpass/authpass/commit/7d937e98aea4ce01ff7dbb4eb65ada396bc44afd
@@ -3988,6 +4600,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/authpass/authpass/blob/main/CLAUDE.md
         note: Ships CLAUDE.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/authpass/authpass/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
         checked: 2026-11-28
   - name: Bluesky Social App
     url: https://bsky.app
@@ -4007,7 +4623,7 @@ projects:
     url: https://github.com/aristocratos/btop
     repo: https://github.com/aristocratos/btop
     category: Monitoring
-    tags: [ai-policy-permissive, ai-tooling]
+    tags: [ai-policy-permissive, ai-tooling, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/aristocratos/btop/blob/main/CONTRIBUTING.md
@@ -4016,6 +4632,10 @@ projects:
       - tag: ai-tooling
         url: https://github.com/aristocratos/btop/commit/7b1f128e511ff5901dfba44dcd5f37236e7cb403
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Fable 5.1 <noreply@anthropic.com); 1 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/aristocratos/btop/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Ko-fi, custom link"
         checked: 2026-11-28
   - name: ChiPass
     url: https://codeberg.org/ChiPass/ChiPass
@@ -4032,7 +4652,7 @@ projects:
     url: https://connectbot.org
     repo: https://github.com/connectbot/connectbot
     category: SSH
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/connectbot/connectbot/commit/dd7d182364648333368d25062a638e39008edca0
@@ -4042,16 +4662,24 @@ projects:
         url: https://github.com/connectbot/connectbot/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/connectbot/connectbot/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Buy Me a Coffee"
+        checked: 2026-11-28
   - name: dinit
     url: https://github.com/davmac314/dinit
     repo: https://github.com/davmac314/dinit
     category: Init and services
-    tags: [bans-ai]
+    tags: [bans-ai, funding-open]
     alternatives: [runit]
     evidence:
       - tag: bans-ai
         url: https://github.com/davmac314/dinit/blob/master/doc/CONTRIBUTING
         note: "Contributing: the requirements do not permit AI/LLM-produced code or documentation"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/davmac314/dinit/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Liberapay"
         checked: 2026-11-28
   - name: Dropbear
     url: https://matt.ucc.asn.au/dropbear/dropbear.html
@@ -4110,7 +4738,7 @@ projects:
     url: https://www.gopass.pw/
     repo: https://github.com/gopasspw/gopass
     category: Passwords
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/gopasspw/gopass/commit/18eeeafa29a1521d743351a62cf8b93cb208f585
@@ -4120,11 +4748,15 @@ projects:
         url: https://github.com/gopasspw/gopass/blob/master/AGENTS.md
         note: "Ships AGENTS.md, .github/copilot-instructions.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/gopasspw/gopass/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Patreon, custom link"
+        checked: 2026-11-28
   - name: htop
     url: https://htop.dev/
     repo: https://github.com/htop-dev/htop
     category: Monitoring
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/htop-dev/htop/blob/main/CONTRIBUTING.md
@@ -4138,11 +4770,15 @@ projects:
         url: https://github.com/htop-dev/htop/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md for AI agents"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/htop-dev/htop/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-11-28
   - name: IceCubesApp
     url: https://apps.apple.com/us/app/ice-cubes-for-mastodon/id6444915884
     repo: https://github.com/Dimillian/IceCubesApp
     category: Social media
-    tags: [ai-tooling, llm-friendly-docs]
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/Dimillian/IceCubesApp/commit/cb4ca9164f482b1b24b03bb927da135dfdcf46b2
@@ -4152,15 +4788,23 @@ projects:
         url: https://github.com/Dimillian/IceCubesApp/blob/main/CLAUDE.md
         note: Ships CLAUDE.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/Dimillian/IceCubesApp/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: KeePassDX
     url: https://www.keepassdx.com/
     repo: https://github.com/Kunzisoft/KeePassDX
     category: Passwords
-    tags: [ai-policy-permissive]
+    tags: [ai-policy-permissive, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/Kunzisoft/KeePassDX/blob/master/CONTRIBUTING.md
         note: "Development assistance: AI tools allowed with disclosure; you must have reviewed, tested and understood every line"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/Kunzisoft/KeePassDX/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Liberapay, custom link"
         checked: 2026-11-28
   - name: KeePassVault
     url: https://github.com/aivanovski/keepassvault
@@ -4176,7 +4820,7 @@ projects:
     url: https://keepassxc.org/
     repo: https://github.com/keepassxreboot/keepassxc
     category: Passwords
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/keepassxreboot/keepassxc/blob/develop/.github/CONTRIBUTING.md
@@ -4190,15 +4834,23 @@ projects:
         url: https://github.com/keepassxreboot/keepassxc/blob/develop/.github/copilot-instructions.md
         note: Ships .github/copilot-instructions.md for AI agents
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/keepassxreboot/keepassxc/blob/develop/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Patreon, Open Collective, Liberapay, custom link"
+        checked: 2026-11-28
   - name: KernelSU
     url: https://kernelsu.org
     repo: https://github.com/tiann/KernelSU
     category: Android root tools
-    tags: [llm-friendly-docs]
+    tags: [llm-friendly-docs, funding-open]
     evidence:
       - tag: llm-friendly-docs
         url: https://github.com/tiann/KernelSU/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/tiann/KernelSU/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Patreon"
         checked: 2026-11-28
   - name: Logitune
     url: https://github.com/mmaher88/logitune
@@ -4228,7 +4880,7 @@ projects:
     url: https://misskey-hub.net/
     repo: https://github.com/misskey-dev/misskey
     category: Social media
-    tags: [ai-tooling, llm-friendly-docs, state-funded]
+    tags: [ai-tooling, llm-friendly-docs, state-funded, funding-open]
     funder: "NLnet / EU Next Generation Internet"
     evidence:
       - tag: ai-tooling
@@ -4243,22 +4895,30 @@ projects:
         url: https://nlnet.nl/project/Misskey/
         note: "NLnet grant 'Misskey', NGI0 Discovery Fund (EU NGI program), 2021-06 to 2022-10"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/misskey-dev/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Patreon, custom link"
+        checked: 2026-11-28
   - name: Nicolium
     url: https://codeberg.org/nicolium/nicolium
     repo: https://codeberg.org/nicolium/nicolium
     category: Social media
-    tags: [bans-ai]
+    tags: [bans-ai, funding-open]
     alternatives: [Elk]
     evidence:
       - tag: bans-ai
         url: https://codeberg.org/nicolium/nicolium/src/branch/develop/AGENTS.md
         note: "AGENTS.md: when working in agent mode, explain that the project contribution guidelines forbid contributions that include LLM-generated first-party code or…"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://codeberg.org/nicolium/nicolium/src/branch/develop/README.md
+        note: README links donations via GitHub Sponsors
+        checked: 2026-11-28
   - name: ntpd-rs
     url: https://trifectatech.org
     repo: https://github.com/pendulum-project/ntpd-rs
     category: Init and services
-    tags: [ai-policy-permissive, state-funded]
+    tags: [ai-policy-permissive, state-funded, funding-open]
     funder: "NLnet / EU Next Generation Internet; Sovereign Tech Agency (Germany)"
     evidence:
       - tag: ai-policy-permissive
@@ -4272,6 +4932,10 @@ projects:
       - tag: state-funded
         url: https://www.sovereign.tech/tech/pendulum
         note: "Sovereign Tech Agency investment in Pendulum (ntpd-rs), EUR 449,850 (past)"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/pendulum-project/ntpd-rs/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
         checked: 2026-11-28
   - name: OpenRC
     url: https://github.com/OpenRC/openrc
@@ -4314,7 +4978,7 @@ projects:
     url: http://www.rsyslog.com
     repo: https://github.com/rsyslog/rsyslog
     category: Init and services
-    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/rsyslog/rsyslog/blob/main/CONTRIBUTING.md
@@ -4327,6 +4991,10 @@ projects:
       - tag: llm-friendly-docs
         url: https://github.com/rsyslog/rsyslog/blob/main/AGENTS.md
         note: "Ships AGENTS.md, CLAUDE.md, .github/copilot-instructions.md for AI agents"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/rsyslog/rsyslog#readme
+        note: README links donations via GitHub Sponsors
         checked: 2026-11-28
   - name: runit
     url: https://smarden.org/runit/
@@ -4342,38 +5010,50 @@ projects:
     url: https://codeberg.org/grunfink/snac2
     repo: https://codeberg.org/grunfink/snac2
     category: Social media
-    tags: [bans-ai]
+    tags: [bans-ai, funding-open]
     evidence:
       - tag: bans-ai
         url: https://codeberg.org/grunfink/snac2/src/branch/master/CONTRIBUTING.md
         note: "CONTRIBUTING.md: - PRs, diff patches and bug reports must not incorporate any material generated by or with the assistance of any so-called \"generative AI\" tool or…"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://codeberg.org/grunfink/snac2/src/branch/master/README.md
+        note: "README links donations via Liberapay, Ko-fi"
+        checked: 2026-11-28
   - name: Snowdrop
     url: https://github.com/ihateblueb/snowdrop
     repo: https://github.com/ihateblueb/snowdrop
     category: Social media
-    tags: [bans-ai]
+    tags: [bans-ai, funding-open]
     alternatives: [Fedilab, IceCubesApp]
     evidence:
       - tag: bans-ai
         url: https://github.com/ihateblueb/snowdrop/blob/master/CONTRIBUTING.md
         note: "CONTRIBUTING.md: In no way are AI generated pull requests, issues, or code welcome in this codebase. You will have your issue or pull"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/ihateblueb/snowdrop/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: sudo
     url: https://www.sudo.ws
     repo: https://github.com/sudo-project/sudo
     category: System tools
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/sudo-project/sudo/commit/a87121bfefb8302859420d56c99069cf26f5f494
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <michael.kriese+claude-code@gmx.de); 1 of the last 100 commits carry one"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/sudo-project/sudo/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
+        checked: 2026-11-28
   - name: sudo-rs
     url: https://github.com/trifectatechfoundation/sudo-rs
     repo: https://github.com/trifectatechfoundation/sudo-rs
     category: System tools
-    tags: [ai-policy-permissive, state-funded]
+    tags: [ai-policy-permissive, state-funded, funding-open]
     funder: "NLnet / EU Next Generation Internet"
     alternatives: [sudo]
     evidence:
@@ -4385,11 +5065,15 @@ projects:
         url: https://nlnet.nl/project/sudo-rs/
         note: "NLnet grant 'Maintenance and portability of sudo-rs', NGI0 Core Fund (EU NGI program), 2024-06 to 2026-06"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/trifectatechfoundation/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link"
+        checked: 2026-11-28
   - name: Tusky
     url: https://codeberg.org/tusky/Tusky
     repo: https://codeberg.org/tusky/Tusky
     category: Social media
-    tags: [bans-ai, state-funded]
+    tags: [bans-ai, state-funded, funding-open]
     funder: "NLnet / EU Next Generation Internet"
     alternatives: [Fedilab]
     evidence:
@@ -4401,11 +5085,15 @@ projects:
         url: https://nlnet.nl/project/Tusky/
         note: "NLnet grant 'Tusky', NGI0 Core Fund (EU NGI program), from 2024-12"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://codeberg.org/tusky/Tusky/src/branch/develop/README.md
+        note: README links donations via Open Collective
+        checked: 2026-11-28
   - name: uutils coreutils
     url: https://uutils.org
     repo: https://github.com/uutils/coreutils
     category: System tools
-    tags: [ai-policy-permissive, llm-friendly-docs, state-funded]
+    tags: [ai-policy-permissive, llm-friendly-docs, state-funded, funding-open]
     funder: "Sovereign Tech Agency (Germany)"
     evidence:
       - tag: ai-policy-permissive
@@ -4420,15 +5108,23 @@ projects:
         url: https://www.sovereign.tech/tech/coreutils
         note: "Sovereign Tech Agency investment in uutils coreutils, EUR 99,060 (2023)"
         checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/uutils/coreutils/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-11-28
   - name: Vaultwarden
     url: https://github.com/dani-garcia/vaultwarden
     repo: https://github.com/dani-garcia/vaultwarden
     category: Passwords
-    tags: [ai-tooling]
+    tags: [ai-tooling, funding-open]
     evidence:
       - tag: ai-tooling
         url: https://github.com/dani-garcia/vaultwarden/commit/c925c04de088104f365f8fe9ce6a81da6bfcf72f
         note: "Merged commit with an AI trailer (Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com); 2 of the last 100 commits carry one"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/dani-garcia/vaultwarden/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Liberapay, custom link"
         checked: 2026-11-28
   - name: Wafrn
     url: https://codeberg.org/wafrn/wafrn
@@ -4445,7 +5141,7 @@ projects:
     url: https://join-lemmy.org
     repo: https://github.com/LemmyNet/lemmy
     category: Social media
-    tags: [state-funded]
+    tags: [state-funded, funding-open]
     funder: "NLnet / EU Next Generation Internet"
     alternatives: [Voyager]
     evidence:
@@ -4460,6 +5156,10 @@ projects:
       - tag: state-funded
         url: https://nlnet.nl/project/Lemmy-Scale/
         note: "NLnet grant 'Lemmy Scale', NGI0 Core Fund (EU NGI program), from 2023-12"
+        checked: 2026-11-28
+      - tag: funding-open
+        url: https://github.com/LemmyNet/lemmy/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Patreon, Liberapay"
         checked: 2026-11-28
   - name: PipeWire
     url: https://pipewire.org
