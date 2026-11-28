@@ -4,7 +4,7 @@
 
 This is a short, adoptable standard for running a free software project that people actually want to contribute to: one that stays about the software, keeps the stress low, and doesn't slowly rot.
 
-Take as much of it as you like. It's CC0, so copy it into your repo, change the words, and don't credit us. If you adopt it, you can add the badge at the bottom.
+Take as much of it as you like. It's CC0, so copy it into your repo, change the words, and don't credit us. If you adopt it, you can add the [badge](#badge).
 
 ---
 
@@ -142,11 +142,13 @@ Funders have no say over the project's roadmap or decisions.
 
 ### Badge
 
-If your project passes the self-check, add this to your README:
+If your project passes the self-check, copy [`badges/low-cortisol.svg`](badges/low-cortisol.svg) into your repo (for example `.github/low-cortisol.svg`) and add it to your README:
 
 ```markdown
-[![low cortisol](https://img.shields.io/badge/cortisol-low-2e7d32)](https://git.beanie.zip/JustBeanie/chill-foss/src/branch/main/CHILL.md)
+[![cortisol: low](.github/low-cortisol.svg)](https://git.beanie.zip/JustBeanie/chill-foss/src/branch/main/CHILL.md)
 ```
+
+Listed in chill-foss? There's [`badges/chill-listed.svg`](badges/chill-listed.svg) too.
 
 ---
 

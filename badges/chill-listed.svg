@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="20" viewBox="0 0 153 20" role="img" aria-label="chill-foss: listed">
+<title>chill-foss: listed</title>
+<clipPath id="p"><rect width="153" height="20" rx="10"/></clipPath>
+<g clip-path="url(#p)">
+<rect width="96" height="20" fill="#2F4A3A"/>
+<rect x="96" width="57" height="20" fill="#4F8A8B"/>
+</g>
+<path d="M7 14 C6 9 9 5.5 15 5 C15.5 10.5 12 14 7 14 Z" fill="#6B8F71"/><path d="M7.5 13.5 L13 8" stroke="#2F4A3A" stroke-width="1.1" stroke-linecap="round"/>
+<g font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" text-anchor="middle">
+<text x="55.0" y="14" fill="#F4EFE6">chill-foss</text>
+<text x="124.5" y="14" fill="#FFFFFF" font-weight="bold">listed</text>
+</g>
+</svg>

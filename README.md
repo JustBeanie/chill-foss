@@ -1,6 +1,6 @@
-# chill-foss
+<p align="center"><img src="brand/banner.svg" alt="chill-foss: FOSS that won't raise your cortisol" width="760"></p>
 
-> Just trying to write some code and keep my cortisol low.
+<p align="center"><em>Just trying to write some code and keep my cortisol low.</em></p>
 
 Hi. I like free software. I like tools that work. I'd like to send a patch without first reading a 4,000-word manifesto about how I wrote it.
 
