@@ -93,7 +93,7 @@ Every tag on an entry needs at least one evidence link, and every link must be a
 |---|---|
 | `ai-policy-permissive` | The project's own contribution policy, `CONTRIBUTING` file, governance decision, or docs page |
 | `ai-features` | The project's docs, release notes, or source showing the feature |
-| `ai-tooling` | A config file in the repo (an AI review bot config, `AGENTS.md`, etc.) or a statement by a maintainer on the project's own channels |
+| `ai-tooling` | A config file in the repo (an AI review bot config, `AGENTS.md`, etc.), a statement by a maintainer on the project's own channels, or AI-credited commits that show the maintainers use AI (see below) |
 | `llm-friendly-docs` | A direct link to the file (`llms.txt`, `AGENTS.md`, `CLAUDE.md`, ...) |
 | `bans-ai` | The written policy itself: the policy file, a governance or council decision, or an official mailing-list announcement |
 | `vague-ai-policy` | The policy text containing the undefined criterion. Quote the catch-all in the note |
@@ -118,6 +118,7 @@ Each evidence item can say where it comes from with `source:`:
 The validator counts each URL once per tag. Most tags need one qualifying link in the default `project` category. These three tags also accept other source categories.
 
 - **`ai-tooling`** needs one qualifying project or community link. A repository config or a maintainer's statement in the project's official forum can meet this requirement.
+  AI-credited commits (`Co-authored-by` or `Assisted-by` an AI tool) count only when they show the *maintainers* use AI: either a commit **authored by one of the project's core contributors** (its top 10 by commits), or a pattern of **at least 3** in the last 100 commits. A single AI-assisted commit from an outside contributor doesn't qualify, and neither does a maintainer just merging one.
 - **`political-statement`** needs one qualifying project link or two qualifying community links. For example, a statement in the project's README counts in full, and a qualifying pinned forum post counts for half.
 - **`hostile-maintainers`** ordinarily needs at least two points of evidence and two separate incidents reported by at least two different people. Project links, community links, and qualifying public records count one point each. Personal posts by a maintainer count half a point each. A serious final court judgment can qualify through a [separate vote](#when-one-court-judgment-is-enough).
 
