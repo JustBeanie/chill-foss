@@ -24,13 +24,15 @@ Some people would rather their tools stay about the tools. The flag records that
 
 ## What counts as hostile maintainers?
 
-A documented pattern of maintainer conduct that harms contributors or disrupts participation. Examples include hostility, spam, breaking written project rules, and taking arbitrary action against good-faith contributions. Off-project illegal conduct counts when an official public finding establishes it and the conduct has a direct connection to the project. The flag requires at least two separate incidents reported by two different people. A public maintainer name or handle may be used when needed to verify the evidence. [Evidence and review rules](CONTRIBUTING.md#what-hostile-maintainers-means)
+A documented pattern of maintainer conduct that harms contributors or disrupts participation. Examples include hostility, spam, breaking written project rules, and taking arbitrary action against good-faith contributions. A qualifying public finding of illegal conduct by a maintainer can also count, even when the conduct was unrelated to the project. The flag requires at least two separate incidents reported by two different people. A public maintainer name or handle may be used when needed to verify the evidence. [Evidence and review rules](CONTRIBUTING.md#what-hostile-maintainers-means)
 
 Routine moderation can catch good-faith contributors by mistake. Review the context and require strong primary evidence of a repeated pattern before flagging arbitrary moderation.
 
 ## How long does a hostile-maintainers flag stay active?
 
-One year from the date the flag was added. If a new report comes in while the flag is active and another distinct incident is verified, the year restarts from the date the report was submitted. A flag can come off sooner when evidence shows the pattern or its connection to the project has ended. [Flag expiry rules](CONTRIBUTING.md#when-the-flag-expires)
+The standard term is one year from the date the flag was added. A report submitted while the flag is active starts a new year from its submission date once another distinct incident is verified. A flag can come off sooner when evidence shows the pattern or its connection to the project has ended. [Flag expiry rules](CONTRIBUTING.md#when-the-flag-expires)
+
+A flag supported by a qualifying public finding of illegal conduct stays active by default. Chill-foss maintainers vote anonymously on discretionary removal and publish the totals and outcome. [Public finding retention policy](CONTRIBUTING.md#retention-based-on-a-public-finding)
 
 ## What's a vague AI policy?
 
