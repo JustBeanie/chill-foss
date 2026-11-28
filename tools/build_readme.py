@@ -50,13 +50,14 @@ FUNDING_TAGS = {"funding-open", "funding-limited", "state-funded"}
 #   project   - the project's repo, website, docs, release notes, official announcements (default)
 #   community - project-run spaces: forum/Discourse, official chat, mailing list, official social accounts
 #   social    - individual maintainers' personal social media
-SOURCES = {"project": "", "community": "💬", "social": "📱"}
+#   public-record - official public finding of project-related illegal conduct
+SOURCES = {"project": "", "community": "💬", "social": "📱", "public-record": "⚖️"}
 # Per-tag weight of each source, and the total weight a tag needs. Tags not listed accept
 # project evidence only, and need one item. Each URL counts once.
 WEIGHTS = {
     "ai-tooling": ({"project": 1, "community": 1}, 1),
     "political-statement": ({"project": 1, "community": 0.5}, 1),
-    "hostile-maintainers": ({"project": 1, "community": 1, "social": 0.5}, 2),
+    "hostile-maintainers": ({"project": 1, "community": 1, "social": 0.5, "public-record": 1}, 2),
 }
 DEFAULT_WEIGHT = ({"project": 1}, 1)
 ENTRY_KEYS = {"name", "url", "repo", "category", "tags", "evidence", "funder", "note", "alternatives", "removal_request"}
@@ -504,13 +505,10 @@ def render(projects: list[dict]) -> str:
     hostile = sorted((p for p in projects if "hostile-maintainers" in p["tags"]), key=key)
     out.append("## Hostile maintainers\n")
     out.append(
-        "Nothing spikes cortisol like getting flamed, or quietly shut out, for a good-faith PR. "
-        "These projects have a documented pattern of hostility or arbitrary action toward "
-        f"contributors: at least {REPORTERS_MIN['hostile-maintainers']} separate incidents from "
-        f"{REPORTERS_MIN['hostile-maintainers']} or more different people, with proof weighing at "
-        f"least {WEIGHTS['hostile-maintainers'][1]:g} (project and community spaces count 1 each, "
-        "maintainers' personal social media 📱 counts ½). Every proof is archived. See the "
-        "[FAQ](FAQ.md#what-counts-as-hostile-maintainers).\n"
+        "These entries document a pattern of maintainer conduct that harms contributors or disrupts "
+        f"participation. Each flag needs at least {REPORTERS_MIN['hostile-maintainers']} separate incidents "
+        f"reported by different people and evidence weighing at least {WEIGHTS['hostile-maintainers'][1]:g}. "
+        "Qualifying public records are marked ⚖️. See the [evidence rules](CONTRIBUTING.md#what-hostile-maintainers-means).\n"
     )
     if hostile:
         out.append("| Project | Category | Labels | Reporters | Proof | Alternatives |")

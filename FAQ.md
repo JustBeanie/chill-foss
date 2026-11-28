@@ -24,7 +24,7 @@ Some people would rather their tools stay about the tools. The flag records that
 
 ## What counts as hostile maintainers?
 
-A documented pattern of maintainers, acting for the project, treating contributors badly: insults, public shaming, abusive replies, or arbitrary action such as closing, banning, or deleting good-faith work with no reason given. AI doesn't need to be involved. A rejection with a reason, a strict policy, or discretion used against spam doesn't count. It takes at least two incidents reported by at least two different people. Proof has to weigh at least 2: links in the project's own spaces count 1 each, and maintainers' personal social media counts ½. Every proof is archived, and entries don't name individuals. The bar is high on purpose, because this flag is about people's behavior, and getting it wrong would be unfair to them and bad for the list. Details are in [CONTRIBUTING](CONTRIBUTING.md#what-hostile-maintainers-means).
+A documented pattern of maintainer conduct that harms contributors or disrupts participation. Examples include hostility, spam, breaking written project rules, and taking arbitrary action against good-faith contributions. Off-project illegal conduct counts when an official public finding establishes it and the conduct has a direct connection to the project. The flag requires at least two separate incidents reported by two different people. A public maintainer name or handle may be used when needed to verify the evidence. [Evidence and review rules](CONTRIBUTING.md#what-hostile-maintainers-means)
 
 ## What's a vague AI policy?
 
