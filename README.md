@@ -47,13 +47,17 @@ Low cortisol, high vibes. These projects welcome AI and have **no flags on recor
 |---|---|---|
 | [Aider](https://aider.chat) ([source](https://github.com/Aider-AI/aider)) | Developer tools | <img src="badges/ai-features.svg" alt="AI features" height="20"> <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> |
 | [AmbleGPT](https://github.com/mhaowork/amblegpt) ([source](https://github.com/mhaowork/amblegpt)) | Security cameras | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
+| [Apache OpenOffice](https://www.openoffice.org) ([source](https://github.com/apache/openoffice)) | Office suites | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> |
 | [Blueman](https://blueman-project.github.io/blueman/) ([source](https://github.com/blueman-project/blueman)) | Networking | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> |
 | [Bun](https://bun.sh) ([source](https://github.com/oven-sh/bun)) | Web frameworks and runtimes | <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
+| [darktable](https://www.darktable.org) ([source](https://github.com/darktable-org/darktable)) | Photos and media | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
 | [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ([source](https://github.com/homeassistant-ai/ha-mcp)) | Home automation | <img src="badges/ai-features.svg" alt="AI features" height="20"> <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
 | [Home Assistant](https://www.home-assistant.io) ([source](https://github.com/home-assistant/core)) | Home automation | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 | [Home Assistant OIDC Auth](https://github.com/christiaangoossens/hass-oidc-auth) ([source](https://github.com/christiaangoossens/hass-oidc-auth)) | Home automation | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> |
+| [Hyprland](https://hypr.land) ([source](https://github.com/hyprwm/Hyprland)) | Desktop environments | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> |
 | [Immich](https://immich.app) ([source](https://github.com/immich-app/immich)) | Photos and media | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
 | [Jan](https://jan.ai) ([source](https://github.com/janhq/jan)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
+| [Ladybird](https://ladybird.org) ([source](https://github.com/LadybirdBrowser/ladybird)) | Browsers | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> |
 | [Linux kernel](https://www.kernel.org) ([source](https://git.kernel.org)) | Operating systems | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) ([source](https://github.com/ggml-org/llama.cpp)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> |
 | [llamafile](https://github.com/mozilla-ai/llamafile) ([source](https://github.com/mozilla-ai/llamafile)) | Local AI | <img src="badges/ai-features.svg" alt="AI features" height="20"> |
@@ -89,6 +93,18 @@ Projects with 2 or more different stress flags. Approach with a cup of chamomile
 | Project | Tags | Evidence | Flags |
 |---|---|---|---|
 | [openpilot](https://comma.ai/openpilot) ([source](https://github.com/commaai/openpilot)) | <img src="badges/ai-features.svg" alt="AI features" height="20"> | [1](https://github.com/commaai/openpilot "Driver-assistance system for 300+ cars, driven by models trained on fleet driving data") |  |
+
+### Browsers
+
+| Project | Tags | Evidence | Flags |
+|---|---|---|---|
+| [Ladybird](https://ladybird.org) ([source](https://github.com/LadybirdBrowser/ladybird)) | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> | [1](https://github.com/LadybirdBrowser/ladybird/blob/master/Documentation/CodePolicy.md#on-usage-of-ai-and-llms "Code policy: AI assistance is usually fine if the output meets project standards and doesn't replace understanding") |  |
+
+### Desktop environments
+
+| Project | Tags | Evidence | Flags |
+|---|---|---|---|
+| [Hyprland](https://hypr.land) ([source](https://github.com/hyprwm/Hyprland)) | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> | [1](https://github.com/hyprwm/.github/blob/main/policies/AI_USAGE.md "AI usage policy: whitelist allowing local AI-written patches with detailed disclosure; no autonomous agents or AI-written PR text") |  |
 
 ### Developer tools
 
@@ -131,6 +147,12 @@ Projects with 2 or more different stress flags. Approach with a cup of chamomile
 | [curl](https://curl.se) ([source](https://github.com/curl/curl)) | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> | [1](https://github.com/curl/curl/blob/master/docs/CONTRIBUTE.md "On AI use: code written with AI help can be accepted; AI use in security reports must be disclosed") | <img src="badges/state-funded.svg" alt="State funded" height="20"> |
 | [wifitui](https://github.com/shazow/wifitui) ([source](https://github.com/shazow/wifitui)) | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> | [1](https://github.com/shazow/wifitui/commit/c009bbe69d36cf211ca048abec3f1e5f01c62125 "Merged commit co-authored by the Google Jules AI agent") [2](https://github.com/shazow/wifitui/commit/1a13baba1ba9ab21031e94913bf16bac24f8570f "Second merged commit co-authored by Google Jules") |  |
 
+### Office suites
+
+| Project | Tags | Evidence | Flags |
+|---|---|---|---|
+| [Apache OpenOffice](https://www.openoffice.org) ([source](https://github.com/apache/openoffice)) | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> | [1](https://github.com/apache/openoffice/commit/f0df89bf03d66847bccc23fc0891443108567ec4 "Merged commit co-authored by Claude") |  |
+
 ### Operating systems
 
 | Project | Tags | Evidence | Flags |
@@ -145,6 +167,7 @@ Projects with 2 or more different stress flags. Approach with a cup of chamomile
 
 | Project | Tags | Evidence | Flags |
 |---|---|---|---|
+| [darktable](https://www.darktable.org) ([source](https://github.com/darktable-org/darktable)) | <img src="badges/ai-policy-permissive.svg" alt="Permissive AI policy" height="20"> <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> | [1](https://github.com/darktable-org/darktable/blob/master/CONTRIBUTING.md#ai-coding-agents "Contributing: AI coding agents welcome via AGENTS.md; you must be able to explain every line of an LLM-assisted patch") [2](https://github.com/darktable-org/darktable/commit/43419c7849e451e6c0e0fb16222376b1c76cc3f0 "Merged commit co-authored by the GitHub Copilot coding agent") [3](https://github.com/darktable-org/darktable/blob/master/AGENTS.md "Ships AGENTS.md and CLAUDE.md with build, test and style conventions for agents") |  |
 | [Immich](https://immich.app) ([source](https://github.com/immich-app/immich)) | <img src="badges/ai-features.svg" alt="AI features" height="20"> | [1](https://docs.immich.app/features/searching "Smart search powered by machine-learning models such as CLIP") |  |
 
 ### Productivity and file sync
@@ -198,8 +221,10 @@ Their project, their rules. These have a written policy rejecting AI-assisted co
 | [GNOME Software](https://apps.gnome.org/Software/) ([source](https://gitlab.gnome.org/GNOME/gnome-software)) | App stores | [1](https://gitlab.gnome.org/GNOME/gnome-software/-/blob/main/README.md "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project") | Help wanted |
 | [HyperbolaBSD](https://www.hyperbola.info/) | Operating systems | [1](https://wiki.hyperbola.info/doku.php?id=en:philosophy:reject_machinelearning "Official philosophy page rejecting machine learning and LLM use") | Help wanted |
 | [impala](https://github.com/pythops/impala) ([source](https://github.com/pythops/impala)) | Networking | [1](https://github.com/pythops/impala/blob/main/Readme.md "Contributing: strict no LLM") | Help wanted |
+| [Krita](https://krita.org) ([source](https://invent.kde.org/graphics/krita)) | Graphics and design | [1](https://invent.kde.org/graphics/krita/-/blob/master/README.md#ai-moratorium "AI moratorium: until the community decides, use of AI when working on Krita is not allowed (decision was due October 2026)") | Help wanted |
 | [libadwaita](https://gnome.pages.gitlab.gnome.org/libadwaita/) ([source](https://gitlab.gnome.org/GNOME/libadwaita)) | Libraries | [1](https://gitlab.gnome.org/GNOME/libadwaita/-/blob/main/CONTRIBUTING.md "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project") | Help wanted |
 | [libmanette](https://gitlab.gnome.org/GNOME/libmanette) ([source](https://gitlab.gnome.org/GNOME/libmanette)) | Libraries | [1](https://gitlab.gnome.org/GNOME/libmanette/-/blob/main/CONTRIBUTING.md "Use of generative AI: contributions generated by LLMs and chatbots are not allowed in any part of the project") | Help wanted |
+| [Libreboot](https://libreboot.org) ([source](https://codeberg.org/libreboot/lbmk)) | Firmware | [1](https://libreboot.org/news/clankers.html "AI Slop Reduction Policy (2026-11-20, extended 2026-11-26): Libreboot is against AI; its build system contains no AI code and will not") | Help wanted |
 | [Miasma](https://github.com/austin-weeks/miasma) ([source](https://github.com/austin-weeks/miasma)) | Security | [1](https://github.com/austin-weeks/miasma/blob/main/CONTRIBUTING.md "Contributing: AI-generated contributions are not allowed") | Help wanted |
 | [oryx](https://github.com/pythops/oryx) ([source](https://github.com/pythops/oryx)) | Networking | [1](https://github.com/pythops/oryx/blob/main/Readme.md#-contributing "Contributing: strict no LLM") | Help wanted |
 | [postmarketOS](https://postmarketos.org) ([source](https://gitlab.postmarketos.org/postmarketOS)) | Operating systems | [1](https://docs.nura.eco/policies-and-processes/development/ai-policy.html "AI policy: generative AI tools forbidden; AI-created contributions not accepted") | Help wanted |

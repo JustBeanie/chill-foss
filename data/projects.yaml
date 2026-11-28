@@ -920,3 +920,71 @@ projects:
         url: https://github.com/omacom/omarchy/blob/quattro/AGENTS.md
         note: "Ships AGENTS.md and CLAUDE.md with task guides for AI agents"
         checked: 2026-11-28
+  - name: Libreboot
+    url: https://libreboot.org
+    repo: https://codeberg.org/libreboot/lbmk
+    category: Firmware
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://libreboot.org/news/clankers.html
+        note: "AI Slop Reduction Policy (2026-11-20, extended 2026-11-26): Libreboot is against AI; its build system contains no AI code and will not"
+        checked: 2026-11-28
+  - name: Krita
+    url: https://krita.org
+    repo: https://invent.kde.org/graphics/krita
+    category: Graphics and design
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://invent.kde.org/graphics/krita/-/blob/master/README.md#ai-moratorium
+        note: "AI moratorium: until the community decides, use of AI when working on Krita is not allowed (decision was due October 2026)"
+        checked: 2026-11-28
+  - name: Apache OpenOffice
+    url: https://www.openoffice.org
+    repo: https://github.com/apache/openoffice
+    category: Office suites
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/apache/openoffice/commit/f0df89bf03d66847bccc23fc0891443108567ec4
+        note: Merged commit co-authored by Claude
+        checked: 2026-11-28
+  - name: darktable
+    url: https://www.darktable.org
+    repo: https://github.com/darktable-org/darktable
+    category: Photos and media
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/darktable-org/darktable/blob/master/CONTRIBUTING.md#ai-coding-agents
+        note: "Contributing: AI coding agents welcome via AGENTS.md; you must be able to explain every line of an LLM-assisted patch"
+        checked: 2026-11-28
+      - tag: ai-tooling
+        url: https://github.com/darktable-org/darktable/commit/43419c7849e451e6c0e0fb16222376b1c76cc3f0
+        note: Merged commit co-authored by the GitHub Copilot coding agent
+        checked: 2026-11-28
+      - tag: llm-friendly-docs
+        url: https://github.com/darktable-org/darktable/blob/master/AGENTS.md
+        note: "Ships AGENTS.md and CLAUDE.md with build, test and style conventions for agents"
+        checked: 2026-11-28
+  - name: Hyprland
+    url: https://hypr.land
+    repo: https://github.com/hyprwm/Hyprland
+    category: Desktop environments
+    tags: [ai-policy-permissive]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/hyprwm/.github/blob/main/policies/AI_USAGE.md
+        note: "AI usage policy: whitelist allowing local AI-written patches with detailed disclosure; no autonomous agents or AI-written PR text"
+        checked: 2026-11-28
+  - name: Ladybird
+    url: https://ladybird.org
+    repo: https://github.com/LadybirdBrowser/ladybird
+    category: Browsers
+    tags: [ai-policy-permissive]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/LadybirdBrowser/ladybird/blob/master/Documentation/CodePolicy.md#on-usage-of-ai-and-llms
+        note: "Code policy: AI assistance is usually fine if the output meets project standards and doesn't replace understanding"
+        checked: 2026-11-28
