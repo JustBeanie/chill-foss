@@ -150,7 +150,7 @@ Funding gets up to three labels, and they can be combined:
 
 If none of the three applies, the README shows **funding: none found**. That's computed, never written in the data, and "none found" isn't proof of none.
 
-`funding-open` and `funding-limited` are informational. They never count toward chill or high cortisol. `state-funded` is a flag.
+The catalog records private-sector and individual funding for context. The `funding-open` and `funding-limited` labels describe who can contribute. `state-funded` is the only funding flag.
 
 ## What `state-funded` means
 
