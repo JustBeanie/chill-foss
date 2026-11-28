@@ -33,7 +33,13 @@ FLAGS = {
     "political-statement": "Political statement",
     "hostile-maintainers": "Hostile maintainers",
 }
-TAGS = {**POSITIVE, **FLAGS}
+# Informational labels: shown everywhere, never count toward chill or high cortisol.
+NEUTRAL = {
+    "funding-open": "Open to donations",
+    "funding-limited": "Limits who can fund it",
+}
+TAGS = {**POSITIVE, **NEUTRAL, **FLAGS}
+FUNDING_TAGS = {"funding-open", "funding-limited", "state-funded"}
 
 # Evidence sources:
 #   project   - the project's repo, website, docs, release notes, official announcements (default)
@@ -61,19 +67,32 @@ URL_RE = re.compile(r"^https?://\S+$")
 
 
 EMPTY = "_Nothing here. Mellow is pleased._"
-HIGH_CORTISOL = "high-cortisol"  # computed, never written in the data
+# Computed labels, never written in the data
+HIGH_CORTISOL = "high-cortisol"
 HIGH_CORTISOL_MIN = 2
+LOW_CORTISOL = "low-cortisol"
+FUNDING_NONE = "funding-none"
+COMPUTED = {HIGH_CORTISOL: "High cortisol", LOW_CORTISOL: "Low cortisol", FUNDING_NONE: "No funding found"}
 
 
 def badge(tag: str) -> str:
-    label = "High cortisol" if tag == HIGH_CORTISOL else TAGS[tag]
+    label = COMPUTED.get(tag) or TAGS[tag]
     return f'<img src="badges/{tag}.svg" alt="{label}" height="20">'
 
 
+def is_chill(p: dict) -> bool:
+    return bool(set(p["tags"]) & POSITIVE.keys()) and not set(p["tags"]) & FLAGS.keys()
+
+
 def all_badges(p: dict) -> str:
-    """Every label on a project: positive tags first, then flags (plus computed high cortisol)."""
-    pos = " ".join(badge(t) for t in p["tags"] if t in POSITIVE)
-    return " ".join(x for x in (pos, flag_badges(p)) if x)
+    """Every label on a project: low cortisol, positive tags, funding labels, flags, high cortisol."""
+    parts = [badge(LOW_CORTISOL)] if is_chill(p) else []
+    parts += [badge(t) for t in p["tags"] if t in POSITIVE]
+    parts += [badge(t) for t in p["tags"] if t in NEUTRAL]
+    if not set(p["tags"]) & FUNDING_TAGS:
+        parts.append(badge(FUNDING_NONE))
+    flags = flag_badges(p)
+    return " ".join(x for x in (*parts, flags) if x)
 
 
 def flag_badges(p: dict) -> str:
@@ -235,7 +254,7 @@ def render(projects: list[dict]) -> str:
     by_name = {key(p): p for p in projects}
 
     chill = sorted(
-        (p for p in projects if set(p["tags"]) & POSITIVE.keys() and not set(p["tags"]) & FLAGS.keys()),
+        (p for p in projects if is_chill(p)),
         key=key,
     )
     out.append("## Chill projects\n")

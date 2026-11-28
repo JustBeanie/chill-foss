@@ -421,7 +421,7 @@ projects:
     url: https://gotosocial.org
     repo: https://codeberg.org/superseriousbusiness/gotosocial
     category: Social media
-    tags: [state-funded]
+    tags: [funding-open, funding-limited, state-funded]
     funder: "NLnet / EU Next Generation Internet; Swiss SERI"
     evidence:
       - tag: state-funded
@@ -436,6 +436,14 @@ projects:
         url: https://nlnet.nl/project/GoToSocial-1.0
         note: "NGI0 Commons Fund grant from 2025-10, with additional funding from the Swiss SERI"
         checked: 2026-11-27
+      - tag: funding-open
+        url: https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/README.md#sponsorship-funding
+        note: "Crowdfunding via Open Collective and Liberapay"
+        checked: 2026-11-28
+      - tag: funding-limited
+        url: https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/README.md#corporate-sponsorship
+        note: "Corporate sponsors must meet the team's ethical guidelines; the defense industry 'need not apply'"
+        checked: 2026-11-28
   - name: Spook
     url: https://spook.boo
     repo: https://github.com/frenck/spook

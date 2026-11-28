@@ -32,6 +32,9 @@ TAG_BADGES = {
     "political-statement": ("politics", "in repo", "#8E6C8A"),
     "hostile-maintainers": ("maintainers", "hostile", "#8B3A52"),
     "high-cortisol": ("cortisol", "high", "#2B2B2B"),
+    "funding-open": ("funding", "open", "#3E7F8C"),
+    "funding-limited": ("funding", "limited", "#7A5C99"),
+    "funding-none": ("funding", "none found", "#8A8A8A"),
 }
 # badges other projects can put in their own README
 ADOPTER_BADGES = {

@@ -28,9 +28,13 @@ A documented pattern of maintainers, acting for the project, treating contributo
 
 A written AI rule that can reject your work on grounds it never defines: "other indications" of AI, or merely "suspected" AI use. Plain "at our discretion" wording doesn't count, because projects need discretion to fight spam. When discretion gets used arbitrarily against real people, that falls under hostile maintainers, with proof from several people. You can't follow a rule you can't see. Strict but concrete rules, even outright bans, aren't vague. GNOME's extension guidelines show the difference well: four of their five warning signs are concrete and fair, and the fifth is a catch-all.
 
+## What do the funding labels mean?
+
+**Open:** anyone can donate. **Limited:** the project restricts who may fund it. **State:** a government or state-backed body funds it. A project can have any mix of the three. If we find none of them, it says "none found". Only state funding counts as a stress flag. The other two are there so you can see how a project is paid for.
+
 ## What are "chill projects" and "high cortisol"?
 
-Chill projects welcome AI and have no flags on record. High cortisol is the opposite end: two or more flags. Both are computed from the data, so they can't drift out of sync with the evidence.
+Chill projects welcome AI and have no flags on record, and they wear the **cortisol: low** badge. High cortisol is the opposite end: two or more flags. Both are computed from the data, so they can't drift out of sync with the evidence.
 
 ## Who's the capybara?
 

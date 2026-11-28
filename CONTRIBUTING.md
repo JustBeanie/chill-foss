@@ -17,6 +17,7 @@ Every rule here is for keeping cortisol low: for the people reading the list, fo
 | **2+ incidents from 2+ different people** for hostile maintainers | One bad day or one grudge isn't a pattern. Requiring independent reporters keeps this flag from becoming a weapon. |
 | **Discretion isn't vagueness** | Projects need "we may close anything" to fight spam. We only flag discretion when it's used arbitrarily against real people, and that takes proof. |
 | **Vague rules get flagged, strict ones don't** | A clear ban is something you can plan around. A rule you can't see coming ("other indications of AI") is the most stressful kind. |
+| **Funding labels are information, not judgement** | Open donations, limits on who can donate, or nothing found: it's useful to know who can pay for a project and who can't. Only state funding counts as a flag. |
 | **State funding is a fact, not an accusation** | Who pays is public record. We record it so you can decide what it means. We don't decide for you. |
 | **Alternatives must be unflagged list entries** | Suggesting a replacement that has its own problems just moves the stress somewhere else. |
 | **Computed sections (Chill, High cortisol)** | Nobody hand-picks the winners and losers. The data decides, so the labels can't drift from the evidence. |
@@ -60,6 +61,8 @@ Every tag on an entry needs at least one evidence link, and every link must be a
 | `llm-friendly-docs` | A direct link to the file (`llms.txt`, `AGENTS.md`, `CLAUDE.md`, ...) |
 | `bans-ai` | The written policy itself: the policy file, a governance or council decision, or an official mailing-list announcement |
 | `vague-ai-policy` | The policy text containing the undefined criterion. Quote the catch-all in the note |
+| `funding-open` | The project's `FUNDING.yml`, donate page, or sponsor page showing that anyone can give |
+| `funding-limited` | The project's own text restricting who may fund or sponsor it |
 | `state-funded` | The project's own sponsor or funding page, or the funder's published grant listing that names the project |
 | `political-statement` | The project's own site or repo (README, homepage banner, release notes), or its community spaces at lower weight. See [Evidence weight](#evidence-weight) |
 | `hostile-maintainers` | The project's own spaces, or maintainers' personal social media at lower weight. See [Evidence weight](#evidence-weight) |
@@ -114,6 +117,18 @@ Plain maintainer discretion ("we may close anything at our discretion") is **not
 A strict policy is fine when its criteria are concrete. "No unnecessary code", "no APIs that don't exist", "no leftover prompt comments" and even an outright ban are all clear rules. A project can carry both `bans-ai` and `vague-ai-policy` when its ban is enforced on suspicion.
 
 Quote the vague clause in the evidence note. The flag comes off when the policy replaces the catch-all with concrete criteria.
+
+## Funding labels
+
+Funding gets up to three labels, and they can be combined:
+
+- **`funding-open`:** anyone can donate. Evidence is the project's `FUNDING.yml`, donate page, or sponsor listing.
+- **`funding-limited`:** the project restricts who may fund it, for example by refusing sponsors from certain industries. Quote the restriction in the note.
+- **`state-funded`:** see below.
+
+If none of the three applies, the README shows **funding: none found**. That's computed, never written in the data, and "none found" isn't proof of none.
+
+`funding-open` and `funding-limited` are informational. They never count toward chill or high cortisol. `state-funded` is a flag.
 
 ## What `state-funded` means
 
