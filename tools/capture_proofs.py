@@ -37,8 +37,8 @@ DATA = ROOT / "data" / "projects.yaml"
 sys.path.insert(0, str(ROOT / "tools"))
 from build_readme import FLAGS  # noqa: E402
 
-PROOFS_WEB = "https://git.beanie.zip/JustBeanie/chill-foss-proofs/src/branch/main/proofs"
-UA = "Mozilla/5.0 (compatible; chill-foss-proofs/1.0; +https://git.beanie.zip/JustBeanie/chill-foss)"
+PROOFS_WEB = "https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs"
+UA = "Mozilla/5.0 (compatible; chill-foss-proofs/1.0; +https://github.com/JustBeanie/chill-foss)"
 BROWSERS = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
             r"C:\Program Files\Google\Chrome\Application\chrome.exe",
             "msedge", "google-chrome", "chromium", "chromium-browser"]

@@ -35,7 +35,7 @@ Keep it chill for the reviewer: one project per PR, no bulk dumps of dozens of e
 
 ## Where to contribute
 
-The canonical repository is on Forgejo at `git.beanie.zip/JustBeanie/chill-foss`. The GitHub copy is a read-only mirror, so issues and pull requests go to Forgejo.
+Browse the catalog and source files in the [GitHub mirror](https://github.com/JustBeanie/chill-foss). Maintainers handle issues and pull requests in the canonical Forgejo repository.
 
 ## How to add or change an entry
 

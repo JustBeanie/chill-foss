@@ -150,7 +150,7 @@ Funders have no say over the project's roadmap or decisions.
 If your project passes the self-check, copy [`badges/low-cortisol.svg`](badges/low-cortisol.svg) into your repo (for example `.github/low-cortisol.svg`) and add it to your README:
 
 ```markdown
-[![cortisol: low](.github/low-cortisol.svg)](https://git.beanie.zip/JustBeanie/chill-foss/src/branch/main/CHILL.md)
+[![cortisol: low](.github/low-cortisol.svg)](https://github.com/JustBeanie/chill-foss/blob/main/CHILL.md)
 ```
 
 Listed in chill-foss? There's [`badges/chill-listed.svg`](badges/chill-listed.svg) too.

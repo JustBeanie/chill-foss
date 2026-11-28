@@ -4281,7 +4281,6 @@ projects:
         note: "README: use of generative AI/LLMs is strictly forbidden for all contributions (rationale: Gentoo's AI policy)"
         checked: 2026-11-28
         archive: https://web.archive.org/web/20261128034907/https://github.com/OpenRC/openrc/blob/master/README.md
-        proof: https://git.beanie.zip/JustBeanie/chill-foss-proofs/src/branch/main/proofs/openrc/bans-ai-1
   - name: PieFed
     url: https://codeberg.org/rimu/pyfedi
     repo: https://codeberg.org/rimu/pyfedi
@@ -4650,7 +4649,7 @@ projects:
         checked: 2026-11-27
   - name: Droid-ify
     url: https://droidify.eu.org/
-    repo: https://codeberg.org/droidify/client
+    repo: https://github.com/Droid-ify/client
     category: App stores
     tags: [ai-policy-permissive]
     evidence:
