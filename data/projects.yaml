@@ -14,4 +14,332 @@
 #         url: https://primary-source
 #         note: What the link shows, in one line
 #         checked: 2026-11-27
-projects: []
+projects:
+  - name: Ollama
+    url: https://ollama.com
+    repo: https://github.com/ollama/ollama
+    category: Local AI
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/ollama/ollama
+        note: "README: run open models locally or in the cloud, with a REST API"
+        checked: 2026-11-27
+  - name: llama.cpp
+    url: https://github.com/ggml-org/llama.cpp
+    repo: https://github.com/ggml-org/llama.cpp
+    category: Local AI
+    tags: [ai-features, ai-policy-permissive]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/ggml-org/llama.cpp
+        note: "README: LLM inference in C/C++"
+        checked: 2026-11-27
+      - tag: ai-policy-permissive
+        url: https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md
+        note: "AI usage policy: AI-generated code is allowed with disclosure; the contributor owns every line"
+        checked: 2026-11-27
+  - name: Open WebUI
+    url: https://openwebui.com
+    repo: https://github.com/open-webui/open-webui
+    category: Local AI
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/open-webui/open-webui
+        note: "README: self-hosted AI interface for Ollama and OpenAI-compatible APIs"
+        checked: 2026-11-27
+  - name: Jan
+    url: https://jan.ai
+    repo: https://github.com/janhq/jan
+    category: Local AI
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/janhq/jan
+        note: "Repo: open source ChatGPT alternative that runs fully offline"
+        checked: 2026-11-27
+  - name: LocalAI
+    url: https://localai.io
+    repo: https://github.com/mudler/LocalAI
+    category: Local AI
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://localai.io
+        note: Self-hosted AI on your own hardware with OpenAI-compatible APIs
+        checked: 2026-11-27
+  - name: llamafile
+    url: https://github.com/mozilla-ai/llamafile
+    repo: https://github.com/mozilla-ai/llamafile
+    category: Local AI
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/mozilla-ai/llamafile
+        note: Distribute and run LLMs as a single executable file
+        checked: 2026-11-27
+  - name: Zed
+    url: https://zed.dev
+    repo: https://github.com/zed-industries/zed
+    category: Editors
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://zed.dev/docs/ai/overview
+        note: "Docs: agent panel, inline assistant, edit prediction, local models"
+        checked: 2026-11-27
+  - name: Aider
+    url: https://aider.chat
+    repo: https://github.com/Aider-AI/aider
+    category: Developer tools
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://aider.chat
+        note: AI pair programming in the terminal
+        checked: 2026-11-27
+      - tag: ai-tooling
+        url: https://aider.chat/HISTORY.html
+        note: Release notes record how much of each release Aider wrote itself
+        checked: 2026-11-27
+  - name: Home Assistant
+    url: https://www.home-assistant.io
+    repo: https://github.com/home-assistant/core
+    category: Home automation
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://www.home-assistant.io/integrations/openai_conversation/
+        note: LLM conversation agents and AI tasks for voice and automations
+        checked: 2026-11-27
+  - name: Immich
+    url: https://immich.app
+    repo: https://github.com/immich-app/immich
+    category: Photos and media
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://docs.immich.app/features/searching
+        note: Smart search powered by machine-learning models such as CLIP
+        checked: 2026-11-27
+  - name: Nextcloud
+    url: https://nextcloud.com
+    repo: https://github.com/nextcloud/server
+    category: Productivity and file sync
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://docs.nextcloud.com/server/latest/admin_manual/ai/index.html
+        note: "Admin manual AI section, including Nextcloud Assistant"
+        checked: 2026-11-27
+  - name: Svelte
+    url: https://svelte.dev
+    repo: https://github.com/sveltejs/svelte
+    category: Web frameworks and runtimes
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://svelte.dev/llms.txt
+        note: Official llms.txt with full and condensed docs for LLMs
+        checked: 2026-11-27
+  - name: Bun
+    url: https://bun.sh
+    repo: https://github.com/oven-sh/bun
+    category: Web frameworks and runtimes
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://bun.sh/llms.txt
+        note: Official llms.txt linking the docs as Markdown
+        checked: 2026-11-27
+  - name: Next.js
+    url: https://nextjs.org
+    repo: https://github.com/vercel/next.js
+    category: Web frameworks and runtimes
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://nextjs.org/llms.txt
+        note: Official llms.txt pointing to full docs for LLMs
+        checked: 2026-11-27
+  - name: Linux kernel
+    url: https://www.kernel.org
+    repo: https://git.kernel.org
+    category: Operating systems
+    tags: [ai-policy-permissive]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://docs.kernel.org/process/generated-content.html
+        note: "Guidelines for tool-generated content: allowed, with transparency expected"
+        checked: 2026-11-27
+  - name: curl
+    url: https://curl.se
+    repo: https://github.com/curl/curl
+    category: Networking
+    tags: [ai-policy-permissive, state-funded]
+    funder: Sovereign Tech Agency (Germany)
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/curl/curl/blob/master/docs/CONTRIBUTE.md
+        note: "On AI use: code written with AI help can be accepted; AI use in security reports must be disclosed"
+        checked: 2026-11-27
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/curl
+        note: "Sovereign Tech Agency investment, EUR 195,000, 2022-2023"
+        checked: 2026-11-27
+  - name: CPython
+    url: https://www.python.org
+    repo: https://github.com/python/cpython
+    category: Programming languages
+    tags: [ai-policy-permissive, state-funded]
+    funder: "Sovereign Tech Agency (Germany), via the PSF"
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://devguide.python.org/getting-started/ai-tools/index.html
+        note: "Devguide: AI tools permitted; disclosure appreciated but not required"
+        checked: 2026-11-27
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/python-software-foundation
+        note: "Sovereign Tech Agency grant to the PSF for securing CPython and PyPI, EUR 86,000, 2025-2026"
+        checked: 2026-11-27
+  - name: Gentoo
+    url: https://www.gentoo.org
+    category: Operating systems
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://wiki.gentoo.org/wiki/Project:Council/AI_policy
+        note: "Council policy (2024-04-14): contributions made with AI assistance are forbidden"
+        checked: 2026-11-27
+  - name: QEMU
+    url: https://www.qemu.org
+    repo: https://gitlab.com/qemu-project/qemu
+    category: Virtualization
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://www.qemu.org/docs/master/devel/code-provenance.html
+        note: "Code provenance: declines contributions believed to include AI-generated content"
+        checked: 2026-11-27
+  - name: Servo
+    url: https://servo.org
+    repo: https://github.com/servo/servo
+    category: Browsers
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://book.servo.org/policy/ai-usage.html
+        note: "AI usage policy: LLM-generated content not allowed in issues, PRs, code, or docs"
+        checked: 2026-11-27
+  - name: Asahi Linux
+    url: https://asahilinux.org
+    repo: https://github.com/AsahiLinux
+    category: Operating systems
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://asahilinux.org/llm-policy/
+        note: "Generative AI policy: material contributions using generative AI are broadly forbidden"
+        checked: 2026-11-27
+  - name: postmarketOS
+    url: https://postmarketos.org
+    repo: https://gitlab.postmarketos.org/postmarketOS
+    category: Operating systems
+    tags: [bans-ai]
+    evidence:
+      - tag: bans-ai
+        url: https://docs.nura.eco/policies-and-processes/development/ai-policy.html
+        note: "AI policy: generative AI tools forbidden; AI-created contributions not accepted"
+        checked: 2026-11-27
+  - name: OpenSSH
+    url: https://www.openssh.com/
+    category: Networking
+    tags: [state-funded]
+    funder: Sovereign Tech Agency (Germany)
+    evidence:
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/openssh
+        note: "Sovereign Tech Agency investment, EUR 200,000, 2022-2023"
+        checked: 2026-11-27
+  - name: systemd
+    url: https://systemd.io/
+    repo: https://github.com/systemd/systemd
+    category: Operating systems
+    tags: [state-funded]
+    funder: Sovereign Tech Agency (Germany)
+    evidence:
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/systemd-2025
+        note: "Sovereign Tech Agency investment, EUR 399,840, 2025-2026"
+        checked: 2026-11-27
+  - name: PHP
+    url: https://www.php.net
+    repo: https://github.com/php/php-src
+    category: Programming languages
+    tags: [state-funded]
+    funder: "Sovereign Tech Agency (Germany), via the PHP Foundation"
+    evidence:
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/php-2025
+        note: "Sovereign Tech Agency work commissioned via the PHP Foundation, EUR 223,680, 2025-2026"
+        checked: 2026-11-27
+  - name: GNOME
+    url: https://www.gnome.org
+    repo: https://gitlab.gnome.org/GNOME
+    category: Desktop environments
+    tags: [state-funded]
+    funder: Sovereign Tech Agency (Germany)
+    evidence:
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/gnome
+        note: "Sovereign Tech Agency investment, EUR 1,000,000, 2023-2024"
+        checked: 2026-11-27
+  - name: "Let's Encrypt"
+    url: https://letsencrypt.org
+    repo: https://github.com/letsencrypt
+    category: Networking
+    tags: [state-funded]
+    funder: Sovereign Tech Agency (Germany)
+    evidence:
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/lets-encrypt
+        note: "Sovereign Tech Agency investment, EUR 402,800, 2025-2026"
+        checked: 2026-11-27
+  - name: Rust
+    url: https://www.rust-lang.org
+    repo: https://github.com/rust-lang/rust
+    category: Programming languages
+    tags: [state-funded]
+    funder: "Sovereign Tech Agency (Germany), via the Rust Foundation"
+    evidence:
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/rust-foundation
+        note: "Sovereign Tech Agency investment in the Rust Foundation, EUR 826,957, 2025-2027"
+        checked: 2026-11-27
+  - name: F-Droid
+    url: https://f-droid.org
+    repo: https://gitlab.com/fdroid
+    category: App stores
+    tags: [state-funded]
+    funder: Open Technology Fund (US); NLnet / EU Next Generation Internet
+    evidence:
+      - tag: state-funded
+        url: https://www.opentech.fund/projects-we-support/supported-projects/f-droid-sustainability/
+        note: "Open Technology Fund support, USD 396,044 to date, 2025"
+        checked: 2026-11-27
+      - tag: state-funded
+        url: https://nlnet.nl/project/F-Droid-App
+        note: "NLnet grant from the EU Next Generation Internet programme, 2025-2026"
+        checked: 2026-11-27
+  - name: Tor Project
+    url: https://www.torproject.org
+    repo: https://gitlab.torproject.org
+    category: Privacy
+    tags: [state-funded]
+    funder: US Department of State (DRL); Open Technology Fund (US)
+    evidence:
+      - tag: state-funded
+        url: https://www.torproject.org/about/sponsors/
+        note: "Tor's own sponsors page lists the US State Department (DRL) and the Open Technology Fund"
+        checked: 2026-11-27
