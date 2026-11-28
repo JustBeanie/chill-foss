@@ -65,7 +65,7 @@ If the report includes private information, contact a maintainer directly and ke
 
 ### Review and publish a correction
 
-Maintainers check the disputed entry against its cited evidence, current primary sources, and the [evidence rules](#evidence-rules). Use current sources for current policies and date historical claims. When sources conflict, keep only the claim the evidence can support. Correct or remove unsupported claims promptly, including flags that no longer apply.
+Maintainers review disputed entries and may also recheck listings or previously removed projects on their own initiative. Check the cited evidence and current primary sources against the [evidence rules](#evidence-rules). Use current sources for current policies and date historical claims. When sources conflict, keep only the claim the evidence can support. Correct or remove unsupported claims promptly, including flags that no longer apply.
 
 Update `data/projects.yaml`, refresh the `checked:` date for evidence you verify, and regenerate the README. Review entries that link to the corrected project as an alternative when the correction affects its eligibility or suitability.
 
@@ -233,6 +233,8 @@ If a public finding cited in the catalog is retracted, overturned, or otherwise 
 
 Correct any unsupported claim under the [corrections policy](#corrections-policy). If no qualifying public finding remains after the correction, apply the standard flag and expiry rules to the remaining evidence.
 
+Maintainers may recheck a flag on their own initiative. Check whether the finding still stands, the person's role in the project, and whether the conduct still matters to users or contributors.
+
 ## Alternatives
 
 Any flagged entry can list `alternatives:`, which are names of other entries in this list that do the same job and carry no flags. The generator rejects an alternative that isn't in the list or is flagged itself. To suggest a new alternative, add it as an entry first, with its own evidence.
@@ -251,7 +253,7 @@ We remove a listing only when a maintainer of the listed project requests remova
 
 If the request identifies an inaccurate flag, apply the corrections policy before checking whether the project meets the removal threshold.
 
-Removal is available once. A project that returns under the usual listing criteria gets a permanent `readded` flag that counts toward High cortisol. [Listing criteria](FAQ.md#what-gets-listed)
+An approved removal relies on the project meeting the Chill threshold. A removed project is eligible to return only when current evidence supports a flag and it meets the usual listing criteria. Removal is available once. A returning project gets a permanent `readded` flag that counts toward High cortisol. [Listing criteria](FAQ.md#what-gets-listed)
 
 When approving a removal, delete the entry and append its `name`, `url`, optional `repo`, and GitHub issue URL as `request` to `removals:` in `data/projects.yaml`. Keep earlier removal records in place. When relisting a project, the generator matches its previous name or source. If both changed, use `removal_request:` on the relisted entry to link the original request.
 

@@ -15,7 +15,7 @@ The catalog tracks these **stress flags**.
 - 🏛️ **State funded:** a government or state-backed body has funded the project. Public grants serve the funder’s policy goals and can shape which work a project prioritizes.
 - 😤 **Hostile maintainers:** a documented pattern of conduct that harms contributors or disrupts participation, including hostility, spam, or breaking project rules. A serious final public court judgment can also qualify on its own after a maintainer vote. Off-project conduct can count when it could reasonably affect someone's decision to trust, use, or participate in the project. [Evidence rules](CONTRIBUTING.md#what-hostile-maintainers-means)
 - 📢 **Politics in the repo:** a political message that has nothing to do with the software. On the project's own site or README it counts fully. In its community spaces (forum, official chat, official social accounts) it counts for less and is marked 💬, because what a project allows there says something too. Any cause, any side. I'm here for the code.
-- 🔁 **Readded:** the project returned after an approved removal request. The listing keeps this flag, and removal is available once.
+- 🔁 **Readded:** the project returned after an approved removal because current evidence supported a flag. The listing keeps `readded`, and removal is available once.
 
 Private-sector and individual funding are informational because the terms and influence of those arrangements vary widely.
 
@@ -45,7 +45,7 @@ Found an inaccurate or outdated entry? See the [corrections policy](CONTRIBUTING
 | <img src="badges/state-funded.svg" alt="State funded" height="20"> | Receives grants from a government or state-backed body |
 | <img src="badges/political-statement.svg" alt="Political statement" height="20"> | The project's own site, README, or release notes carry a political message unrelated to the software |
 | <img src="badges/hostile-maintainers.svg" alt="Hostile maintainers" height="20"> | A documented pattern of qualifying maintainer conduct or an approved standalone court judgment |
-| <img src="badges/readded.svg" alt="Readded" height="20"> | Returned after an approved removal request. Counts toward High cortisol |
+| <img src="badges/readded.svg" alt="Readded" height="20"> | Returned after an approved removal because evidence supported a flag. Counts toward High cortisol |
 | <img src="badges/low-cortisol.svg" alt="Low cortisol" height="20"> | Free and open source project with zero flags on record. Computed |
 | <img src="badges/high-cortisol.svg" alt="High cortisol" height="20"> | Two or more of the flags above. Computed, never set by hand |
 
@@ -191,7 +191,7 @@ The table names the public funders and links to the evidence. See [why state fun
 
 ## Readded projects
 
-These projects returned to the catalog after an approved removal request.
+These projects returned after an approved removal because current evidence supported a flag.
 
 _Nothing here. Mellow is pleased._
 

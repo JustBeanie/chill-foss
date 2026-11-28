@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         A project maintainer can request removal when the listing has **zero flags**. An AI-neutral project qualifies. Maintainers review any disputed flags before checking eligibility.
-        Removal is available once. A project listed again under the usual criteria gets a permanent `readded` flag that counts toward High cortisol.
+        Removal is available once. A removed project can return only when current evidence supports a flag. It then gets the permanent `readded` flag that counts toward High cortisol.
         See the [removal policy](https://github.com/JustBeanie/chill-foss/blob/main/CONTRIBUTING.md#removing-a-project).
   - type: input
     id: project
