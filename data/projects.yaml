@@ -4577,3 +4577,22 @@ projects:
         url: https://opencollective.com/castopod
         note: "Open Collective offers public one-time or recurring contributions"
         checked: 2026-11-27
+  - name: Decidim
+    url: "https://decidim.org"
+    repo: "https://github.com/decidim/decidim"
+    category: Communication
+    tags: [state-funded, funding-open, ai-features]
+    funder: "Barcelona City Council; Government of Catalonia"
+    evidence:
+      - tag: state-funded
+        url: https://decidim.org/pdf/transparency-portal-en.pdf
+        note: "The association's transparency report lists public grants from Barcelona City Council and the Government of Catalonia"
+        checked: 2026-11-27
+      - tag: funding-open
+        url: https://opencollective.com/decidim
+        note: "Open Collective offers public one-time or recurring contributions"
+        checked: 2026-11-27
+      - tag: ai-features
+        url: https://docs.decidim.org/en/develop/services/aitools.html
+        note: "Decidim documents its optional AI tools for content moderation"
+        checked: 2026-11-27
