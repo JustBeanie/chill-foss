@@ -101,13 +101,13 @@ Each evidence item can say where it comes from with `source:`:
 | `social` | A maintainer's personal social media |
 | `public-record` | A public final court judgment or enforcement finding that establishes illegal conduct relevant to the project |
 
-Most tags accept `project` evidence only. Three take other sources at different weights. Each URL counts once, and a tag needs its total:
+The validator counts each URL once per tag. Most tags need one qualifying link in the default `project` category. These three tags also accept other source categories.
 
-| Tag | project | community | social | public-record | Needs |
-|---|---|---|---|---|---|
-| `ai-tooling` | 1 | 1 | — | — | 1 |
-| `political-statement` | 1 | ½ | — | — | 1 |
-| `hostile-maintainers` | 1 | 1 | ½ | 1 | 2 |
+- **`ai-tooling`** needs one qualifying project or community link. A repository config or a maintainer's statement in the project's official forum can meet this requirement.
+- **`political-statement`** needs one qualifying project link or two qualifying community links. For example, a statement in the project's README counts in full, and a qualifying pinned forum post counts for half.
+- **`hostile-maintainers`** needs at least two points of evidence. Project links, community links, and qualifying public records count one point each. Personal posts by a maintainer count half a point each. Reviewers also need at least two separate incidents reported by at least two different people.
+
+These weights apply to evidence for a single tag. The High cortisol label requires at least two distinct flags.
 
 The README marks community links with 💬, social links with 📱, and official public records with ⚖️.
 
