@@ -50,7 +50,7 @@ A written AI rule that can reject your work on grounds it never defines: "other 
 
 ## What do the funding labels mean?
 
-**Open:** anyone can donate. **Limited:** the project restricts who may fund it. **State:** a government or state-backed body funds it. A project can have any mix of the three. If we find none of them, it says "none found". Only state funding counts as a stress flag. The other two are there so you can see how a project is paid for.
+**Open:** anyone can donate. **Limited:** the project restricts who may fund it. **State:** a government or state-backed body has funded it. A listed grant can have ended. A project can have any mix of the three. If we find none of them, it says "none found". Only state funding counts as a stress flag. The other two are there so you can see how a project is paid for.
 
 ## What are "chill projects" and "high cortisol"?
 

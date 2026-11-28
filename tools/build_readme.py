@@ -359,7 +359,7 @@ def evidence_links(p: dict, tags: set[str]) -> str:
         if e.get("archive"):
             link += f"<sup>[🗄]({e['archive']} \"Archived copy\")</sup>"
         if e.get("proof"):
-            link += f"<sup>[📸]({e['proof']} \"Saved excerpt and screenshots\")</sup>"
+            link += f"<sup>[📸]({e['proof']} \"Saved excerpt and evidence card\")</sup>"
         if e.get("court_judgment_vote"):
             link += f"<sup>[Vote tally]({e['court_judgment_vote']})</sup>"
         links.append(link)
@@ -468,9 +468,8 @@ def render(projects: list[dict]) -> str:
     bans = sorted((p for p in projects if "bans-ai" in p["tags"]), key=key)
     out.append("## Bans AI contributions\n")
     out.append(
-        "Their project, their rules. These have a written policy rejecting AI-assisted "
-        "contributions outright, so check before you put in the work. A disclosure requirement "
-        "on its own is not a ban and is not listed here.\n"
+        "These projects have a written policy broadly rejecting contributions that contain "
+        "generative AI output. See the evidence for scope and exceptions.\n"
     )
     if bans:
         out.append("| Project | Category | Labels | Evidence | Alternatives |")
