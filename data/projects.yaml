@@ -307,7 +307,7 @@ projects:
         checked: 2026-11-27
   - name: Nura (formerly postmarketOS)
     url: https://nura.eco
-    repo: https://gitlab.postmarketos.org/postmarketOS
+    repo: https://gitlab.nura.eco/nura/pmaports
     category: Operating systems
     tags: [bans-ai, state-funded, funding-open]
     funder: "NLnet / EU Next Generation Internet"
