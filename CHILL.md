@@ -20,7 +20,7 @@ A low-cortisol project removes friction wherever it can. It sets a few calm rule
 
 ### 1. Judge the work, not the workflow
 
-Review a contribution on whether it's correct, tested, readable, and wanted. How someone wrote it (editor, language server, autocomplete, AI assistant) is their business. The contributor is responsible for every line, however it was produced.
+Review a contribution on whether it's correct, tested, readable, and wanted. How someone wrote it (editor, language server, autocomplete, AI assistant) is their business. **The contributor is responsible for every line, however it was produced.**
 
 Welcoming AI doesn't mean anything goes. AI makes it cheap to produce a huge diff, and a huge diff nobody can review is pure stress. Chill projects set limits on the **contribution**, not the tool.
 
