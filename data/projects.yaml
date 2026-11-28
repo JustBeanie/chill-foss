@@ -1,0 +1,17 @@
+# Source of truth for the README tables. After editing, run:
+#   python tools/build_readme.py
+#
+# Entry format:
+#   - name: Project name
+#     url: https://homepage
+#     repo: https://source-repo          # optional
+#     category: Category name            # free text; groups the Welcomes AI tables
+#     tags: [ai-features]                # see README "Tags"
+#     funder: Body name                  # required with state-funded, forbidden without
+#     note: Short factual note           # optional, shown in the funding table
+#     evidence:                          # at least one per tag
+#       - tag: ai-features
+#         url: https://primary-source
+#         note: What the link shows, in one line
+#         checked: 2026-11-27
+projects: []

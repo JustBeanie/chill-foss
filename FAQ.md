@@ -1,0 +1,33 @@
+# FAQ
+
+## What gets listed?
+
+Any free or open source project with a primary source showing at least one tag. See the tag table in the [README](README.md#tags) and the evidence rules in [CONTRIBUTING](CONTRIBUTING.md#evidence-rules).
+
+## Is this a response to the "AI-free" lists?
+
+Partly. Some lists catalog FOSS projects that use AI so people can avoid them. This one serves people who want the opposite: projects where AI tools are welcome. We borrowed the idea of evidence-linked entries, and nothing else. The data here was researched independently.
+
+## Why flag projects that ban AI?
+
+So contributors who use AI tools know before they spend time on a patch that will be rejected. The flag states the policy and links to it, and that's all. A ban is a legitimate choice for a project to make. The flag isn't a punishment, and it comes off as soon as the policy changes.
+
+## Why track funding?
+
+Who funds a project can influence what the project prioritizes, and that information is often spread across grant databases that few people read. Listing the funder in one place lets readers weigh it for themselves. The flag does **not** say that a project or its funder is doing anything wrong. Any note about a funder's influence must cite a concrete, primary source.
+
+## Does a project need to agree to be listed?
+
+No. Everything here comes from public, primary sources. If a project thinks an entry is wrong, open an issue or a PR with a better source and we'll fix it.
+
+## How do I get my project removed or unflagged?
+
+Open a PR linking to the source that shows the tag no longer applies. See [Removing a flag](CONTRIBUTING.md#removing-a-flag).
+
+## Can I use AI to contribute?
+
+Yes. See [CONTRIBUTING](CONTRIBUTING.md#ai-assisted-contributions-are-welcome).
+
+## Why CC0?
+
+A list is meant to be copied. Under CC0 you can reuse it anywhere without asking or crediting us.

@@ -1,0 +1,44 @@
+name: Check list
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * 1'
+jobs:
+  validate:
+    runs-on: lab-linux
+    env:
+      CI_SERVER: ${{ github.server_url }}
+      CI_REPOSITORY: ${{ github.repository }}
+      CI_COMMIT: ${{ github.sha }}
+      CI_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Fetch exact source
+        run: |
+          set -eu
+          umask 077
+          helper=$(mktemp)
+          trap 'rm -f "$helper"' EXIT
+          printf '%s\n' '#!/bin/sh' 'case "$1" in *Username*) echo x-access-token;; *) printf "%s\n" "$CI_TOKEN";; esac' > "$helper"
+          chmod 700 "$helper"
+          export GIT_ASKPASS="$helper" GIT_TERMINAL_PROMPT=0
+          work=$(mktemp -d)
+          printf 'LAB_SOURCE=%s\n' "$work" >> "$GITHUB_ENV"
+          cd "$work"
+          git init -q .
+          git remote add origin "$CI_SERVER/$CI_REPOSITORY.git"
+          git fetch -q --depth=1 origin "$CI_COMMIT"
+          git checkout -q --detach FETCH_HEAD
+      - name: Install PyYAML
+        run: |
+          set -eu
+          python3 -m venv "$LAB_SOURCE/.venv"
+          "$LAB_SOURCE/.venv/bin/pip" install --quiet pyyaml
+      - name: Validate data and README
+        run: cd "$LAB_SOURCE" && .venv/bin/python tools/build_readme.py --check
+      - name: Check links (informational)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: cd "$LAB_SOURCE" && .venv/bin/python tools/check_links.py
