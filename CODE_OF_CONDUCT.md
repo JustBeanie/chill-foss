@@ -2,7 +2,7 @@
 
 Keep it chill. ☕
 
-We're here to build software, so that's what we talk about. These rules cover how we treat each other in this project's spaces: issues, pull requests, discussions, and chat. That's it.
+We're here to build software, so that's what we talk about. These rules govern participation in this project's issues, pull requests, discussions, and chat.
 
 ## Be cool
 
@@ -17,19 +17,19 @@ We're here to build software, so that's what we talk about. These rules cover ho
 - No insults, threats, or personal attacks.
 - No harassment, pile-ons, or following people around to bug them.
 - No doxxing. Never share anyone's private info.
-- No deplatforming campaigns. Don't try to get someone kicked off this project, or any other platform, over things outside it.
+- No deplatforming campaigns. If someone exhibits documented hostile conduct, including qualifying off-project conduct, [file a conduct report](#if-somethings-off) so maintainers can review it. [How we determine hostile conduct](CONTRIBUTING.md#what-hostile-maintainers-means)
 - No spam, including bot or AI output nobody has read.
 - Leave outside causes and politics outside. This is a software project.
 
 ## Everyone's welcome
 
-You're judged by how you act here and nothing else. The rules are the same for everyone, maintainers included. What you do or believe outside this project is your business, and we'll never ban anyone for their views or for what they do elsewhere.
+The rules are the same for everyone, maintainers included. Moderation decisions can address conduct in project spaces and documented hostile conduct that meets the [off-project relevance standard](CONTRIBUTING.md#relevance-of-off-project-conduct).
 
 ## If something's off
 
 Open an issue titled "Conduct report", with as little detail as you like, and a maintainer will follow up privately.
 
-We start small: a friendly nudge, then a warning, then a time-out, and only then a ban. Bans are only ever for how someone acted here. We'll always tell you which rule it was about, and you can reply to talk it over.
+We start with a friendly nudge, then a warning, then a time-out, and only then a ban. We'll always tell you which rule it was about, and you can reply to talk it over.
 
 ---
 
