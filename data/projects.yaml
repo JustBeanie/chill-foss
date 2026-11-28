@@ -4672,3 +4672,17 @@ projects:
         url: https://github.com/element-hq/element-x-android/commit/a52f626c480ef9fc813b70c7caf84e435ea7799a
         note: "A commit that lets users change single-choice poll votes credits Claude as a co-author"
         checked: 2026-11-27
+  - name: NewPipe
+    url: https://newpipe.net/
+    repo: https://github.com/TeamNewPipe/NewPipe
+    category: Photos and media
+    tags: [ai-policy-permissive, funding-open]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/TeamNewPipe/NewPipe/blob/dev/.github/CONTRIBUTING.md#ai-policy
+        note: "The policy allows reviewed AI-assisted documentation and some bug fixes, with tighter rules for larger changes and PR or issue text"
+        checked: 2026-11-27
+      - tag: funding-open
+        url: https://newpipe-ev.de/donate/
+        note: "NewPipe e.V. accepts public donations that fund development"
+        checked: 2026-11-27
