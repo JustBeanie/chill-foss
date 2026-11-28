@@ -5556,3 +5556,8 @@ projects:
         url: https://github.com/flaresocialapp/Flare#features
         note: "Flare documents an optional in-app AI agent that can summarize posts and answer questions"
         checked: 2026-11-27
+  - name: Research Desk
+    url: https://github.com/JustBeanie/research-desk
+    category: Research and knowledge
+    tags: []
+    evidence: []
