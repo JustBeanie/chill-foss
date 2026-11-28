@@ -859,6 +859,7 @@ projects:
     category: Communication
     tags: [state-funded, llm-friendly-docs]
     funder: NLnet / EU Next Generation Internet
+    alternatives: [Element X (Android)]
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/JitsiMeet-E2E/
