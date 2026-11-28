@@ -264,6 +264,7 @@ projects:
     url: https://www.gentoo.org
     category: Operating systems
     tags: [bans-ai]
+    alternatives: [Omarchy]
     evidence:
       - tag: bans-ai
         url: https://wiki.gentoo.org/wiki/Project:Council/AI_policy
@@ -285,6 +286,7 @@ projects:
     category: Browsers
     tags: [bans-ai, state-funded]
     funder: "Sovereign Tech Agency (Germany)"
+    alternatives: [Ladybird]
     evidence:
       - tag: bans-ai
         url: https://book.servo.org/policy/ai-usage.html
@@ -360,6 +362,7 @@ projects:
     category: Desktop environments
     tags: [vague-ai-policy, state-funded]
     funder: Sovereign Tech Agency (Germany)
+    alternatives: [Hyprland, Omarchy]
     evidence:
       - tag: vague-ai-policy
         url: https://gjs.guide/extensions/review-guidelines/review-guidelines.html#extensions-must-not-be-ai-generated
@@ -545,6 +548,7 @@ projects:
     repo: https://gitlab.gnome.org/World/fractal
     category: Messaging
     tags: [bans-ai]
+    alternatives: [element-web]
     evidence:
       - tag: bans-ai
         url: https://gitlab.gnome.org/World/fractal/-/blob/main/CONTRIBUTING.md
@@ -595,6 +599,7 @@ projects:
     repo: https://git.skarnet.org/cgit/dnsfunnel/
     category: Networking
     tags: [bans-ai]
+    alternatives: [CoreDNS]
     evidence:
       - tag: bans-ai
         url: https://git.skarnet.org/cgit/dnsfunnel/tree/CONTRIBUTING
@@ -605,6 +610,7 @@ projects:
     repo: https://git.skarnet.org/cgit/tipidee/
     category: Web servers
     tags: [bans-ai]
+    alternatives: [Caddy, NGINX, Traefik]
     evidence:
       - tag: bans-ai
         url: https://git.skarnet.org/cgit/tipidee/tree/CONTRIBUTING
@@ -649,6 +655,7 @@ projects:
     repo: https://github.com/pythops/bluetui
     category: Networking
     tags: [bans-ai]
+    alternatives: [Blueman]
     evidence:
       - tag: bans-ai
         url: https://github.com/pythops/bluetui/blob/master/Readme.md
@@ -659,6 +666,7 @@ projects:
     repo: https://github.com/pythops/impala
     category: Networking
     tags: [bans-ai]
+    alternatives: [wifitui]
     evidence:
       - tag: bans-ai
         url: https://github.com/pythops/impala/blob/main/Readme.md
@@ -679,6 +687,7 @@ projects:
     repo: https://codeberg.org/NerdNextDoor/CoffeeBSD
     category: Operating systems
     tags: [bans-ai]
+    alternatives: [OpenBSD, MidnightBSD]
     evidence:
       - tag: bans-ai
         url: https://codeberg.org/NerdNextDoor/CoffeeBSD/commit/275a4620098c3c120b7a5219b356234b913cd2e2
@@ -688,6 +697,7 @@ projects:
     url: https://www.hyperbola.info/
     category: Operating systems
     tags: [bans-ai]
+    alternatives: [OpenBSD, MidnightBSD]
     evidence:
       - tag: bans-ai
         url: https://wiki.hyperbola.info/doku.php?id=en:philosophy:reject_machinelearning
@@ -891,6 +901,7 @@ projects:
     category: Search
     tags: [state-funded]
     funder: NLnet / EU Next Generation Internet
+    alternatives: [OpenSearch]
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/MeiliSearch/
@@ -940,6 +951,7 @@ projects:
     category: VPN
     tags: [state-funded]
     funder: Open Technology Fund (US)
+    alternatives: [nebula, headscale]
     evidence:
       - tag: state-funded
         url: https://www.opentech.fund/projects-we-support/supported-projects/openvpn/
@@ -986,6 +998,7 @@ projects:
     category: Time tracking
     tags: [state-funded]
     funder: NLnet / EU Next Generation Internet
+    alternatives: [Kimai, TimeTagger]
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Solidtime/
@@ -997,6 +1010,7 @@ projects:
     category: Email
     tags: [state-funded, bans-ai]
     funder: NLnet / EU Next Generation Internet
+    alternatives: [docker-mailserver, Mail-in-a-Box]
     evidence:
       - tag: state-funded
         url: https://nlnet.nl/project/Stalwart/
@@ -1123,6 +1137,7 @@ projects:
     repo: https://git.savannah.gnu.org/cgit/emacs.git
     category: Editors
     tags: [bans-ai]
+    alternatives: [Vim, Zed]
     evidence:
       - tag: bans-ai
         url: https://github.com/emacs-mirror/emacs/blob/master/AGENTS.md
@@ -1133,6 +1148,7 @@ projects:
     repo: https://github.com/pop-os/cosmic-epoch
     category: Desktop environments
     tags: [ai-tooling, bans-ai]
+    alternatives: [Omarchy, Hyprland]
     evidence:
       - tag: bans-ai
         url: https://github.com/pop-os/cosmic-epoch/blob/master/.github/PULL_REQUEST_TEMPLATE.md
@@ -1682,6 +1698,7 @@ projects:
     repo: https://github.com/9001/copyparty
     category: File management
     tags: [bans-ai]
+    alternatives: [FileBrowser Quantum, OpenList]
     evidence:
       - tag: bans-ai
         url: https://github.com/9001/copyparty/blob/hovudstraum/CONTRIBUTING.md
@@ -2158,6 +2175,7 @@ projects:
     repo: https://github.com/healthchecks/healthchecks
     category: DevOps
     tags: [bans-ai]
+    alternatives: [Uptime Kuma]
     evidence:
       - tag: bans-ai
         url: https://github.com/healthchecks/healthchecks/blob/master/CONTRIBUTING.md
@@ -3984,6 +4002,7 @@ projects:
     repo: https://codeberg.org/ChiPass/ChiPass
     category: Passwords
     tags: [bans-ai]
+    alternatives: [KeePassXC, KeePassDX]
     evidence:
       - tag: bans-ai
         url: https://codeberg.org/ChiPass/ChiPass/src/branch/main/CONTRIBUTING.md
@@ -4008,6 +4027,7 @@ projects:
     repo: https://github.com/davmac314/dinit
     category: Init and services
     tags: [bans-ai]
+    alternatives: [runit]
     evidence:
       - tag: bans-ai
         url: https://github.com/davmac314/dinit/blob/master/doc/CONTRIBUTING
@@ -4208,6 +4228,7 @@ projects:
     repo: https://codeberg.org/nicolium/nicolium
     category: Social media
     tags: [bans-ai]
+    alternatives: [IceCubesApp]
     evidence:
       - tag: bans-ai
         url: https://codeberg.org/nicolium/nicolium/src/branch/develop/AGENTS.md
@@ -4237,6 +4258,7 @@ projects:
     repo: https://github.com/OpenRC/openrc
     category: Init and services
     tags: [bans-ai]
+    alternatives: [runit]
     evidence:
       - tag: bans-ai
         url: https://github.com/OpenRC/openrc/blob/master/README.md
@@ -4311,6 +4333,7 @@ projects:
     repo: https://github.com/ihateblueb/snowdrop
     category: Social media
     tags: [bans-ai]
+    alternatives: [IceCubesApp]
     evidence:
       - tag: bans-ai
         url: https://github.com/ihateblueb/snowdrop/blob/master/CONTRIBUTING.md
@@ -4332,6 +4355,7 @@ projects:
     category: System tools
     tags: [ai-policy-permissive, state-funded]
     funder: "NLnet / EU Next Generation Internet"
+    alternatives: [sudo]
     evidence:
       - tag: ai-policy-permissive
         url: https://github.com/trifectatechfoundation/sudo-rs/blob/main/CONTRIBUTING.md
@@ -4347,6 +4371,7 @@ projects:
     category: Social media
     tags: [bans-ai, state-funded]
     funder: "NLnet / EU Next Generation Internet"
+    alternatives: [IceCubesApp]
     evidence:
       - tag: bans-ai
         url: https://codeberg.org/tusky/Tusky/src/branch/develop/CONTRIBUTING.md
