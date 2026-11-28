@@ -4489,3 +4489,26 @@ projects:
         url: https://opencollective.com/funkwhale
         note: "Open Collective offers public one-time or recurring contributions"
         checked: 2026-11-27
+  - name: Owncast
+    url: "https://owncast.online"
+    repo: "https://github.com/owncast/owncast"
+    category: Photos and media
+    tags: [state-funded, funding-open, ai-tooling, llm-friendly-docs]
+    funder: "NLnet / EU Next Generation Internet"
+    evidence:
+      - tag: state-funded
+        url: https://nlnet.nl/project/Owncast/
+        note: "EU-backed NGI0 Discovery grant for Owncast, 2021-06 to 2022-10"
+        checked: 2026-11-27
+      - tag: funding-open
+        url: https://opencollective.com/owncast
+        note: "Open Collective offers public monthly backer and sponsor tiers"
+        checked: 2026-11-27
+      - tag: ai-tooling
+        url: https://github.com/owncast/owncast/blob/develop/AGENTS.md
+        note: "The repository provides instructions for AI coding agents working on Owncast"
+        checked: 2026-11-27
+      - tag: llm-friendly-docs
+        url: https://github.com/owncast/owncast/blob/develop/AGENTS.md
+        note: "The repository publishes AGENTS.md with project commands and conventions"
+        checked: 2026-11-27
