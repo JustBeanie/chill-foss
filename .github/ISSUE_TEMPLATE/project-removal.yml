@@ -1,6 +1,7 @@
 name: Project removal request
 description: Request removal of a project you maintain when its listing meets the Chill threshold.
 title: "Removal request: "
+labels: ["removal request"]
 body:
   - type: markdown
     attributes:

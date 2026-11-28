@@ -36,7 +36,16 @@ Keep it chill for the reviewer: one project per PR, no bulk dumps of dozens of e
 
 ## Where to contribute
 
-Use [GitHub Issues](https://github.com/JustBeanie/chill-foss/issues/new/choose) for catalog corrections and removal requests. Maintainers apply changes in the canonical repository.
+Everything public happens on [GitHub](https://github.com/JustBeanie/chill-foss). Pick the form that fits:
+
+- **[Catalog correction](https://github.com/JustBeanie/chill-foss/issues/new?template=correction.yml):** something listed is wrong or out of date.
+- **[Suggest a project or a flag](https://github.com/JustBeanie/chill-foss/issues/new?template=suggestion.yml):** a project to add, a label or flag for one that's listed, or an alternative. No git needed.
+- **[Project removal request](https://github.com/JustBeanie/chill-foss/issues/new?template=project-removal.yml):** you maintain a listed project with zero flags.
+- **Code of Conduct problems:** use the [private conduct report form](CODE_OF_CONDUCT.md#if-somethings-off), never a public issue.
+
+Pull requests are welcome too. The GitHub repo is a mirror of the canonical repository, so a maintainer reviews your PR on GitHub, lands it in the canonical repository with your authorship kept, and closes the PR with a link to the commit.
+
+**Maintainers:** never merge on GitHub. The mirror force-pushes `main`, so a GitHub merge would be overwritten at the next sync. Land the change in the canonical repository, then close the GitHub PR or issue with a link.
 
 ## How to add or change an entry
 

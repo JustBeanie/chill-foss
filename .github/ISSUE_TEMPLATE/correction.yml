@@ -1,6 +1,7 @@
 name: Catalog correction
 description: Report inaccurate or outdated information in a chill-foss entry.
 title: "Correction: "
+labels: ["correction"]
 body:
   - type: markdown
     attributes:

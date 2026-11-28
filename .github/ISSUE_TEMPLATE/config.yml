@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private conduct report
+    url: https://docs.google.com/forms/d/e/1FAIpQLSdRp__V-rUN08Td-Bqqdirk8qtdTLdBj0O8YpvqqXzaCJfOhQ/viewform
+    about: Report a Code of Conduct problem privately. Keep conduct reports out of public issues.
+  - name: How listings and flags work
+    url: https://github.com/JustBeanie/chill-foss/blob/main/CONTRIBUTING.md
+    about: The evidence rules, corrections policy, and removal policy.

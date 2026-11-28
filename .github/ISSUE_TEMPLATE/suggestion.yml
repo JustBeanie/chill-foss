@@ -1,0 +1,51 @@
+name: Suggest a project or a flag
+description: Suggest a project to list, or a label or flag for one that's already listed. No git needed.
+title: "Suggestion: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. One project per issue, please. Every label needs a primary source: the project's own policy, docs, repo file, release notes, or a funder's published listing. Screenshots and social posts don't count on their own.
+        See the [evidence rules](https://github.com/JustBeanie/chill-foss/blob/main/CONTRIBUTING.md#evidence-rules).
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: Name and homepage or repository link.
+      placeholder: "Example: https://github.com/owner/project"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you suggesting?
+      options:
+        - Add a new project
+        - Add a label or flag to a listed project
+        - Suggest an alternative for a flagged project
+    validations:
+      required: true
+  - type: textarea
+    id: labels
+    attributes:
+      label: Labels or flags
+      description: Which labels apply (for example `ai-policy-permissive`, `bans-ai`, `state-funded`), or which project is the alternative.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Primary sources
+      description: One link per label, plus what each link shows. Archived copies (Wayback Machine) are welcome and required for politics, hostile-maintainer and funding-influence flags.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Before you submit
+      options:
+        - label: I checked the sources myself, and they say what I described.
+          required: true
+        - label: This is about the project, not about attacking an individual.
+          required: true
