@@ -12,11 +12,13 @@ The catalog tracks these **stress flags**.
 
 - 🚫 **Bans AI contributions:** a written policy rejects all AI-assisted work. Good to know before you spend a weekend on a patch.
 - 🌫️ **Vague AI rules:** a written AI policy that can reject your work on grounds it never defines, like "other indications of AI" or merely "suspected" use. Plain maintainer discretion is fine, because spam is real. Clear rules are fine, even strict ones. Rules you can't follow are not.
-- 🏛️ **State funded:** a government or state-backed body has funded the project. Grants can influence which work gets prioritized.
+- 🏛️ **State funded:** a government or state-backed body has funded the project. Public grants serve the funder’s policy goals and can shape which work a project prioritizes.
 - 😤 **Hostile maintainers:** a documented pattern of flaming contributors, or shutting them out arbitrarily, AI or not. It takes multiple incidents from multiple different people. Proof from the project's own spaces counts fully. Maintainers' personal social media counts, but for less, and is marked 📱.
 - 📢 **Politics in the repo:** a political message that has nothing to do with the software. On the project's own site or README it counts fully. In its community spaces (forum, official chat, official social accounts) it counts for less and is marked 💬, because what a project allows there says something too. Any cause, any side. I'm here for the code.
 
-Free and open source projects with zero flags qualify as **Chill**, including projects with a neutral stance on AI. Two or more flags earn the **high cortisol** badge.
+Private-sector and individual funding are informational because the terms and influence of those arrangements vary widely.
+
+Free and open source projects with zero flags qualify as **Chill**, including projects with a neutral stance on AI. **High cortisol** requires at least two distinct flags so the badge reflects multiple documented concerns.
 
 Running a project yourself? The **[Low-Cortisol Project Standard](CHILL.md)** is a copy-paste playbook for staying chill and not letting your repo rot.
 
@@ -49,7 +51,7 @@ Evidence links are numbered; hover one to see what it shows.
 
 ## High cortisol
 
-This badge requires at least 2 distinct flags so it reflects multiple concerns. The catalog computes it from the flags below.
+The catalog computes this badge from the recorded flags.
 
 | Project | Category | Labels | Alternatives |
 |---|---|---|---|

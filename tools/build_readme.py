@@ -277,10 +277,7 @@ def render(projects: list[dict]) -> str:
         (p for p in projects if len(set(p["tags"]) & FLAGS.keys()) >= HIGH_CORTISOL_MIN), key=key
     )
     out.append("## High cortisol\n")
-    out.append(
-        f"This badge requires at least {HIGH_CORTISOL_MIN} distinct flags so it reflects multiple "
-        "concerns. The catalog computes it from the flags below.\n"
-    )
+    out.append("The catalog computes this badge from the recorded flags.\n")
     if stressed:
         out.append("| Project | Category | Labels | Alternatives |")
         out.append("|---|---|---|---|")
