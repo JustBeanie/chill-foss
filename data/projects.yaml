@@ -4380,7 +4380,7 @@ projects:
     category: Social media
     tags: [bans-ai, state-funded]
     funder: "NLnet / EU Next Generation Internet"
-    alternatives: [IceCubesApp]
+    alternatives: [Fedilab]
     evidence:
       - tag: bans-ai
         url: https://codeberg.org/tusky/Tusky/src/branch/develop/CONTRIBUTING.md
