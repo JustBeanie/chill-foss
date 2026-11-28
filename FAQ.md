@@ -22,11 +22,11 @@ Some people would rather their tools stay about the tools. The flag records that
 
 ## What counts as hostile maintainers?
 
-A documented pattern of maintainers, acting for the project, treating contributors badly in the project's own spaces: insults, public shaming, abusive replies to good-faith work. A rejection or a strict policy doesn't count. Proof has to weigh at least 2: links in the project's own spaces count 1 each, and maintainers' personal social media counts ½. Every proof is archived, and entries don't name individuals. The bar is high on purpose, because this flag is about people's behavior, and getting it wrong would be unfair to them and bad for the list. Details are in [CONTRIBUTING](CONTRIBUTING.md#what-hostile-maintainers-means).
+A documented pattern of maintainers, acting for the project, treating contributors badly: insults, public shaming, abusive replies, or arbitrary action such as closing, banning, or deleting good-faith work with no reason given. AI doesn't need to be involved. A rejection with a reason, a strict policy, or discretion used against spam doesn't count. It takes at least two incidents reported by at least two different people. Proof has to weigh at least 2: links in the project's own spaces count 1 each, and maintainers' personal social media counts ½. Every proof is archived, and entries don't name individuals. The bar is high on purpose, because this flag is about people's behavior, and getting it wrong would be unfair to them and bad for the list. Details are in [CONTRIBUTING](CONTRIBUTING.md#what-hostile-maintainers-means).
 
 ## What's a vague AI policy?
 
-A written AI rule that can reject your work on grounds it never defines: "other indications" of AI, "suspected" AI use, or "at our discretion" with no criteria. You can't follow a rule you can't see. Strict but concrete rules, even outright bans, aren't vague. GNOME's extension guidelines show the difference well: four of their five warning signs are concrete and fair, and the fifth is a catch-all.
+A written AI rule that can reject your work on grounds it never defines: "other indications" of AI, or merely "suspected" AI use. Plain "at our discretion" wording doesn't count, because projects need discretion to fight spam. When discretion gets used arbitrarily against real people, that falls under hostile maintainers, with proof from several people. You can't follow a rule you can't see. Strict but concrete rules, even outright bans, aren't vague. GNOME's extension guidelines show the difference well: four of their five warning signs are concrete and fair, and the fifth is a catch-all.
 
 ## What are "chill projects" and "high cortisol"?
 

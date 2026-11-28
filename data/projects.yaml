@@ -549,7 +549,7 @@ projects:
         checked: 2026-11-28
       - tag: vague-ai-policy
         url: https://github.com/dns-inspector/dns-inspector/blob/app-store/.github/CONTRIBUTING.md#ai-generated-content
-        note: "Reserves the right to reject contributions where AI is 'suspected' to have been used, 'at our discretion', with no stated test"
+        note: "Rejects contributions where AI is merely 'suspected' to have been used, with no stated test for suspicion"
         checked: 2026-11-28
   - name: Cartero
     url: https://cartero.danirod.es/

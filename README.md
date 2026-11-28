@@ -9,9 +9,9 @@ This is a list of **free and open source projects that welcome AI**: permissive 
 Some projects have decided differently. That's fine, it's their project. I just like to know before I open the PR, so this list keeps a few factual **stress flags** too:
 
 - 🚫 **Bans AI contributions:** a written policy rejects all AI-assisted work. Good to know before you spend a weekend on a patch.
-- 🌫️ **Vague AI rules:** a written AI policy that can reject your work on grounds it never defines, like "other indications of AI" or "suspected" use. Clear rules are fine, even strict ones. Rules you can't follow are not.
+- 🌫️ **Vague AI rules:** a written AI policy that can reject your work on grounds it never defines, like "other indications of AI" or merely "suspected" use. Plain maintainer discretion is fine, because spam is real. Clear rules are fine, even strict ones. Rules you can't follow are not.
 - 🏛️ **State funded:** a government or state-backed body pays the bills. Public record, and worth knowing who's paying.
-- 😤 **Hostile maintainers:** a documented pattern of flaming contributors. Proof from the project's own spaces counts fully. Maintainers' personal social media counts, but for less, and is marked 📱.
+- 😤 **Hostile maintainers:** a documented pattern of flaming contributors, or shutting them out arbitrarily, AI or not. It takes multiple incidents from multiple different people. Proof from the project's own spaces counts fully. Maintainers' personal social media counts, but for less, and is marked 📱.
 - 📢 **Politics in the repo:** a political message that has nothing to do with the software. On the project's own site or README it counts fully. In its community spaces (forum, official chat, official social accounts) it counts for less and is marked 💬, because what a project allows there says something too. Any cause, any side. I'm here for the code.
 
 Two or more flags earn the **high cortisol** badge. Zero flags and a welcoming attitude earn a spot in **Chill projects**, which is where to start.
@@ -29,7 +29,7 @@ Every entry links to a primary source: a policy file, a docs page, release notes
 | <img src="badges/ai-tooling.svg" alt="AI tooling" height="20"> | Maintainers publicly use AI review, coding, or triage tools in the project |
 | <img src="badges/llm-friendly-docs.svg" alt="LLM-friendly docs" height="20"> | Ships `llms.txt`, `AGENTS.md`, or similar files meant for AI tools |
 | <img src="badges/bans-ai.svg" alt="Bans AI contributions" height="20"> | A written policy rejects AI-assisted contributions outright |
-| <img src="badges/vague-ai-policy.svg" alt="Vague AI policy" height="20"> | A written AI policy rejects contributions on grounds it doesn't define (catch-alls, "suspected" use, unexplained discretion) |
+| <img src="badges/vague-ai-policy.svg" alt="Vague AI policy" height="20"> | A written AI policy rejects contributions on grounds it doesn't define (catch-alls, "suspected" use) |
 | <img src="badges/state-funded.svg" alt="State funded" height="20"> | Receives grants from a government or state-backed body |
 | <img src="badges/political-statement.svg" alt="Political statement" height="20"> | The project's own site, README, or release notes carry a political message unrelated to the software |
 | <img src="badges/hostile-maintainers.svg" alt="Hostile maintainers" height="20"> | A documented pattern of hostility toward contributors in the project's own spaces, with at least 2 separate primary links |
@@ -208,11 +208,11 @@ Their project, their rules. These have a written policy rejecting AI-assisted co
 
 ## Vague AI rules
 
-Rules you can't follow are the most stressful kind. These projects have a written AI policy that can reject your work on grounds it never defines: "other indications", "suspected" use, "at our discretion". Strict rules with clear criteria don't land here. See the [FAQ](FAQ.md#whats-a-vague-ai-policy).
+Rules you can't follow are the most stressful kind. These projects have a written AI policy that can reject your work on grounds it never defines, like "other indications" of AI or merely "suspected" use. Strict rules with clear criteria don't land here, and neither does plain maintainer discretion, which projects need for fighting spam. See the [FAQ](FAQ.md#whats-a-vague-ai-policy).
 
 | Project | Category | The vague part | Alternatives |
 |---|---|---|---|
-| [DNS Inspector](https://github.com/dns-inspector/dns-inspector) ([source](https://github.com/dns-inspector/dns-inspector)) | Networking | [1](https://github.com/dns-inspector/dns-inspector/blob/app-store/.github/CONTRIBUTING.md#ai-generated-content "Reserves the right to reject contributions where AI is 'suspected' to have been used, 'at our discretion', with no stated test") | Help wanted |
+| [DNS Inspector](https://github.com/dns-inspector/dns-inspector) ([source](https://github.com/dns-inspector/dns-inspector)) | Networking | [1](https://github.com/dns-inspector/dns-inspector/blob/app-store/.github/CONTRIBUTING.md#ai-generated-content "Rejects contributions where AI is merely 'suspected' to have been used, with no stated test for suspicion") | Help wanted |
 | [GNOME](https://www.gnome.org) ([source](https://gitlab.gnome.org/GNOME)) | Desktop environments | [1](https://gjs.guide/extensions/review-guidelines/review-guidelines.html#extensions-must-not-be-ai-generated "Extension review: AI as a dev tool is allowed, but submissions with 'other indications of AI-generated output' are rejected, a criterion it doesn't define") | Help wanted |
 
 ## State funded
@@ -237,7 +237,7 @@ Who pays for a project is public record and worth knowing. This section records 
 
 ## Hostile maintainers
 
-Nothing spikes cortisol like getting flamed for a good-faith PR. These projects have a documented pattern of hostility toward contributors, with proof weighing at least 2: project and community spaces count 1 each, maintainers' personal social media (📱) counts ½. Every proof is archived. See the [FAQ](FAQ.md#what-counts-as-hostile-maintainers).
+Nothing spikes cortisol like getting flamed, or quietly shut out, for a good-faith PR. These projects have a documented pattern of hostility or arbitrary action toward contributors: at least 2 separate incidents from 2 or more different people, with proof weighing at least 2 (project and community spaces count 1 each, maintainers' personal social media 📱 counts ½). Every proof is archived. See the [FAQ](FAQ.md#what-counts-as-hostile-maintainers).
 
 _Nothing here. Mellow is pleased._
 

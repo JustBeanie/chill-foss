@@ -50,7 +50,10 @@ WEIGHTS = {
 DEFAULT_WEIGHT = ({"project": 1}, 1)
 ENTRY_KEYS = {"name", "url", "repo", "category", "tags", "evidence", "funder", "note", "alternatives"}
 EVIDENCE_KEYS = {"tag", "url", "note", "checked"}
-EVIDENCE_OPTIONAL = {"source", "archive"}
+EVIDENCE_OPTIONAL = {"source", "archive", "reporter"}
+# Tags that need independent corroboration: every item names a reporter (the forge handle of the
+# person affected or who witnessed it), and the tag needs this many different reporters.
+REPORTERS_MIN = {"hostile-maintainers": 2}
 # Tags whose evidence must carry an `archive:` snapshot URL (pages likely to change or vanish).
 ARCHIVE_REQUIRED = {"political-statement", "hostile-maintainers"}
 ARCHIVE_RE = re.compile(r"^https://(web\.archive\.org/web/\d{8,14}/|archive\.(?:ph|today|is)/)\S+$")
@@ -144,6 +147,8 @@ def validate(data) -> tuple[list[dict], list[str]]:
                 errors.append(f"{ew}: unknown key `{key}`")
             if e.get("archive") and not ARCHIVE_RE.match(str(e["archive"])):
                 errors.append(f"{ew}: `archive` must be a web.archive.org/web/<timestamp>/ or archive.ph URL")
+            if e.get("tag") in REPORTERS_MIN and not str(e.get("reporter") or "").strip():
+                errors.append(f"{ew}: `{e['tag']}` evidence needs a `reporter` (forge handle of who was affected or saw it)")
             if e.get("tag") in ARCHIVE_REQUIRED and not e.get("archive"):
                 errors.append(f"{ew}: `{e['tag']}` evidence needs an `archive` snapshot URL")
             src = e.get("source", "project")
@@ -178,6 +183,12 @@ def validate(data) -> tuple[list[dict], list[str]]:
                     w = weights.get(e.get("source", "project"), 0)
                     best[e["url"]] = max(best.get(e["url"], 0), w)
             total = sum(best.values())
+            if t in REPORTERS_MIN:
+                who = {str(e.get("reporter")).strip().lstrip("@").casefold() for e in evidence
+                       if isinstance(e, dict) and e.get("tag") == t and e.get("reporter")}
+                if len(who) < REPORTERS_MIN[t]:
+                    errors.append(f"{where}: `{t}` needs reports from at least {REPORTERS_MIN[t]} "
+                                  f"different people (has {len(who)})")
             if covered and t in covered and total < need:
                 errors.append(
                     f"{where}: `{t}` evidence weighs {total:g}, needs {need:g} "
@@ -295,9 +306,10 @@ def render(projects: list[dict]) -> str:
     out.append("## Vague AI rules\n")
     out.append(
         "Rules you can't follow are the most stressful kind. These projects have a written AI "
-        "policy that can reject your work on grounds it never defines: \"other indications\", "
-        "\"suspected\" use, \"at our discretion\". Strict rules with clear criteria don't land here. "
-        "See the [FAQ](FAQ.md#whats-a-vague-ai-policy).\n"
+        "policy that can reject your work on grounds it never defines, like \"other indications\" "
+        "of AI or merely \"suspected\" use. Strict rules with clear criteria don't land here, and "
+        "neither does plain maintainer discretion, which projects need for fighting spam. See the "
+        "[FAQ](FAQ.md#whats-a-vague-ai-policy).\n"
     )
     if vague:
         out.append("| Project | Category | The vague part | Alternatives |")
@@ -333,18 +345,22 @@ def render(projects: list[dict]) -> str:
     hostile = sorted((p for p in projects if "hostile-maintainers" in p["tags"]), key=key)
     out.append("## Hostile maintainers\n")
     out.append(
-        "Nothing spikes cortisol like getting flamed for a good-faith PR. These projects have a "
-        "documented pattern of hostility toward contributors, with proof weighing at least "
-        f"{WEIGHTS['hostile-maintainers'][1]:g}: project and community spaces count 1 each, "
-        "maintainers' personal social media (📱) counts ½. Every proof is archived. See the "
+        "Nothing spikes cortisol like getting flamed, or quietly shut out, for a good-faith PR. "
+        "These projects have a documented pattern of hostility or arbitrary action toward "
+        f"contributors: at least {REPORTERS_MIN['hostile-maintainers']} separate incidents from "
+        f"{REPORTERS_MIN['hostile-maintainers']} or more different people, with proof weighing at "
+        f"least {WEIGHTS['hostile-maintainers'][1]:g} (project and community spaces count 1 each, "
+        "maintainers' personal social media 📱 counts ½). Every proof is archived. See the "
         "[FAQ](FAQ.md#what-counts-as-hostile-maintainers).\n"
     )
     if hostile:
-        out.append("| Project | Category | Proof | Alternatives |")
-        out.append("|---|---|---|---|")
+        out.append("| Project | Category | Reporters | Proof | Alternatives |")
+        out.append("|---|---|---|---|---|")
         for p in hostile:
+            n_rep = len({str(e.get("reporter")).strip().lstrip("@").casefold() for e in p["evidence"]
+                         if e["tag"] == "hostile-maintainers" and e.get("reporter")})
             out.append(
-                f"| {name_cell(p)} | {cell(p['category'])} "
+                f"| {name_cell(p)} | {cell(p['category'])} | {n_rep} "
                 f"| {evidence_links(p, {'hostile-maintainers'})} | {alt_cell(p, by_name)} |"
             )
     else:

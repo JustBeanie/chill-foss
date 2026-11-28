@@ -84,7 +84,8 @@ Use the flag when a project's written AI policy lets it reject a contribution on
 
 - Catch-alls such as "or other indications of AI-generated output"
 - Rejecting work that is merely "suspected" of AI use, with no stated test
-- "At our discretion" with no criteria
+
+Plain maintainer discretion ("we may close anything at our discretion") is **not** vague on its own. Projects need it to fight spam. If discretion gets used arbitrarily against real contributors, that's a matter for [`hostile-maintainers`](#what-hostile-maintainers-means), with proof.
 
 A strict policy is fine when its criteria are concrete. "No unnecessary code", "no APIs that don't exist", "no leftover prompt comments" and even an outright ban are all clear rules. A project can carry both `bans-ai` and `vague-ai-policy` when its ban is enforced on suspicion.
 
@@ -107,11 +108,17 @@ The statement has to be there now. When it comes down, the flag comes off.
 
 ## What `hostile-maintainers` means
 
-Use the flag when a project's maintainers, acting for the project, show a **pattern** of hostility toward contributors: insults, public shaming or "denouncing" of contributors, or abusive replies to good-faith issues and PRs. A curt "no", a rejected PR, a closed issue, or a strict policy is not hostility.
+Use the flag when a project's maintainers, acting for the project, show a **pattern** of hostility or arbitrary action toward contributors, whether or not AI is involved:
+
+- **Hostility:** insults, public shaming or "denouncing" of contributors, abusive replies to good-faith issues and PRs.
+- **Arbitrary action:** closing, rejecting, banning, or deleting good-faith contributions with no reason given, or for reasons the project's own rules don't contain.
+
+A curt "no", a rejected PR with a reason, a strict policy, or discretion used against spam is not hostility. That's why one incident is never enough.
 
 This flag has a higher bar than the others:
 
-- Proof must weigh **at least 2** (the validator enforces this), showing a pattern rather than one bad day. Links in the project's own spaces (issue tracker, PR reviews, mailing list, forum, official posts) count 1 each. A maintainer's personal social media counts ½, so it can back up a pattern but never carry it alone.
+- **At least 2 separate incidents, reported by at least 2 different people.** Each evidence item names a `reporter:`, the forge handle of the person affected or the witness who submitted it. The validator counts distinct reporters, and the README shows only the count, never the handles. One person's grievance, however real, isn't a pattern.
+- Proof must also weigh **at least 2** (the validator enforces this). Links in the project's own spaces (issue tracker, PR reviews, mailing list, forum, official posts) count 1 each. A maintainer's personal social media counts ½, so it can back up a pattern but never carry it alone.
 - Every proof needs an `archive:` snapshot.
 - Notes describe what happened, not who did it. **Don't name individuals** in the entry.
 - The flag comes off when the project's spaces show the behavior has stopped, for example after a change of maintainers or a new conduct policy that's actually enforced.
