@@ -5550,8 +5550,12 @@ projects:
   - name: Research Desk
     url: https://github.com/JustBeanie/research-desk
     category: Research and knowledge
-    tags: []
-    evidence: []
+    tags: [funding-open]
+    evidence:
+      - tag: funding-open
+        url: https://github.com/JustBeanie/research-desk/blob/be0b890e3ba7fc0f869a0281f3338abfbf8c3a4e/README.md
+        note: The project README links to its public Buy Me a Coffee page
+        checked: 2026-11-28
   - name: Timer Panel Card
     url: https://github.com/JustBeanie/timer-panel-card
     category: Home automation
