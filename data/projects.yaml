@@ -375,7 +375,7 @@ projects:
     category: Desktop environments
     tags: [vague-ai-policy, state-funded]
     funder: Sovereign Tech Agency (Germany)
-    alternatives: [Hyprland, Omarchy]
+    alternatives: [Hyprland]
     evidence:
       - tag: vague-ai-policy
         url: https://gjs.guide/extensions/review-guidelines/review-guidelines.html#extensions-must-not-be-ai-generated
