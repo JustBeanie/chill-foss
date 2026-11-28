@@ -14,7 +14,7 @@ So contributors who use AI tools know before they spend time on a patch that wil
 
 ## Why track funding?
 
-Who funds a project can influence what the project prioritizes, and that information is often spread across grant databases that few people read. Listing the funder in one place lets readers weigh it for themselves. The flag does **not** say that a project or its funder is doing anything wrong. Any note about a funder's influence must cite a concrete, primary source.
+We flag state funding because public grants usually support specific work, which can influence what a project prioritizes. The flag identifies the funder and cites the funding record. Any claim about specific grant conditions or changes driven by a funder needs a primary source. [High-cortisol threshold](#what-are-chill-projects-and-high-cortisol)
 
 ## Why flag political statements?
 
@@ -34,7 +34,7 @@ A written AI rule that can reject your work on grounds it never defines: "other 
 
 ## What are "chill projects" and "high cortisol"?
 
-Free and open source projects with zero flags get the **cortisol: low** badge. A neutral stance on AI qualifies. Projects with two or more flags get the **cortisol: high** badge. Both are computed from the catalog data.
+Free and open source projects with zero flags get the **cortisol: low** badge. A neutral stance on AI qualifies. A single flag, such as state funding, gives readers one fact to weigh. The **cortisol: high** badge requires at least two distinct flags so it reflects multiple concerns. Both badges are computed from the catalog data.
 
 ## Who's the capybara?
 

@@ -12,7 +12,7 @@ The catalog tracks these **stress flags**.
 
 - 🚫 **Bans AI contributions:** a written policy rejects all AI-assisted work. Good to know before you spend a weekend on a patch.
 - 🌫️ **Vague AI rules:** a written AI policy that can reject your work on grounds it never defines, like "other indications of AI" or merely "suspected" use. Plain maintainer discretion is fine, because spam is real. Clear rules are fine, even strict ones. Rules you can't follow are not.
-- 🏛️ **State funded:** a government or state-backed body pays the bills. Public record, and worth knowing who's paying.
+- 🏛️ **State funded:** a government or state-backed body has funded the project. Grants can influence which work gets prioritized.
 - 😤 **Hostile maintainers:** a documented pattern of flaming contributors, or shutting them out arbitrarily, AI or not. It takes multiple incidents from multiple different people. Proof from the project's own spaces counts fully. Maintainers' personal social media counts, but for less, and is marked 📱.
 - 📢 **Politics in the repo:** a political message that has nothing to do with the software. On the project's own site or README it counts fully. In its community spaces (forum, official chat, official social accounts) it counts for less and is marked 💬, because what a project allows there says something too. Any cause, any side. I'm here for the code.
 
@@ -49,7 +49,7 @@ Evidence links are numbered; hover one to see what it shows.
 
 ## High cortisol
 
-Projects with 2 or more different stress flags. Approach with a cup of chamomile. Computed from the flags below, never set by hand.
+This badge requires at least 2 distinct flags so it reflects multiple concerns. The catalog computes it from the flags below.
 
 | Project | Category | Labels | Alternatives |
 |---|---|---|---|
@@ -132,7 +132,7 @@ I came for the software, not a lecture. These projects carry a political message
 _Nothing here. Mellow is pleased._
 ## State funded
 
-Who pays for a project is public record and worth knowing. This section records the funder, nothing more; see the [FAQ](FAQ.md#why-track-funding).
+The table names the public funders and links to the evidence. See [why state funding is flagged](FAQ.md#why-track-funding).
 
 | Project | Category | Labels | Funder | Source | Note | Alternatives |
 |---|---|---|---|---|---|---|

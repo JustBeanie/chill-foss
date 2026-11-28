@@ -18,7 +18,7 @@ Every rule here is for keeping cortisol low: for the people reading the list, fo
 | **Discretion isn't vagueness** | Projects need "we may close anything" to fight spam. We only flag discretion when it's used arbitrarily against real people, and that takes proof. |
 | **Vague rules get flagged, strict ones don't** | A clear ban is something you can plan around. A rule you can't see coming ("other indications of AI") is the most stressful kind. |
 | **Funding labels are information, not judgment** | Open donations, limits on who can donate, or nothing found: it's useful to know who can pay for a project and who can't. Only state funding counts as a flag. |
-| **State funding is a fact, not an accusation** | Who pays is public record. We record it so you can decide what it means. We don't decide for you. |
+| **State funding can shape priorities** | Public grants usually fund specific work. The catalog names each funder and links to the funding record. |
 | **Alternatives must be unflagged list entries** | Suggesting a replacement that has its own problems just moves the stress somewhere else. |
 | **Computed sections (Chill, High cortisol)** | Nobody hand-picks the winners and losers. The data decides, so the labels can't drift from the evidence. |
 | **Flags come off when the source changes** | Projects can change. Holding old evidence against them forever isn't chill. |
@@ -192,7 +192,7 @@ Any flagged entry can list `alternatives:`, which are names of other entries in 
 
 ## High cortisol
 
-The generator adds the `high-cortisol` badge to any project with two or more different flags. Don't add it to the data yourself.
+The generator adds `high-cortisol` when the catalog records at least two distinct flags, so the badge reflects multiple concerns. Record the evidence for each flag in the data and let the generator assign the badge.
 
 ## Removing a flag
 

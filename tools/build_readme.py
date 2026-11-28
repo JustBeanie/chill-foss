@@ -278,8 +278,8 @@ def render(projects: list[dict]) -> str:
     )
     out.append("## High cortisol\n")
     out.append(
-        f"Projects with {HIGH_CORTISOL_MIN} or more different stress flags. Approach with a cup "
-        "of chamomile. Computed from the flags below, never set by hand.\n"
+        f"This badge requires at least {HIGH_CORTISOL_MIN} distinct flags so it reflects multiple "
+        "concerns. The catalog computes it from the flags below.\n"
     )
     if stressed:
         out.append("| Project | Category | Labels | Alternatives |")
@@ -369,8 +369,8 @@ def render(projects: list[dict]) -> str:
     funded = sorted((p for p in projects if "state-funded" in p["tags"]), key=key)
     out.append("## State funded\n")
     out.append(
-        "Who pays for a project is public record and worth knowing. This section records the "
-        "funder, nothing more; see the [FAQ](FAQ.md#why-track-funding).\n"
+        "The table names the public funders and links to the evidence. See "
+        "[why state funding is flagged](FAQ.md#why-track-funding).\n"
     )
     if funded:
         out.append("| Project | Category | Labels | Funder | Source | Note | Alternatives |")
