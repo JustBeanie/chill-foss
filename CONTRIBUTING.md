@@ -14,7 +14,7 @@ Every rule here is for keeping cortisol low: for the people reading the list, fo
 | **Any cause, any side** for politics | A rule that only catches one side is just more politics. Applying it evenly is what makes it credible. |
 | **Community spaces count for less than the repo** | A project's README is a deliberate statement. Its forum is a crowd. What a project allows there still says something, so it counts, but for less. |
 | **Personal social media counts for half** (hostile maintainers only) | Personal posts can corroborate a documented pattern of conduct. |
-| **2+ incidents from 2+ different people** for hostile maintainers | One bad day or one grudge isn't a pattern. Requiring independent reporters keeps this flag from becoming a weapon. |
+| **Independent reports for patterns of hostile conduct** | Require two incidents from two people for ordinary reports. A serious final court judgment can qualify through a [separate vote](#when-one-court-judgment-is-enough). |
 | **Moderation discretion needs context** | Good-faith contributions can get caught in spam cleanup. A flag for arbitrary moderation requires strong primary evidence of a repeated pattern. |
 | **Vague rules get flagged, strict ones don't** | A clear ban is something you can plan around. A rule you can't see coming ("other indications of AI") is the most stressful kind. |
 | **Funding labels are information, not judgment** | Open donations, limits on who can donate, or nothing found: it's useful to know who can pay for a project and who can't. Only state funding counts as a flag. |
@@ -109,7 +109,7 @@ The validator counts each URL once per tag. Most tags need one qualifying link i
 
 - **`ai-tooling`** needs one qualifying project or community link. A repository config or a maintainer's statement in the project's official forum can meet this requirement.
 - **`political-statement`** needs one qualifying project link or two qualifying community links. For example, a statement in the project's README counts in full, and a qualifying pinned forum post counts for half.
-- **`hostile-maintainers`** needs at least two points of evidence. Project links, community links, and qualifying public records count one point each. Personal posts by a maintainer count half a point each. Reviewers also need at least two separate incidents reported by at least two different people.
+- **`hostile-maintainers`** ordinarily needs at least two points of evidence and two separate incidents reported by at least two different people. Project links, community links, and qualifying public records count one point each. Personal posts by a maintainer count half a point each. A serious final court judgment can qualify through a [separate vote](#when-one-court-judgment-is-enough).
 
 These weights apply to evidence for a single tag. The High cortisol label requires at least two distinct flags.
 
@@ -181,29 +181,37 @@ The statement has to be there now. When it comes down, the flag comes off.
 
 ## What `hostile-maintainers` means
 
-Use the flag for a documented **pattern** of maintainer conduct that harms contributors or disrupts participation. Qualifying public findings of illegal conduct can also count toward that pattern. The same evidence requirements apply to every entry.
+Use the flag for a documented **pattern** of maintainer conduct that harms contributors or disrupts participation. Qualifying public findings of illegal conduct can also count toward that pattern. A serious final court judgment can also support the flag [on its own](#when-one-court-judgment-is-enough).
 
 - **Hostility:** insults, public shaming or "denouncing" of contributors, abusive replies to good-faith issues and PRs.
 - **Arbitrary action:** closing, rejecting, banning, or deleting good-faith contributions with no reason given, or for reasons the project's own rules don't contain.
 - **Disruptive conduct:** spamming project spaces or breaking written project rules in ways that affect contributors.
 - **Illegal conduct.** Cite a public final court judgment or enforcement finding that establishes the conduct. Verify that the finding concerns a maintainer of the listed project. Allegations and pending cases are insufficient evidence. Apply the [relevance standard](#relevance-of-off-project-conduct) to off-project conduct.
 
-A curt "no", a rejected PR with a reason, a strict policy, or discretion used against spam is not hostility. That's why one incident is never enough.
+A curt "no", a rejected PR with a reason, a strict policy, or discretion used against spam is not hostility. Look for a pattern when reviewing reports about project interactions.
 
 Good-faith contributions can get caught in spam cleanup. Check the written rules, the surrounding discussion, and any explanation or correction the project provided. Require strong primary evidence of repeated arbitrary treatment before applying the flag.
 
-This flag has a higher bar than the others:
+For the ordinary evidence route, apply the following requirements.
 
 - **At least 2 separate incidents, reported by at least 2 different people.** Each evidence item names a `reporter:`, the forge handle of the person affected or the witness who submitted it. The validator counts distinct reporters, and the README shows only the count, never the handles. One person's grievance, however real, isn't a pattern.
 - Proof must also weigh **at least 2** (the validator enforces this). Sources from the project's own spaces and qualifying official public records count 1 each. A maintainer's personal social media counts ½ and can corroborate the pattern.
-- Every proof needs an `archive:` snapshot.
-- Focus notes on the documented conduct and verify the person's role in the project. Use a maintainer's public name or project handle only when needed to verify the evidence. Keep private information out of entries and linked evidence. Use a redacted public finding or official summary when the underlying record contains private details.
+
+Every proof needs an `archive:` snapshot. Focus notes on the documented conduct and verify the person's role in the project. Use a maintainer's public name or project handle only when needed to verify the evidence. Keep private information out of entries and linked evidence. Use a redacted public finding or official summary when the underlying record contains private details.
 
 PRs adding this flag get extra review and may be held until a second person has checked the proof.
+
+### When one court judgment is enough
+
+A final public court judgment can support the flag on its own if it establishes serious illegal conduct by a verified maintainer of the listed project. Explain how the documented conduct could reasonably affect someone's safety, trust in the project, or decision to use or participate in it. Use the [relevance standard](#relevance-of-off-project-conduct) for conduct that happened elsewhere. Other public findings can count toward the ordinary evidence threshold.
+
+Chill-foss maintainers approve standalone use by [anonymous vote](#discretionary-decisions). Submit the judgment as `source: public-record` with its source URL, archive, checked date, and evidence note. Set `court_judgment_vote:` to the chill-foss GitHub issue or pull request where the approving tally is recorded. The approved judgment satisfies the incident, reporter, and evidence weight requirements. The [public finding retention policy](#retention-based-on-a-public-finding) applies.
 
 ### Relevance of off-project conduct
 
 A report can raise a legitimate concern about a project even when the conduct happened elsewhere. Explain what the public finding establishes and how the conduct could reasonably affect someone's trust in the project, safety, or willingness to use the software or participate. Reviewers assess relevance from the documented conduct and its practical effect on those choices.
+
+When a qualifying off-project public finding supports the flag, the flag has no scheduled expiry by default. [Public finding retention policy](#retention-based-on-a-public-finding)
 
 Close reports about minor personal matters with little bearing on those choices. Bringing up irrelevant conduct to target a maintainer, repeatedly submitting the same finding to pressure reviewers, or organizing a pile-on can be treated as brigading under the [Code of Conduct](CODE_OF_CONDUCT.md).
 
