@@ -670,7 +670,7 @@ projects:
     repo: https://gitlab.gnome.org/World/fractal
     category: Messaging
     tags: [bans-ai]
-    alternatives: [element-web]
+    alternatives: [Element Web]
     evidence:
       - tag: bans-ai
         url: https://gitlab.gnome.org/World/fractal/-/blob/main/CONTRIBUTING.md
@@ -860,10 +860,10 @@ projects:
     alternatives: [OpenBSD, MidnightBSD]
     evidence:
       - tag: bans-ai
-        url: https://codeberg.org/NerdNextDoor/CoffeeBSD/commit/275a4620098c3c120b7a5219b356234b913cd2e2
-        note: "Commit adding the project's stance: AI is not allowed in CoffeeBSD"
+        url: https://codeberg.org/NerdNextDoor/CoffeeBSD/src/branch/master/NOAI.md
+        note: "NOAI.md: no AI-written code, issues, comments or pull requests; breaking this means a permanent ban"
         checked: 2026-11-28
-        archive: https://web.archive.org/web/20260820032006/https://codeberg.org/NerdNextDoor/CoffeeBSD/commit/275a4620098c3c120b7a5219b356234b913cd2e2
+        archive: https://web.archive.org/web/20261112061635/https://codeberg.org/NerdNextDoor/CoffeeBSD/src/branch/master/NOAI.md
         proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/coffeebsd/bans-ai-1
   - name: HyperbolaBSD
     url: https://www.hyperbola.info/
@@ -2256,7 +2256,7 @@ projects:
         url: https://github.com/docker-mailserver/docker-mailserver/blob/master/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
-  - name: Docs
+  - name: La Suite Docs
     url: https://docs.la-suite.eu/
     repo: https://github.com/suitenumerique/docs
     category: Document management
@@ -2266,7 +2266,7 @@ projects:
         url: https://github.com/suitenumerique/docs/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
-  - name: element-web
+  - name: Element Web
     url: https://element.io
     repo: https://github.com/vector-im/element-web
     category: Communication
@@ -2661,7 +2661,7 @@ projects:
         url: https://github.com/healthchecks/healthchecks/blob/master/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
-  - name: hermes-agent
+  - name: Hermes Agent
     url: https://hermes-agent.nousresearch.com
     repo: https://github.com/NousResearch/hermes-agent
     category: Automation
@@ -2675,7 +2675,7 @@ projects:
         url: https://github.com/NousResearch/hermes-agent/blob/main/AGENTS.md
         note: Ships AGENTS.md for AI agents
         checked: 2026-11-28
-  - name: hermes-agent-with-webui
+  - name: Hermes WebUI
     url: https://get-hermes.ai/setup
     repo: https://github.com/nesquena/hermes-webui
     category: Messaging
@@ -2739,7 +2739,7 @@ projects:
         url: https://github.com/Pouzor/homelable/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): Ko-fi, Buy Me a Coffee"
         checked: 2026-11-28
-  - name: Homepage by gethomepage
+  - name: Homepage
     url: https://gethomepage.dev
     repo: https://github.com/gethomepage/homepage
     category: Dashboards
@@ -2813,7 +2813,7 @@ projects:
         url: https://github.com/dmunozv04/.github/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): custom link"
         checked: 2026-11-28
-  - name: juice-shop
+  - name: OWASP Juice Shop
     url: https://owasp-juice.shop
     repo: https://github.com/juice-shop/juice-shop
     category: Education
@@ -3449,7 +3449,7 @@ projects:
         url: https://github.com/m1k1o/neko/blob/master/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-11-28
-  - name: nextcloud-aio-mastercontainer
+  - name: Nextcloud All-in-One
     url: https://nextcloud.com/blog/how-to-install-the-nextcloud-all-in-one-on-linux/
     repo: https://github.com/nextcloud/all-in-one
     category: Communication
@@ -3603,7 +3603,7 @@ projects:
         url: https://github.com/omnivore-app/omnivore/commit/806c5dc8bf1895cc04ae5aacee8547dc6a0db1f5
         note: "Merged commit with an AI trailer (Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com); 1 of the last 100 commits carry one"
         checked: 2026-11-28
-  - name: open-notebook
+  - name: Open Notebook
     url: https://www.open-notebook.ai
     repo: https://github.com/lfnovo/open-notebook
     category: Knowledge management
@@ -3639,12 +3639,14 @@ projects:
     url: https://openbao.org/
     repo: https://github.com/openbao/openbao
     category: Security
-    tags: [llm-friendly-docs]
+    tags: [bans-ai]
     evidence:
-      - tag: llm-friendly-docs
-        url: https://github.com/openbao/openbao/blob/main/AGENTS.md
-        note: Ships AGENTS.md for AI agents
+      - tag: bans-ai
+        url: https://github.com/openbao/openbao/blob/main/AGENTS.md#generative-ai
+        note: "Policy for AI agents: all AI-generated contributions are rejected; AI may only assist conversationally (questions, security research, translation)"
         checked: 2026-11-28
+        archive: https://web.archive.org/web/20260723140823/https://github.com/openbao/openbao/blob/main/AGENTS.md
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/openbao/bans-ai-1
   - name: openclaw
     url: https://openclaw.ai
     repo: https://github.com/openclaw/openclaw
@@ -3877,7 +3879,7 @@ projects:
         url: https://github.com/Crosstalk-Solutions/project-nomad/commit/7fa2746005b8f78909ebee35c02f414dac6e6b1d
         note: "Merged commit with an AI trailer (Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com); 31 of the last 100 commits carry one"
         checked: 2026-11-28
-  - name: prom-alertmanager
+  - name: Alertmanager
     url: https://prometheus.io
     repo: https://github.com/prometheus/alertmanager
     category: DevOps
@@ -4103,7 +4105,7 @@ projects:
         url: https://github.com/securo-finance/securo/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): Buy Me a Coffee"
         checked: 2026-11-28
-  - name: server
+  - name: Triton Inference Server
     url: https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html
     repo: https://github.com/triton-inference-server/server
     category: Local AI
