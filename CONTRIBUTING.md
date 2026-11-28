@@ -35,6 +35,7 @@ Every tag on an entry needs at least one evidence link, and every link must be a
 | `ai-tooling` | A config file in the repo (an AI review bot config, `AGENTS.md`, etc.) or a statement by a maintainer on the project's own channels |
 | `llm-friendly-docs` | A direct link to the file (`llms.txt`, `AGENTS.md`, `CLAUDE.md`, ...) |
 | `bans-ai` | The written policy itself: the policy file, a governance or council decision, or an official mailing-list announcement |
+| `vague-ai-policy` | The policy text containing the undefined criterion. Quote the catch-all in the note |
 | `state-funded` | The project's own sponsor or funding page, or the funder's published grant listing that names the project |
 | `political-statement` | The project's own site or repo (README, homepage banner, release notes), or its community spaces at lower weight. See [Evidence weight](#evidence-weight) |
 | `hostile-maintainers` | The project's own spaces, or maintainers' personal social media at lower weight. See [Evidence weight](#evidence-weight) |
@@ -76,6 +77,18 @@ Each evidence item has a `checked:` date. Set it to the day you opened the link 
 ## What `bans-ai` means
 
 Use the flag only when a written policy **rejects AI-assisted contributions outright**. Requiring disclosure, limiting AI use to some areas, or banning low-effort AI bug reports is not a ban. Those projects may well belong in the main list instead.
+
+## What `vague-ai-policy` means
+
+Use the flag when a project's written AI policy lets it reject a contribution on grounds the policy doesn't define, so a contributor can't know in advance whether their work passes. Typical signs:
+
+- Catch-alls such as "or other indications of AI-generated output"
+- Rejecting work that is merely "suspected" of AI use, with no stated test
+- "At our discretion" with no criteria
+
+A strict policy is fine when its criteria are concrete. "No unnecessary code", "no APIs that don't exist", "no leftover prompt comments" and even an outright ban are all clear rules. A project can carry both `bans-ai` and `vague-ai-policy` when its ban is enforced on suspicion.
+
+Quote the vague clause in the evidence note. The flag comes off when the policy replaces the catch-all with concrete criteria.
 
 ## What `state-funded` means
 

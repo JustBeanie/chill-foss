@@ -27,6 +27,7 @@ TAG_BADGES = {
     "ai-tooling": ("AI", "tooling", "#5B7DB1"),
     "llm-friendly-docs": ("LLM", "friendly docs", "#7A6FA8"),
     "bans-ai": ("AI", "banned", "#C0634A"),
+    "vague-ai-policy": ("AI policy", "vague", "#A07A45"),
     "state-funded": ("funding", "state", "#D9A441"),
     "political-statement": ("politics", "in repo", "#8E6C8A"),
     "hostile-maintainers": ("maintainers", "hostile", "#8B3A52"),

@@ -28,6 +28,7 @@ POSITIVE = {
 }
 FLAGS = {
     "bans-ai": "Bans AI contributions",
+    "vague-ai-policy": "Vague AI policy",
     "state-funded": "State funded",
     "political-statement": "Political statement",
     "hostile-maintainers": "Hostile maintainers",
@@ -284,6 +285,26 @@ def render(projects: list[dict]) -> str:
         for p in bans:
             out.append(
                 f"| {name_cell(p)} | {cell(p['category'])} | {evidence_links(p, {'bans-ai'})} "
+                f"| {alt_cell(p, by_name)} |"
+            )
+    else:
+        out.append(EMPTY)
+    out.append("")
+
+    vague = sorted((p for p in projects if "vague-ai-policy" in p["tags"]), key=key)
+    out.append("## Vague AI rules\n")
+    out.append(
+        "Rules you can't follow are the most stressful kind. These projects have a written AI "
+        "policy that can reject your work on grounds it never defines: \"other indications\", "
+        "\"suspected\" use, \"at our discretion\". Strict rules with clear criteria don't land here. "
+        "See the [FAQ](FAQ.md#whats-a-vague-ai-policy).\n"
+    )
+    if vague:
+        out.append("| Project | Category | The vague part | Alternatives |")
+        out.append("|---|---|---|---|")
+        for p in vague:
+            out.append(
+                f"| {name_cell(p)} | {cell(p['category'])} | {evidence_links(p, {'vague-ai-policy'})} "
                 f"| {alt_cell(p, by_name)} |"
             )
     else:

@@ -26,6 +26,7 @@ Welcoming AI doesn't mean anything goes. AI makes it cheap to produce a huge dif
 - AI-assisted contributions are welcome. Disclosure is optional.
 - **Keep it reviewable.** One focused change per PR. If it's large, split it or open an issue first to agree on the plan. Maintainers may close drive-by mega-PRs without a full review.
 - **It has to make sense.** The contributor can explain every change and why it's needed. No invented APIs, no unrelated churn, no reformatting files you didn't need to touch, no tests weakened to make them pass.
+- **Name your red flags, and stop there.** Concrete signs are fair grounds for rejecting low-effort AI output: large amounts of unnecessary code, inconsistent style, APIs that don't exist, comments left over from prompting. Don't add a catch-all like "or other signs of AI". A rule that can't be checked can't be followed, and that's how good-faith contributors get burned.
 - **No unreviewed bot traffic.** Automated PRs, issues, and comments need a human who has read them and stands behind them.
 - Low-effort spam gets closed for being low effort, not for the tool behind it.
 
@@ -75,11 +76,12 @@ Unwritten rules cause the most stress, because nobody knows which ones apply unt
 
 ## Self-check
 
-Score one point for each line that's true. **9 or more is low cortisol.**
+Score one point for each line that's true. **10 or more is low cortisol.**
 
 - [ ] The contribution policy accepts AI-assisted work, with disclosure optional or lightly encouraged
 - [ ] Contributions are reviewed on quality, with no tool-based gatekeeping
 - [ ] The policy sets limits on the contribution itself: focused, reviewable PRs that the author can explain
+- [ ] Every rejection criterion is written down and checkable, with no catch-all "other signs" clause
 - [ ] The project's site, README, and release notes carry no political or cause messaging
 - [ ] The project has never shipped protestware
 - [ ] Funding sources are listed in one public place
