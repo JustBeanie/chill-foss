@@ -21,7 +21,9 @@ Private-sector and individual funding are informational because the terms and in
 
 Free and open source projects with zero flags qualify as **Chill**, including projects with a neutral stance on AI. **High cortisol** requires at least two distinct flags so the badge reflects multiple documented concerns.
 
-Running a project yourself? The **[Low-Cortisol Project Standard](CHILL.md)** is a copy-paste playbook for staying chill and not letting your repo rot.
+Running a project yourself? Open a pull request to add it to the catalog. [How to list a project](CONTRIBUTING.md#how-to-add-or-change-an-entry)
+
+The **[Low-Cortisol Project Standard](CHILL.md)** is a copy-paste playbook for staying chill and not letting your repo rot.
 
 Every entry links to a primary source: a policy file, a docs page, release notes, or a funder's grant listing. No screenshots, no vibes, no drama about individual people. Staying chill means getting the facts right.
 
