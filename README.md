@@ -14,6 +14,8 @@ Some projects have decided differently. That's fine, it's their project. I just 
 
 Two or more flags earn the **high cortisol** badge. Zero flags and a welcoming attitude earn a spot in **Chill projects**, which is where to start.
 
+Running a project yourself? The **[Low-Cortisol Project Standard](CHILL.md)** is a copy-paste playbook for staying chill and not letting your repo rot.
+
 Every entry links to a primary source: a policy file, a docs page, release notes, or a funder's grant listing. No screenshots, no vibes, no drama about individual people. Staying chill means getting the facts right.
 
 ## Tags
@@ -152,6 +154,7 @@ Who pays for a project is public record and worth knowing. This section records 
 | [curl](https://curl.se) ([source](https://github.com/curl/curl)) | Networking | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/curl "Sovereign Tech Agency investment, EUR 195,000, 2022-2023") |  | Help wanted |
 | [F-Droid](https://f-droid.org) ([source](https://gitlab.com/fdroid)) | App stores | Open Technology Fund (US); NLnet / EU Next Generation Internet | [1](https://www.opentech.fund/projects-we-support/supported-projects/f-droid-sustainability/ "Open Technology Fund support, USD 396,044 to date, 2025") [2](https://nlnet.nl/project/F-Droid-App "NLnet grant from the EU Next Generation Internet programme, 2025-2026") |  | Help wanted |
 | [GNOME](https://www.gnome.org) ([source](https://gitlab.gnome.org/GNOME)) | Desktop environments | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/gnome "Sovereign Tech Agency investment, EUR 1,000,000, 2023-2024") |  | Help wanted |
+| [GoToSocial](https://gotosocial.org) ([source](https://codeberg.org/superseriousbusiness/gotosocial)) | Social media | NLnet / EU Next Generation Internet; Swiss SERI | [1](https://nlnet.nl/project/GoToSocial/ "NGI0 Entrust grant (EU Commission NGI programme), 2022-10 to 2026-01; README states EUR 50,000") [2](https://nlnet.nl/project/GoToSocial-scale "Second NGI0 Entrust grant, 2023-10 to 2026-01; README states a further EUR 50,000") [3](https://nlnet.nl/project/GoToSocial-1.0 "NGI0 Commons Fund grant from 2025-10, with additional funding from the Swiss SERI") |  | Help wanted |
 | [Let's Encrypt](https://letsencrypt.org) ([source](https://github.com/letsencrypt)) | Networking | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/lets-encrypt "Sovereign Tech Agency investment, EUR 402,800, 2025-2026") |  | Help wanted |
 | [OpenSSH](https://www.openssh.com/) | Networking | Sovereign Tech Agency (Germany) | [1](https://www.sovereign.tech/tech/openssh "Sovereign Tech Agency investment, EUR 200,000, 2022-2023") |  | Help wanted |
 | [PHP](https://www.php.net) ([source](https://github.com/php/php-src)) | Programming languages | Sovereign Tech Agency (Germany), via the PHP Foundation | [1](https://www.sovereign.tech/tech/php-2025 "Sovereign Tech Agency work commissioned via the PHP Foundation, EUR 223,680, 2025-2026") |  | Help wanted |
