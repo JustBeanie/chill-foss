@@ -6,7 +6,7 @@ This is a short, adoptable standard for running a free software project that peo
 
 **It's an addition, not a replacement.** Keep your license, your existing docs, your process and your own rules, and layer these on top: a section in CONTRIBUTING, a short Code of Conduct, a FUNDING file, a badge. Nothing here asks you to tear anything down.
 
-Take as much of it as you like. It's CC0, so copy it into your repo, change the words, and don't credit us. If you adopt it, you can add the [badge](#badge).
+Take as much of it as you like. It's CC0, so copy it into your repo, change the words, and don't credit us. If you adopt it, you can add the [Chill Pill badge](#chill-pill-badge) or the [Keep It Chill banner](#keep-it-chill-banner).
 
 ---
 
@@ -152,15 +152,31 @@ your own channels.
 Funders have no say over the project's roadmap or decisions.
 ```
 
-### Badge
+<a name="badge"></a>
 
-If your project passes the self-check, copy [`badges/low-cortisol.svg`](badges/low-cortisol.svg) into your repo (for example `.github/low-cortisol.svg`) and add it to your README:
+### Chill Pill badge
+
+[![Chill Pill badge (cortisol: low)](badges/low-cortisol.svg)](#the-low-cortisol-project-standard)
+
+If your project passes the self-check, copy [`badges/low-cortisol.svg`](badges/low-cortisol.svg) to `.github/low-cortisol.svg` in your repo and add this to your README.
 
 ```markdown
-[![cortisol: low](.github/low-cortisol.svg)](https://github.com/JustBeanie/chill-foss/blob/main/CHILL.md)
+[![Chill Pill badge (cortisol: low)](.github/low-cortisol.svg)](https://github.com/JustBeanie/chill-foss/blob/main/CHILL.md)
 ```
 
 Listed in chill-foss? There's [`badges/chill-listed.svg`](badges/chill-listed.svg) too.
+
+### Keep It Chill banner
+
+<a href="#the-low-cortisol-project-standard"><img src="brand/chill-button.svg" alt="Keep It Chill" width="180"></a>
+
+Copy [`brand/chill-button.svg`](brand/chill-button.svg) to `.github/chill-button.svg` in your repo and add this to your README. At 180 pixels wide, it fits alongside a Buy Me a Coffee button.
+
+```html
+<a href="https://github.com/JustBeanie/chill-foss/blob/main/CHILL.md">
+  <img src=".github/chill-button.svg" alt="Keep It Chill: the Low-Cortisol Project Standard" width="180" align="middle">
+</a>
+```
 
 ---
 

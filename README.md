@@ -1,7 +1,7 @@
 <p align="center"><img src="brand/banner.svg" alt="chill-foss: FOSS that won't raise your cortisol" width="760"></p>
 
 <p align="center">
-  <a href="CHILL.md"><img src="badges/low-cortisol.svg" alt="cortisol: low" height="20"></a>
+  <a href="CHILL.md"><img src="badges/low-cortisol.svg" alt="Chill Pill badge (cortisol: low)" height="20"></a>
   <a href="LICENSE"><img src="badges/license-cc0.svg" alt="license: CC0" height="20"></a>
 </p>
 
@@ -30,6 +30,8 @@ Free and open source projects with zero flags qualify as **Chill**, including pr
 Running a project yourself? Open a pull request to add it to the catalog. [How to list a project](CONTRIBUTING.md#how-to-add-or-change-an-entry)
 
 The **[Low-Cortisol Project Standard](CHILL.md)** is a copy-paste playbook for staying chill and not letting your repo rot.
+
+Adopting it? Add the [Chill Pill badge](CHILL.md#chill-pill-badge) or the [Keep It Chill banner](CHILL.md#keep-it-chill-banner). See the [brand guide](brand/BRAND.md#banners) for all banner assets.
 
 Every entry links to a primary source: a policy file, a docs page, release notes, or a funder's grant listing. No screenshots, no vibes, no drama about individual people. Staying chill means getting the facts right.
 
