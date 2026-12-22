@@ -3414,8 +3414,14 @@ projects:
     url: http://nodered.org
     repo: https://github.com/node-red/node-red
     category: IoT
-    tags: []
-    evidence: []
+    tags: [state-funded]
+    funder: "Sovereign Tech Agency (Germany), via the OpenJS Foundation"
+    evidence:
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/openjs
+        note: "Sovereign Tech Agency investment of €874,940 in the OpenJS Foundation (2023, 2024); names Node-RED among the projects that benefit"
+        checked: 2026-12-22
+        archive: https://web.archive.org/web/20261029000904/https://www.sovereign.tech/tech/openjs
   - name: ntfy
     url: https://ntfy.sh
     repo: https://github.com/binwiederhier/ntfy
@@ -6014,4 +6020,187 @@ projects:
       - tag: funding-open
         url: https://github.com/tisankanj/slop-check/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Buy Me a Coffee"
+        checked: 2026-12-22
+  - name: Node.js
+    url: https://nodejs.org
+    repo: https://github.com/nodejs/node
+    category: Web frameworks and runtimes
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, funding-open, state-funded]
+    funder: "Sovereign Tech Agency (Germany), via the OpenJS Foundation"
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/nodejs/node/blob/main/doc/contributing/ai-guidelines.md
+        note: "AI tools are not prohibited; contributors should disclose use and must be able to explain the change"
+        checked: 2026-12-22
+      - tag: ai-tooling
+        url: https://github.com/nodejs/node/commit/53578545a76ad21be16cbfa00cae319b1ac1f1fa
+        note: "Commit by a core contributor with an AI trailer (Claude); 24 of the last 100 carry one"
+        checked: 2026-12-22
+      - tag: llm-friendly-docs
+        url: https://github.com/nodejs/node/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-22
+      - tag: funding-open
+        url: https://github.com/nodejs/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
+        checked: 2026-12-22
+      - tag: state-funded
+        url: https://www.sovereign.tech/tech/openjs
+        note: "Sovereign Tech Agency investment of €874,940 in the OpenJS Foundation (2023, 2024); names Node.js among the projects that benefit"
+        checked: 2026-12-22
+        archive: https://web.archive.org/web/20261029000904/https://www.sovereign.tech/tech/openjs
+  - name: Taranis AI
+    url: https://taranis.ai
+    repo: https://github.com/taranis-ai/taranis-ai
+    category: Security
+    tags: [ai-features, ai-policy-permissive, llm-friendly-docs, state-funded]
+    funder: "European Union (Connecting Europe Facility)"
+    evidence:
+      - tag: ai-features
+        url: https://github.com/taranis-ai/taranis-ai
+        note: "Repo: open source intelligence tool that uses AI for information gathering and analysis"
+        checked: 2026-12-22
+      - tag: ai-policy-permissive
+        url: https://github.com/taranis-ai/taranis-ai/blob/master/CONTRIBUTING.md
+        note: "LLM-assisted contributions are welcome; the prompts must be included with the pull request"
+        checked: 2026-12-22
+      - tag: llm-friendly-docs
+        url: https://github.com/taranis-ai/taranis-ai/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, Copilot instructions for AI agents"
+        checked: 2026-12-22
+      - tag: state-funded
+        url: https://github.com/taranis-ai/taranis-ai
+        note: "README, EU Funding section: co-financed by the Connecting Europe Facility of the European Union"
+        checked: 2026-12-22
+        archive: https://web.archive.org/web/20261210223533/https://github.com/taranis-ai/taranis-ai
+  - name: Inspect AI
+    url: https://inspect.aisi.org.uk
+    repo: https://github.com/UKGovernmentBEIS/inspect_ai
+    category: Developer tools
+    tags: [ai-features, ai-policy-permissive, ai-tooling, llm-friendly-docs, state-funded]
+    funder: "UK government (AI Security Institute)"
+    evidence:
+      - tag: ai-features
+        url: https://github.com/UKGovernmentBEIS/inspect_ai
+        note: "README: framework for large language model evaluations"
+        checked: 2026-12-22
+      - tag: ai-policy-permissive
+        url: https://github.com/UKGovernmentBEIS/inspect_ai/blob/main/CONTRIBUTING.md
+        note: "AI-assisted contributions are welcome; contributors must understand every line and note the tools used"
+        checked: 2026-12-22
+      - tag: ai-tooling
+        url: https://github.com/UKGovernmentBEIS/inspect_ai/commit/e1238bc8768af8b4bf82878626dedc10f07e75ae
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 50 of the last 100 carry one"
+        checked: 2026-12-22
+      - tag: llm-friendly-docs
+        url: https://github.com/UKGovernmentBEIS/inspect_ai/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-22
+      - tag: state-funded
+        url: https://github.com/UKGovernmentBEIS/inspect_ai
+        note: "README: created by the UK AI Security Institute"
+        checked: 2026-12-22
+        archive: https://web.archive.org/web/20261119052809/https://github.com/UKGovernmentBEIS/inspect_ai
+      - tag: state-funded
+        url: https://www.aisi.gov.uk/about
+        note: "The institute is a research organisation within the UK government's Department for Science, Innovation and Technology"
+        checked: 2026-12-22
+        archive: https://web.archive.org/web/20261215041221/https://www.aisi.gov.uk/about
+  - name: Jaeger
+    url: https://www.jaegertracing.io
+    repo: https://github.com/jaegertracing/jaeger
+    category: Monitoring
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs, political-statement]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/jaegertracing/jaeger/blob/main/AI_POLICY.md
+        note: "AI can be used to draft code, tests and docs; contributors must understand, test and declare it"
+        checked: 2026-12-22
+      - tag: ai-tooling
+        url: https://github.com/jaegertracing/jaeger/commit/5ca428b8f7af89641d50c071c28eee4c22bb0cb8
+        note: "Commit by a maintainer's AI account (ysh-bot) with an AI trailer (Claude Fable 5.2); 60 of the last 100 carry one"
+        checked: 2026-12-22
+      - tag: llm-friendly-docs
+        url: https://github.com/jaegertracing/jaeger/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, Copilot instructions for AI agents"
+        checked: 2026-12-22
+      - tag: political-statement
+        url: https://www.jaegertracing.io/
+        note: "Homepage banner: 'We stand with our friends and colleagues in Ukraine'"
+        checked: 2026-12-22
+        archive: https://web.archive.org/web/20261219040314/https://www.jaegertracing.io/
+      - tag: political-statement
+        url: https://github.com/jaegertracing/jaeger/blob/main/README.md
+        note: "README banner: 'Stand With Ukraine'"
+        checked: 2026-12-22
+        archive: https://web.archive.org/web/20261218165318/https://github.com/jaegertracing/jaeger/blob/main/README.md
+  - name: KubeVirt
+    url: https://kubevirt.io
+    repo: https://github.com/kubevirt/kubevirt
+    category: Virtualization
+    tags: [ai-policy-permissive, ai-tooling, vague-ai-policy]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/kubevirt/community/blob/main/ai-contribution-policy.md
+        note: "AI tools are accepted as development assistants, with disclosure"
+        checked: 2026-12-22
+      - tag: ai-tooling
+        url: https://github.com/kubevirt/kubevirt/commit/03e551365524f35823b450e3d8465019057dd1c5
+        note: "Commit by a core contributor with an AI trailer (GPT-6.1 Terra (OpenCode)); 36 of the last 100 carry one"
+        checked: 2026-12-22
+      - tag: vague-ai-policy
+        url: https://github.com/kubevirt/community/blob/main/ai-contribution-policy.md
+        note: "'Low-effort submissions that appear to be unreviewed AI output may be rejected'; the policy defines neither 'low-effort' nor how it is judged"
+        checked: 2026-12-22
+        archive: https://web.archive.org/web/20261203023848/https://github.com/kubevirt/community/blob/main/ai-contribution-policy.md
+  - name: Knip
+    url: https://knip.dev
+    repo: https://github.com/webpro-nl/knip
+    category: Developer tools
+    tags: [ai-policy-permissive, llm-friendly-docs, funding-open, vague-ai-policy]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/webpro-nl/knip/blob/main/AI_POLICY.md
+        note: "AI tools are welcome and use need not be disclosed; contributors must understand and verify the change"
+        checked: 2026-12-22
+      - tag: llm-friendly-docs
+        url: https://github.com/webpro-nl/knip/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, Copilot instructions for AI agents"
+        checked: 2026-12-22
+      - tag: funding-open
+        url: https://github.com/webpro-nl/knip/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Open Collective"
+        checked: 2026-12-22
+      - tag: vague-ai-policy
+        url: https://github.com/webpro-nl/knip/blob/main/AI_POLICY.md
+        note: "'Generated pull requests and slop may be closed without explanation'; the policy does not define 'slop'"
+        checked: 2026-12-22
+        archive: https://web.archive.org/web/20261025152300/https://github.com/webpro-nl/knip/blob/main/AI_POLICY.md
+  - name: tududi
+    url: https://tududi.com
+    repo: https://github.com/chrisvel/tududi
+    category: Productivity and file sync
+    tags: [llm-friendly-docs, funding-open]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/chrisvel/tududi/blob/main/CLAUDE.md
+        note: "Ships CLAUDE.md for AI agents"
+        checked: 2026-12-22
+      - tag: funding-open
+        url: https://github.com/chrisvel/tududi/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Patreon, Buy Me a Coffee"
+        checked: 2026-12-22
+  - name: wanderer
+    url: https://wanderer.to
+    repo: https://github.com/open-wanderer/wanderer
+    category: Health and fitness
+    tags: [ai-policy-permissive, funding-open]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/open-wanderer/wanderer/blob/dev/CONTRIBUTING.md
+        note: "AI assistance is allowed; contributors should understand, review and test the changes"
+        checked: 2026-12-22
+      - tag: funding-open
+        url: https://github.com/open-wanderer/wanderer/blob/dev/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Liberapay, Buy Me a Coffee"
         checked: 2026-12-22
