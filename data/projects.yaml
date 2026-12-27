@@ -9211,3 +9211,41 @@ projects:
         url: https://github.com/yfosp/start-here/blob/main/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
         checked: 2026-12-26
+  - name: Haven
+    url: https://github.com/thiagomvas/haven
+    repo: https://github.com/thiagomvas/haven
+    category: Server management
+    tags: [ai-policy-permissive, vague-ai-policy]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/thiagomvas/haven/blob/master/CONTRIBUTING.md
+        note: "AI tools are not prohibited; contributors are responsible for the code and must test it"
+        checked: 2026-12-26
+      - tag: vague-ai-policy
+        url: https://github.com/thiagomvas/haven/blob/master/CONTRIBUTING.md
+        note: "'Open issues that were obviously written by AI will be closed and not considered'; the policy does not say how that is judged"
+        checked: 2026-12-26
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/haven/vague-ai-policy-1
+  - name: DevTrack
+    url: https://dev-track.app
+    repo: https://github.com/VarshithReddy2006/DevTrack
+    category: Education
+    tags: [ai-features, ai-policy-permissive, llm-friendly-docs, vague-ai-policy]
+    evidence:
+      - tag: ai-features
+        url: https://dev-track.app/llms.txt
+        note: "Project site: includes AI mentoring (Pluto AI)"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/VarshithReddy2006/DevTrack/blob/main/CONTRIBUTING.md
+        note: "AI tools may be used as development aids where permitted; they do not replace understanding and testing"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://dev-track.app/llms.txt
+        note: "Ships llms.txt for AI agents"
+        checked: 2026-12-26
+      - tag: vague-ai-policy
+        url: https://github.com/VarshithReddy2006/DevTrack/blob/main/CONTRIBUTING.md
+        note: "'AI-generated PRs that do not represent genuine contributions' must not be merged; the policy does not define 'genuine'"
+        checked: 2026-12-26
+        proof: https://github.com/JustBeanie/chill-foss-proofs/tree/main/proofs/devtrack/vague-ai-policy-1
