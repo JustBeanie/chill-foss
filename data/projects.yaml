@@ -6213,3 +6213,3001 @@ projects:
         url: https://github.com/open-wanderer/wanderer/blob/dev/.github/FUNDING.yml
         note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Liberapay, Buy Me a Coffee"
         checked: 2026-12-22
+  - name: Algo Solutions
+    url: https://huerte.github.io/algo-solutions/
+    repo: https://github.com/Huerte/algo-solutions
+    category: Education
+    tags: []
+    evidence: []
+  - name: afrigov
+    url: https://afrigov.dev
+    repo: https://github.com/afrigov/afrigov
+    category: Libraries
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/afrigov/afrigov/commit/f0ca233d57b22f7ef3e78b1cdfd2ac8ec4426e4e
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5 (1M context)); 77 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: Lyra
+    url: https://lyra-website-rho.vercel.app
+    repo: https://github.com/DhruvHarani1/lyra
+    category: Audio
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/DhruvHarani1/lyra/commit/1da1aff5c36400bf66938862f4bb3f99e88e9f11
+        note: "Commit by a core contributor with an AI trailer (Claude Sonnet 5.5); 80 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: "Duke (Java kernel)"
+    url: https://github.com/JackFurton/who-would-build-a-kernel-in-java
+    repo: https://github.com/JackFurton/who-would-build-a-kernel-in-java
+    category: Operating systems
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/JackFurton/who-would-build-a-kernel-in-java/commit/bba523bf945c5046dcca893296944d1341327f6c
+        note: "Merged commit with an AI trailer (Copilot); 6 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: LeakLens
+    url: https://eyadstein.github.io/leaklens/
+    repo: https://github.com/eyadstein/leaklens
+    category: Developer tools
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/eyadstein/leaklens/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Flinkboot
+    url: https://flinkboot.com
+    repo: https://github.com/Sekelenao/Flinkboot
+    category: Libraries
+    tags: [ai-policy-permissive, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/Sekelenao/Flinkboot/blob/main/CONTRIBUTING.md
+        note: "Generative AI tools are welcome; usage must be disclosed and contributors stay responsible for the code"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/Sekelenao/Flinkboot/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: tabulint
+    url: https://github.com/ismayilzeynal/tabulint-oss-az
+    repo: https://github.com/ismayilzeynal/tabulint-oss-az
+    category: Developer tools
+    tags: [ai-policy-permissive]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/ismayilzeynal/tabulint-oss-az/blob/main/docs/contributing-opportunities.md
+        note: "AI assistance is welcome; contributors should understand and review the change"
+        checked: 2026-12-26
+  - name: Moizy Open Source Issues
+    url: https://github.com/moizycodes/moizy-open-source-issues
+    repo: https://github.com/moizycodes/moizy-open-source-issues
+    category: Open source practice
+    tags: []
+    evidence: []
+  - name: Hybrid Recommendation System
+    url: https://github.com/Hosein-imani/hybrid-recommendation-system
+    repo: https://github.com/Hosein-imani/hybrid-recommendation-system
+    category: Education
+    tags: []
+    evidence: []
+  - name: Slippery Penguin
+    url: https://github.com/stlynnxx/Slippery-Penguin
+    repo: https://github.com/stlynnxx/Slippery-Penguin
+    category: Security
+    tags: [funding-open]
+    evidence:
+      - tag: funding-open
+        url: https://github.com/stlynnxx/Slippery-Penguin#readme
+        note: "README links donations via Ko-fi"
+        checked: 2026-12-26
+  - name: wardenIQ
+    url: https://adlerqa.in/products/wardeniq
+    repo: https://github.com/adlerqa/wardeniq
+    category: Developer tools
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/adlerqa/wardeniq
+        note: "Repo: AI test intelligence platform for requirements, docs and code changes"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/adlerqa/wardeniq/commit/c505c6ed225a613f4e453b54749951f949d92b2e
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 15 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: Critique
+    url: https://critique.page
+    repo: https://github.com/BistaDinesh03/critique
+    category: Collaboration
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/BistaDinesh03/critique/commit/a07f656cee92214806ba91353777134f756fdbe0
+        note: "Commit by a core contributor with an AI trailer (OpenCode); 2 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: NullMotion
+    url: https://www.nullmotion.com
+    repo: https://github.com/blixvip/NullMotion
+    category: Photos and media
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/blixvip/NullMotion/commit/d34653c9305843ad73ac1aa473ce1c83cde24f51
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 23 of the last 97 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/blixvip/NullMotion/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/blixvip/NullMotion/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Buy Me a Coffee"
+        checked: 2026-12-26
+  - name: Scenet
+    url: https://creatoan.github.io/scenet/
+    repo: https://github.com/creatoan/scenet
+    category: Graphics and design
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/creatoan/scenet/blob/main/CONTRIBUTING.md
+        note: "Contributions made with AI are welcome; tests and automated review decide"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/creatoan/scenet/commit/054c62bd9b1831366ca99663cf8c047ff3312341
+        note: "Commit by a core contributor with an AI trailer (Claude Sonnet 5.6); 94 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/creatoan/scenet/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, Copilot instructions for AI agents"
+        checked: 2026-12-26
+  - name: breakinggood
+    url: https://github.com/eklavya2201/breakinggood
+    repo: https://github.com/eklavya2201/breakinggood
+    category: Developer tools
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/eklavya2201/breakinggood
+        note: "README: with an AI key set, it hands the README and file tree to the model"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/eklavya2201/breakinggood/commit/cb0827342e2de86a148bf35d06ca4028ab2fc1dd
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 17 of the last 64 carry one"
+        checked: 2026-12-26
+  - name: kdemos
+    url: https://kdemos.com
+    repo: https://github.com/francordel/kdemos
+    category: Productivity and file sync
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/francordel/kdemos/commit/11e1386baab64686e8f7786180b28beaff366a87
+        note: "Commit by a core contributor with an AI trailer (Claude Fable 5); 8 of the last 95 carry one"
+        checked: 2026-12-26
+  - name: API Contract Guardian
+    url: https://github.com/komallsingh/api-contract-guardian
+    repo: https://github.com/komallsingh/api-contract-guardian
+    category: Developer tools
+    tags: []
+    evidence: []
+  - name: Simple Invoicing
+    url: https://app.gstbill.in
+    repo: https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software
+    category: Finance
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/commit/cfb1ec810a9e65c28051a581690dd2a33c0fcdf6
+        note: "Merged commit with an AI trailer (Claude Opus 5.6); 3 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: CAREERFORGE
+    url: https://careerforgewebapp.vercel.app
+    repo: https://github.com/Pratyush-Panda-2006/CAREERFORGE
+    category: Open source practice
+    tags: []
+    evidence: []
+  - name: TMP Glyph Audit
+    url: https://openupm.com/packages/com.rizgarozan.tmp-glyph-audit/
+    repo: https://github.com/RizgarOzan/tmp-glyph-audit
+    category: Developer tools
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/RizgarOzan/tmp-glyph-audit/commit/86dbfcd3e8f31a9ee5c56bdcbe49df8c3de15721
+        note: "Commit by a core contributor with an AI trailer (Claude Sonnet 5.5); 1 of the last 20 carry one"
+        checked: 2026-12-26
+  - name: SentientGate
+    url: https://github.com/shrihari7396/SentientGate--AI-Powered-Runtime-Security-for-Cloud-Native-Microservices
+    repo: https://github.com/shrihari7396/SentientGate--AI-Powered-Runtime-Security-for-Cloud-Native-Microservices
+    category: Security
+    tags: []
+    evidence: []
+  - name: Tranquilo
+    url: https://github.com/tranquilo-art/tranquilo-app
+    repo: https://github.com/tranquilo-art/tranquilo-app
+    category: Education
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/tranquilo-art/tranquilo-app/commit/9238272c9e37ef39bdd4d065f898c00393e1d5e0
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 45 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/tranquilo-art/tranquilo-app/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/tranquilo-art/tranquilo-app/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Patreon"
+        checked: 2026-12-26
+  - name: releaseproof
+    url: https://ujjwalv01.github.io/releaseproof/
+    repo: https://github.com/ujjwalv01/releaseproof
+    category: Security
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/ujjwalv01/releaseproof/commit/3bd86dcfeef79c662889e333ca8fc44e4e8643fa
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 21 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: "8f4e"
+    url: https://8f4e.com
+    repo: https://github.com/8f4e/8f4e
+    category: Programming languages
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/8f4e/8f4e/blob/main/.coderabbit.yaml
+        note: "AI review or agent automation configured (.coderabbit.yaml)"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/8f4e/8f4e/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: TubeHaus
+    url: https://github.com/biolend83/tubehaus
+    repo: https://github.com/biolend83/tubehaus
+    category: Privacy
+    tags: [ai-policy-permissive, ai-tooling, funding-open]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/biolend83/tubehaus/blob/main/README.md
+        note: "Pull requests should disclose whether an AI tool helped"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/biolend83/tubehaus/commit/630fcebd1d5ce0901e242d18378e331168ea142c
+        note: "Merged commit with an AI trailer (Claude Opus 5.5); 3 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/biolend83/tubehaus/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Ko-fi"
+        checked: 2026-12-26
+  - name: dkit
+    url: https://github.com/Bytewave1/dkit
+    repo: https://github.com/Bytewave1/dkit
+    category: Developer tools
+    tags: [ai-policy-permissive, ai-tooling]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/Bytewave1/dkit/blob/main/CONTRIBUTING.md
+        note: "AI-assisted contributions are welcome; say so in the PR and be able to explain every change"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/Bytewave1/dkit/commit/91d3cb7ac32c1742b644038dd36669de39072b77
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 2 of the last 44 carry one"
+        checked: 2026-12-26
+  - name: Vega
+    url: https://vega-psi-lac.vercel.app
+    repo: https://github.com/DhruvHarani1/vega
+    category: Audio
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/DhruvHarani1/vega/commit/0725281a3edf8edbc9d5d12ffaf5e8bb712a4d23
+        note: "Commit by a core contributor with an AI trailer (Claude Sonnet 5.5); 57 of the last 63 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/DhruvHarani1/vega/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: Embed Catalog
+    url: https://embedcatalog.com
+    repo: https://github.com/embedcatalog/embedcatalog
+    category: Developer tools
+    tags: []
+    evidence: []
+  - name: Sotto
+    url: https://getsotto.co.uk
+    repo: https://github.com/getsotto/sotto
+    category: Security
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/getsotto/sotto
+        note: "README: local MCP server lets coding agents discover and run project-declared tasks"
+        checked: 2026-12-26
+  - name: SciProof
+    url: https://hayagrivai-labs.github.io/sciproof/
+    repo: https://github.com/hayagrivai-labs/sciproof
+    category: Science and engineering
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/hayagrivai-labs/sciproof
+        note: "README: MCP server for AI agents (`sciproof mcp`)"
+        checked: 2026-12-26
+  - name: tuiba
+    url: https://github.com/Huseynteymurzade28/tuiba
+    repo: https://github.com/Huseynteymurzade28/tuiba
+    category: Games
+    tags: []
+    evidence: []
+  - name: "51 Web Projects"
+    url: https://github.com/jaikaran109/51_Web_Projects
+    repo: https://github.com/jaikaran109/51_Web_Projects
+    category: Open source practice
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/jaikaran109/51_Web_Projects/commit/9fe401a0c5fc2102d5d1d1edd7c5ec8f83cba31c
+        note: "Commit by a core contributor with an AI trailer (Copilot); 3 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: AI Edit Studio
+    url: https://laaielichter.github.io/Ai-edit-studio/
+    repo: https://github.com/laaielichter/Ai-edit-studio
+    category: Photos and media
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/laaielichter/Ai-edit-studio
+        note: "README: local-first video editor for creators and their AI agents"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/laaielichter/Ai-edit-studio/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: piscout
+    url: https://inkacuity.com/projects/piscout
+    repo: https://github.com/MilkteaTW1/piscout
+    category: Server management
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/MilkteaTW1/piscout/commit/67c5496d0ffed25da7a75fac31b6bb3e369116a6
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 33 of the last 90 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/MilkteaTW1/piscout/blob/main/llms.txt
+        note: "Ships llms.txt for AI agents"
+        checked: 2026-12-26
+  - name: open-bpo
+    url: https://github.com/nitturkaryash/open-bpo
+    repo: https://github.com/nitturkaryash/open-bpo
+    category: Business
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/nitturkaryash/open-bpo
+        note: "README: run an AI call center on your laptop"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/nitturkaryash/open-bpo/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, llms.txt for AI agents"
+        checked: 2026-12-26
+  - name: Free LLM API Hub
+    url: https://freellmapihub.com
+    repo: https://github.com/pacocartones/free-llm-api-hub
+    category: Developer tools
+    tags: [ai-policy-permissive, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/pacocartones/free-llm-api-hub/blob/main/AI_POLICY.md
+        note: "Contributions made with the help of AI are welcome, with disclosure"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/pacocartones/free-llm-api-hub/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Pinfold
+    url: https://pinfold.page
+    repo: https://github.com/Tektrix/pinfold
+    category: Bookmarks
+    tags: []
+    evidence: []
+  - name: BeforeYouPaste
+    url: https://aamirtechs.github.io/beforeyoupaste/
+    repo: https://github.com/aamirtechs/beforeyoupaste
+    category: Privacy
+    tags: []
+    evidence: []
+  - name: StarStruck
+    url: https://github.com/AkulTyagi11/StarStruck
+    repo: https://github.com/AkulTyagi11/StarStruck
+    category: Developer tools
+    tags: []
+    evidence: []
+  - name: L'Atelier
+    url: https://github.com/anonhym/latelier
+    repo: https://github.com/anonhym/latelier
+    category: Developer tools
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/anonhym/latelier/commit/1cb70abfc42cd113b9f6d0725e5972b6f24965bd
+        note: "Commit by a core contributor with an AI trailer (Claude); 61 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/anonhym/latelier/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: answerLoops
+    url: https://answerloops.com
+    repo: https://github.com/answerLoops/answerLoops
+    category: Collaboration
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/answerLoops/answerLoops
+        note: "README: AI-powered community support using your own documentation"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/answerLoops/answerLoops/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: Argus
+    url: https://github.com/argus-code-scanning/argus-codescan-mcp
+    repo: https://github.com/argus-code-scanning/argus-codescan-mcp
+    category: Security
+    tags: [ai-features, ai-tooling, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/argus-code-scanning/argus-codescan-mcp
+        note: "Repo: security scanner with an MCP server"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/argus-code-scanning/argus-codescan-mcp/commit/3dc48b580cbe6f74ca3fd418780f83b337fdc99f
+        note: "Commit by a core contributor with an AI trailer (Cursor); 2 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/argus-code-scanning/argus-codescan-mcp/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Buy Me a Coffee"
+        checked: 2026-12-26
+  - name: Avenx.js
+    url: https://docs.avenx-js.com
+    repo: https://github.com/Avenx-JS/avenx-js
+    category: Web frameworks and runtimes
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Avenx-JS/avenx-js/commit/5cb52db760ca595dc7498ae6cf916228b9993b60
+        note: "Merged commit with an AI trailer (Claude Haiku 5.5); 4 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: easyedit
+    url: https://github.com/blixvip/easyedit
+    repo: https://github.com/blixvip/easyedit
+    category: Photos and media
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/blixvip/easyedit
+        note: "README: works with your AI bot; the LLM step can be turned off"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/blixvip/easyedit/commit/612df7d2323364fbf899b8bab63d092d60820d5b
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 23 of the last 71 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/blixvip/easyedit/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Claude Skills Atlas
+    url: https://claude-skills-atlas-website.vercel.app
+    repo: https://github.com/cellrishi-code/claude-skills-atlas
+    category: Developer tools
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/cellrishi-code/claude-skills-atlas
+        note: "README: library of reusable AI skills, prompts, workflows and agents"
+        checked: 2026-12-26
+  - name: open_source_issue_contribution
+    url: https://github.com/codepiyusss/open_source_issue_contribution
+    repo: https://github.com/codepiyusss/open_source_issue_contribution
+    category: Open source practice
+    tags: []
+    evidence: []
+  - name: Ratchet
+    url: https://github.com/deimos-hq/ratchet
+    repo: https://github.com/deimos-hq/ratchet
+    category: Developer tools
+    tags: [ai-features, ai-tooling, llm-friendly-docs, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/deimos-hq/ratchet
+        note: "README: an effect gate for AI agents"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/deimos-hq/ratchet/commit/c0c77e9db03fdd4253615cb3bae415919fac724a
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 52 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/deimos-hq/ratchet/blob/main/CLAUDE.md
+        note: "Ships CLAUDE.md for AI agents"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/deimos-hq/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
+  - name: TTT Editor
+    url: http://tttedit.dev
+    repo: https://github.com/eugenioenko/ttt
+    category: Editors
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/eugenioenko/ttt/commit/8319313abd4d5627f3ffbe0f5f6ff405a90cc617
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 4 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/eugenioenko/ttt/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Run My Agents
+    url: https://run-my-agents.flisk.si
+    repo: https://github.com/flisk-sh/run-my-agents
+    category: Developer tools
+    tags: [ai-features, ai-tooling, llm-friendly-docs, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/flisk-sh/run-my-agents
+        note: "README: run many Claude Code sessions on one repo"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/flisk-sh/run-my-agents/commit/fa8dd3e4c3750fc4fdb60ebc0225b0c4b471db73
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 36 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/flisk-sh/run-my-agents/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/flisk-sh/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
+  - name: Privatium
+    url: https://dev.mongefranco.com/privatium/
+    repo: https://github.com/gabrielmongefranco/privatium
+    category: Libraries
+    tags: [llm-friendly-docs, funding-open]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/gabrielmongefranco/privatium/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, Copilot instructions for AI agents"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/gabrielmongefranco/privatium/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
+  - name: Local Time Tracker
+    url: https://github.com/HafidIdrissi/Time-Tracker
+    repo: https://github.com/HafidIdrissi/Time-Tracker
+    category: Time tracking
+    tags: []
+    evidence: []
+  - name: archy
+    url: https://github.com/hslee16/Archy
+    repo: https://github.com/hslee16/Archy
+    category: Developer tools
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/hslee16/Archy/commit/54f83eee148ad64dfb2937742f8ffbb8a3da5eb9
+        note: "Commit by a core contributor with an AI trailer (Claude Sonnet 5.6); 65 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/hslee16/Archy/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: aiset
+    url: https://github.com/JamshidS/aiset
+    repo: https://github.com/JamshidS/aiset
+    category: Developer tools
+    tags: [ai-features, ai-policy-permissive, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/JamshidS/aiset
+        note: "README: turn your repositories into a team of Claude Code agents"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/JamshidS/aiset/blob/master/CONTRIBUTING.md
+        note: "AI-assisted contributions are welcome; contributors read every line and say what was generated"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/JamshidS/aiset/commit/43a165fd37339b2ca4ac25f3b794dab111b7bf8b
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 18 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: YAADO
+    url: https://github.com/knnmelprop/YAADO
+    repo: https://github.com/knnmelprop/YAADO
+    category: Science and engineering
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/knnmelprop/YAADO/commit/244c1ba4e2d04d5d2ee81699dc57cdb8203d787e
+        note: "Merged commit with an AI trailer (Claude Sonnet 5.6); 34 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/knnmelprop/YAADO/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Pa-Varaq
+    url: https://github.com/mahanmntz/pa-varaq
+    repo: https://github.com/mahanmntz/pa-varaq
+    category: Collaboration
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/mahanmntz/pa-varaq/commit/bd18dd3fbfa832a8dd0fc986bb3d8f759a10354a
+        note: "Commit by a core contributor with an AI trailer (Claude Sonnet 5.5); 3 of the last 21 carry one"
+        checked: 2026-12-26
+  - name: Melyar
+    url: https://github.com/MAKHMUDuz/melyar
+    repo: https://github.com/MAKHMUDuz/melyar
+    category: Audio
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/MAKHMUDuz/melyar/commit/2f3d73f6d84187538d2d825c35d8c38ec2de46a1
+        note: "Commit by a core contributor with an AI trailer (BOB); 7 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: "Explain Diff (HTML)"
+    url: https://malav2110.github.io/explain-diff-html/
+    repo: https://github.com/malav2110/explain-diff-html
+    category: Developer tools
+    tags: [ai-features, ai-policy-permissive, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/malav2110/explain-diff-html
+        note: "README: agent skill for Claude Code, Codex and Cursor"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/malav2110/explain-diff-html/blob/main/CONTRIBUTING.md
+        note: "AI-assisted pull requests are welcome; contributors check the code and the output"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/malav2110/explain-diff-html/commit/5105f33d37b5b0eb14835e9d7b4d15044d9228cd
+        note: "Merged commit with an AI trailer (Copilot); 6 of the last 65 carry one"
+        checked: 2026-12-26
+  - name: gknowledge
+    url: https://openapi.github.io/gknowledge
+    repo: https://github.com/openapi/gknowledge
+    category: Knowledge management
+    tags: [ai-features, ai-policy-permissive, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/openapi/gknowledge
+        note: "Repo: turns documents into AI-assisted knowledge bases"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/openapi/gknowledge/blob/main/CONTRIBUTING.md
+        note: "AI-assisted contributions are welcome; say so in the PR and understand the code"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/openapi/gknowledge/commit/5ca123c35f63e013ba33e055a6605b471c11a516
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 61 of the last 99 carry one"
+        checked: 2026-12-26
+  - name: Orbit Docs
+    url: https://orbit-docs-eta.vercel.app
+    repo: https://github.com/Orbit-xyz/orbit-docs
+    category: Cryptocurrency
+    tags: []
+    evidence: []
+  - name: toolism
+    url: https://github.com/rakeshnitb23/toolism
+    repo: https://github.com/rakeshnitb23/toolism
+    category: Developer tools
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/rakeshnitb23/toolism
+        note: "README: measures and cuts the token cost of agent tool definitions"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/rakeshnitb23/toolism/commit/62dace8c78cbdba150f4e56648a43be606758592
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5 (1M context)); 9 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: visio-mcp
+    url: https://github.com/rp2839/visio-mcp
+    repo: https://github.com/rp2839/visio-mcp
+    category: Graphics and design
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/rp2839/visio-mcp
+        note: "README: diagram editor that a person and an LLM can edit together"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/rp2839/visio-mcp/commit/05af2f5b1f49354bc76d24382015dcc8d7bbc87f
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 20 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/rp2839/visio-mcp/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: Patzer
+    url: https://sikamikanikobg.github.io/patzer/
+    repo: https://github.com/SikamikanikoBG/patzer
+    category: Games
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/SikamikanikoBG/patzer
+        note: "README: self-hosted, AI-coached chess"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/SikamikanikoBG/patzer/commit/660fa3125a8920c5d2eae138ca09f2a9f48e7e52
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 38 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: Kat Notes
+    url: https://github.com/Yjnnev/Kat-Notes
+    repo: https://github.com/Yjnnev/Kat-Notes
+    category: Notes
+    tags: []
+    evidence: []
+  - name: specs2016
+    url: https://github.com/yoavnir/specs2016
+    repo: https://github.com/yoavnir/specs2016
+    category: System tools
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/yoavnir/specs2016/blob/dev/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: env-saaf
+    url: https://env-saaf.vercel.app
+    repo: https://github.com/abhi478jeetur-rgb/env-saaf
+    category: Libraries
+    tags: []
+    evidence: []
+  - name: MCP Detector
+    url: https://www.npmjs.com/package/mcp-detector
+    repo: https://github.com/adebayomoses/mcp-detector
+    category: Security
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/adebayomoses/mcp-detector
+        note: "README: safety check for MCP servers used by AI assistants"
+        checked: 2026-12-26
+  - name: maintainer-agent
+    url: https://agentsmith-tools.github.io/maintainer-agent/
+    repo: https://github.com/agentsmith-tools/maintainer-agent
+    category: Developer tools
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/agentsmith-tools/maintainer-agent
+        note: "README: runs Claude Code, Codex, Cursor or opencode on a timer to maintain a repository"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/agentsmith-tools/maintainer-agent/commit/edfe2a6a37991fd48b5c788042d73252b94bea5c
+        note: "Commit by a core contributor with an AI trailer (Claude); 29 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: Phantom
+    url: https://github.com/alok-108/phantom
+    repo: https://github.com/alok-108/phantom
+    category: Programming languages
+    tags: []
+    evidence: []
+  - name: code-review-skill
+    url: https://github.com/amirbena/code-review-skill
+    repo: https://github.com/amirbena/code-review-skill
+    category: Developer tools
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/amirbena/code-review-skill
+        note: "README: read-only code review skill for AI coding agents"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/amirbena/code-review-skill/commit/34011c38671489a4c3c71098894784961383ae83
+        note: "Commit by a core contributor with an AI trailer (Claude Sonnet 5.5); 62 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/amirbena/code-review-skill/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: Evergreen
+    url: https://arminazimi.github.io/evergreen/
+    repo: https://github.com/arminazimi/evergreen
+    category: Developer tools
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/arminazimi/evergreen/blob/main/GOVERNANCE.md
+        note: "Coding agents follow the same gates as a person; the account that opens the PR is responsible"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/arminazimi/evergreen/commit/ddf7dd17622d4a2f201a4b98537739bc25859d95
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 37 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/arminazimi/evergreen/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, Copilot instructions, llms.txt for AI agents"
+        checked: 2026-12-26
+  - name: agent-config-audit
+    url: https://basitalisandhu.github.io/agent-config-audit/
+    repo: https://github.com/basitalisandhu/agent-config-audit
+    category: Security
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/basitalisandhu/agent-config-audit
+        note: "Repo: audits AI agent configuration for security risks"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/basitalisandhu/agent-config-audit/commit/8b92c45cc167e455defd93f1771a7a7d9f3c7b5e
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 15 of the last 23 carry one"
+        checked: 2026-12-26
+  - name: llm-inference
+    url: https://github.com/bhargavchintam/llm-inference
+    repo: https://github.com/bhargavchintam/llm-inference
+    category: Education
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/bhargavchintam/llm-inference
+        note: "README: an LLM inference stack written in NumPy"
+        checked: 2026-12-26
+  - name: coalesce-java
+    url: https://github.com/BitanSarkar/coalesce-java
+    repo: https://github.com/BitanSarkar/coalesce-java
+    category: Libraries
+    tags: []
+    evidence: []
+  - name: seed-scan
+    url: https://github.com/btclib-org/seed-scan
+    repo: https://github.com/btclib-org/seed-scan
+    category: Cryptocurrency
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/btclib-org/seed-scan/commit/d355d979f7c73ca532f180e986f581e2252ece29
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 59 of the last 70 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/btclib-org/seed-scan/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: CollectOSS
+    url: https://collectoss.org
+    repo: https://github.com/chaoss/CollectOSS
+    category: Developer tools
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/chaoss/CollectOSS/blob/main/.coderabbit.yaml
+        note: "AI review or agent automation configured (.coderabbit.yaml)"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/chaoss/CollectOSS/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Chocolatey Community Packages
+    url: https://community.chocolatey.org/profiles/chocolatey-community
+    repo: https://github.com/chocolatey-community/chocolatey-packages
+    category: System tools
+    tags: []
+    evidence: []
+  - name: plz
+    url: https://codekongdev.github.io/plz/
+    repo: https://github.com/codekongdev/plz
+    category: Developer tools
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/codekongdev/plz
+        note: "README: AI coding agent skills for Claude Code and Codex"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/codekongdev/plz/commit/197d6d95aae23a98fdfcad553078ff2b6447ca1b
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 2 of the last 32 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/codekongdev/plz/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Clips Kitty
+    url: https://colingpt9.github.io/clips-studio/
+    repo: https://github.com/ColinGPT9/clips-studio
+    category: Photos and media
+    tags: [ai-features, ai-tooling, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/ColinGPT9/clips-studio
+        note: "Repo: AI video clipper and editor"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/ColinGPT9/clips-studio/commit/4fd0e37228479eccad1f1340238872aa60059694
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 63 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/ColinGPT9/clips-studio/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): PayPal"
+        checked: 2026-12-26
+  - name: Housing Records
+    url: https://housingrecords.org
+    repo: https://github.com/crbtgab/housing-records
+    category: Research and knowledge
+    tags: []
+    evidence: []
+  - name: cubrid-mcp-server
+    url: https://cubrid-lab.github.io/cubrid-mcp-server/
+    repo: https://github.com/cubrid-lab/cubrid-mcp-server
+    category: Developer tools
+    tags: [ai-features, ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/cubrid-lab/cubrid-mcp-server
+        note: "README: MCP server that lets LLMs inspect CUBRID schemas and run read-only queries"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/cubrid-lab/cubrid-mcp-server/blob/main/CONTRIBUTING.md
+        note: "Human-authored and AI-assisted PRs are reviewed by the same criteria"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/cubrid-lab/cubrid-mcp-server/commit/f65e353093da34340c00919a78ea0a9b48d848ad
+        note: "Commit by a core contributor with an AI trailer (Claude); 27 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/cubrid-lab/cubrid-mcp-server/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, llms.txt for AI agents"
+        checked: 2026-12-26
+  - name: Wardlatch
+    url: https://wardlatch.tech
+    repo: https://github.com/deimos-hq/wardlatch
+    category: Security
+    tags: [ai-tooling, funding-open]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/deimos-hq/wardlatch/commit/1e973e6feb117f4b0349107cb0fc9afeb6be675d
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 54 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/deimos-hq/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
+  - name: reviewer
+    url: https://github.com/dheerajjha/reviewer
+    repo: https://github.com/dheerajjha/reviewer
+    category: Developer tools
+    tags: []
+    evidence: []
+  - name: ClimbUp
+    url: https://climbup.es
+    repo: https://github.com/enlike21/ClimbUp
+    category: Health and fitness
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/enlike21/ClimbUp
+        note: "README: AI assistant uses an LLM to turn messages into route searches"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/enlike21/ClimbUp/commit/6f718442052adbd2aae69be7de40dbbcd3da6ada
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 7 of the last 13 carry one"
+        checked: 2026-12-26
+  - name: Feima Design
+    url: https://github.com/feimacode/open-design-agent-kit
+    repo: https://github.com/feimacode/open-design-agent-kit
+    category: Graphics and design
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/feimacode/open-design-agent-kit
+        note: "README: design tools inside the coding agent you already use"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/feimacode/open-design-agent-kit/commit/579c2da0ad2294ad494b736988b56aefe1b115fa
+        note: "Merged commit with an AI trailer (Claude Opus 5.5); 48 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: First Contributions
+    url: https://firstcontributions.github.io
+    repo: https://github.com/firstcontributions/first-contributions
+    category: Open source practice
+    tags: [funding-open]
+    evidence:
+      - tag: funding-open
+        url: https://github.com/firstcontributions/first-contributions/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
+  - name: Murmury
+    url: https://murmury.pages.dev
+    repo: https://github.com/GianlucaBave/murmury
+    category: Productivity and file sync
+    tags: [ai-features, ai-policy-permissive]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/GianlucaBave/murmury
+        note: "Repo: AI harness for calls on Mac and Windows"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/GianlucaBave/murmury/blob/main/CONTRIBUTING.md
+        note: "AI-assisted contributions are welcome; understand, test and be able to explain the change"
+        checked: 2026-12-26
+  - name: react-native-better-maps
+    url: https://gmi.software/open-source
+    repo: https://github.com/gmi-software/react-native-better-maps
+    category: Libraries
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/gmi-software/react-native-better-maps/commit/9a7cab69d4b0f220d0b6fad1ac48fb4fc2f3f635
+        note: "Commit by a core contributor with an AI trailer (Cursor); 1 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: zod-india
+    url: https://github.com/Krrishkumar125/zod-india
+    repo: https://github.com/Krrishkumar125/zod-india
+    category: Libraries
+    tags: []
+    evidence: []
+  - name: Godotwright
+    url: https://laaielichter.github.io/Godotwright/
+    repo: https://github.com/laaielichter/Godotwright
+    category: Developer tools
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/laaielichter/Godotwright
+        note: "README: Godot 4 toolkit for coding agents, with a CLI and MCP server"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/laaielichter/Godotwright/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, llms.txt for AI agents"
+        checked: 2026-12-26
+  - name: Stashpad
+    url: https://laaielichter.github.io/Stashpad/
+    repo: https://github.com/laaielichter/Stashpad
+    category: Developer tools
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/laaielichter/Stashpad
+        note: "Repo: local memory for AI coding agents"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/laaielichter/Stashpad/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, llms.txt for AI agents"
+        checked: 2026-12-26
+  - name: blindbucket
+    url: https://github.com/LennardGeissler/blindbucket
+    repo: https://github.com/LennardGeissler/blindbucket
+    category: Backup and storage
+    tags: []
+    evidence: []
+  - name: Baronial
+    url: https://github.com/marstr/baronial
+    repo: https://github.com/marstr/baronial
+    category: Finance
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/marstr/baronial/commit/0d161fbe33ca6ed829ec459d209fa9efb581add0
+        note: "Commit by a core contributor with an AI trailer (Copilot); 2 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: OffPDF
+    url: https://offpdf.com
+    repo: https://github.com/McanKul/offpdf
+    category: Document management
+    tags: []
+    evidence: []
+  - name: Architecture Intelligence Platform
+    url: https://github.com/michaelegner/architecture-intelligence-platform
+    repo: https://github.com/michaelegner/architecture-intelligence-platform
+    category: Developer tools
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/michaelegner/architecture-intelligence-platform
+        note: "Repo: architecture context for AI agents"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/michaelegner/architecture-intelligence-platform/commit/cbccb91d50ae312acc51dcd677853fc69a68af43
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 53 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/michaelegner/architecture-intelligence-platform/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: Chorrent
+    url: https://github.com/mrsarthi/Chorrent
+    repo: https://github.com/mrsarthi/Chorrent
+    category: File sharing
+    tags: [ai-policy-permissive]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/mrsarthi/Chorrent/blob/main/CONTRIBUTING.md
+        note: "Using AI is fine with disclosure; contributors should understand every line"
+        checked: 2026-12-26
+  - name: ContribIQ
+    url: https://github.com/nooriegarg/ContribIQ
+    repo: https://github.com/nooriegarg/ContribIQ
+    category: Developer tools
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/nooriegarg/ContribIQ
+        note: "README: AI-powered onboarding assistant for open source contributors"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/nooriegarg/ContribIQ/commit/448bbaf876372b86c6e30aaa2296ad2550828fd5
+        note: "Commit by a core contributor with an AI trailer (Copilot); 1 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: standup-digest
+    url: https://github.com/oasamz09-ctrl/standup-digest
+    repo: https://github.com/oasamz09-ctrl/standup-digest
+    category: Collaboration
+    tags: []
+    evidence: []
+  - name: OLO
+    url: https://ololabs.org
+    repo: https://github.com/olo-labs/olo
+    category: Automation
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/olo-labs/olo
+        note: "README: orchestration and governed tool execution for AI agents"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/olo-labs/olo/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: OpenVibely
+    url: https://openvibely.ai
+    repo: https://github.com/openvibely/openvibely
+    category: Developer tools
+    tags: [ai-features, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/openvibely/openvibely
+        note: "Repo: development environment for running coding agents at scale"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/openvibely/openvibely/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
+  - name: JVM-MCP
+    url: https://oscarbol09.github.io/jvm-mcp/
+    repo: https://github.com/oscarbol09/jvm-mcp
+    category: Developer tools
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/oscarbol09/jvm-mcp
+        note: "README: Java MCP server for Spring Boot inspection"
+        checked: 2026-12-26
+  - name: AfricaPEP
+    url: https://github.com/PatrickAttankurugu/AfricaPEP
+    repo: https://github.com/PatrickAttankurugu/AfricaPEP
+    category: Research and knowledge
+    tags: []
+    evidence: []
+  - name: fairly
+    url: https://github.com/Prabodh-dev/fairly
+    repo: https://github.com/Prabodh-dev/fairly
+    category: Web servers
+    tags: []
+    evidence: []
+  - name: ros2_lingua
+    url: https://purahan.github.io/ros2_lingua/
+    repo: https://github.com/purahan/ros2_lingua
+    category: Science and engineering
+    tags: [ai-features, ai-policy-permissive, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/purahan/ros2_lingua
+        note: "Repo: LLM grounding engine that turns natural language into ROS 2 actions"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/purahan/ros2_lingua/blob/main/CONTRIBUTING.md
+        note: "AI coding assistants are fine with disclosure; authors must be able to explain the change"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/purahan/ros2_lingua/commit/8610f6f5f63668f5cc50ddee3f2bdaff50f44244
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 1 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: Data Fabric
+    url: https://github.com/RhinoLink-Tech/data-fabric
+    repo: https://github.com/RhinoLink-Tech/data-fabric
+    category: Developer tools
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/RhinoLink-Tech/data-fabric
+        note: "README: gateway for AI apps to query data sources through SQL and MCP"
+        checked: 2026-12-26
+  - name: "RFSuite (Rotorflight Lua Suite)"
+    url: https://github.com/rotorflight/rotorflight-lua-ethos-suite
+    repo: https://github.com/rotorflight/rotorflight-lua-ethos-suite
+    category: Radio
+    tags: [ai-tooling, llm-friendly-docs, funding-open]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/rotorflight/rotorflight-lua-ethos-suite/commit/5b003e56bb9965fb834b816016adb1212dd506dc
+        note: "Commit by a core contributor with an AI trailer (Claude Sonnet 5); 51 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/rotorflight/rotorflight-lua-ethos-suite#readme
+        note: "README links donations via Open Collective"
+        checked: 2026-12-26
+  - name: ECX
+    url: https://github.com/saksham10arora-dotcom/ecx
+    repo: https://github.com/saksham10arora-dotcom/ecx
+    category: Developer tools
+    tags: [ai-features, ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/saksham10arora-dotcom/ecx
+        note: "README: one memory for every coding agent you use"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/saksham10arora-dotcom/ecx/blob/main/CONTRIBUTING.md
+        note: "AI help is fine; contributors should be able to explain every line"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/saksham10arora-dotcom/ecx/commit/ac61368a59570239b7ba21b997feeeb083d03933
+        note: "Merged commit with an AI trailer (copilot-swe-agent[bot]); 5 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/saksham10arora-dotcom/ecx/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Spring Lens
+    url: https://github.com/sdlc-pro/spring-lens
+    repo: https://github.com/sdlc-pro/spring-lens
+    category: Monitoring
+    tags: []
+    evidence: []
+  - name: Cablegram Community Server
+    url: https://cablegram.app
+    repo: https://github.com/seep-labs/cablegram-server
+    category: Media server
+    tags: [ai-tooling, funding-open]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/seep-labs/cablegram-server/commit/f93513fb662625c20fe2b1b520b3ad9c671f119a
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 5 of the last 16 carry one"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/seep-labs/cablegram-server/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Ko-fi"
+        checked: 2026-12-26
+  - name: SkeoTrace
+    url: https://skeo-trace.vercel.app
+    repo: https://github.com/skdas20/SkeoTrace
+    category: Business
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/skdas20/SkeoTrace/commit/287d5998dff9602cb292bccd16b6ddd0f7fc22d5
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 2 of the last 13 carry one"
+        checked: 2026-12-26
+  - name: SnowOps Labs
+    url: https://labs.snowops.net
+    repo: https://github.com/snowops-oss/snowopslabs
+    category: Education
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/snowops-oss/snowopslabs/blob/main/CLAUDE.md
+        note: "Ships CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: FinTwin
+    url: https://spiliosdimakopoulos.github.io/fintwin/
+    repo: https://github.com/SpiliosDimakopoulos/fintwin
+    category: Finance
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/SpiliosDimakopoulos/fintwin
+        note: "README: optional LLM memos with your own API key"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/SpiliosDimakopoulos/fintwin/commit/c352b715607eb89280b7dbc0266fe33a34ff38ac
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 2 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: Awesome Study Resources
+    url: https://github.com/StudentSuite/awesome-study-resources
+    repo: https://github.com/StudentSuite/awesome-study-resources
+    category: Education
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/StudentSuite/awesome-study-resources/commit/84dc8f46e28ac3ffc72644ed4205ba45f27ac743
+        note: "Merged commit with an AI trailer (Claude Opus 5.5); 5 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: Open Source Radar
+    url: https://radar.tanbirramim.com
+    repo: https://github.com/TanbirRamim/open-source-radar
+    category: Open source practice
+    tags: []
+    evidence: []
+  - name: PACT
+    url: https://pact-os.vercel.app
+    repo: https://github.com/TheVicky1/Pact_OS
+    category: Productivity and file sync
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/TheVicky1/Pact_OS/commit/82ad08c0a9f43a0f859ff3a6470d070a00e02862
+        note: "Merged commit with an AI trailer (Claude Opus 5.5); 4 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: Psalm
+    url: https://psalm.dev
+    repo: https://github.com/vimeo/psalm
+    category: Developer tools
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/vimeo/psalm/commit/51d972b0eb49e5e86eaad879b30651d7a615ffd0
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 24 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/vimeo/psalm/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: FeedKeeper
+    url: https://feedkeeper.cloud
+    repo: https://github.com/visualfusion/feedkeeper
+    category: Media server
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/visualfusion/feedkeeper
+        note: "README: includes a remote MCP server"
+        checked: 2026-12-26
+  - name: Qullamaggie Breakout Scanner
+    url: https://github.com/VladPetrariu/Qullamaggie-breakout-scanner
+    repo: https://github.com/VladPetrariu/Qullamaggie-breakout-scanner
+    category: Finance
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/VladPetrariu/Qullamaggie-breakout-scanner/commit/ff527940f06f14f60aca31aefc8a68f013f22568
+        note: "Commit by a core contributor with an AI trailer (Claude Fable 5); 11 of the last 48 carry one"
+        checked: 2026-12-26
+  - name: Stellar Event Sync
+    url: https://stellar-event-sync.vercel.app
+    repo: https://github.com/Webghost01-NG/stellar-event-sync
+    category: Cryptocurrency
+    tags: []
+    evidence: []
+  - name: wheelgap tracker
+    url: https://wheelgap.github.io/tracker/
+    repo: https://github.com/wheelgap/tracker
+    category: Developer tools
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/wheelgap/tracker/commit/63dffa8fe4dbaecd5e07099f724582f9bdaadb48
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 12 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: The Merchant Engine
+    url: https://themerchantengine.com
+    repo: https://github.com/Xdabier/themerchantengine
+    category: Business
+    tags: [ai-policy-permissive]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/Xdabier/themerchantengine/blob/main/CONTRIBUTING.md
+        note: "AI tools are allowed with disclosure in the pull request"
+        checked: 2026-12-26
+  - name: llvnim
+    url: https://github.com/xlebore3o4ka/llvnim23
+    repo: https://github.com/xlebore3o4ka/llvnim23
+    category: Libraries
+    tags: []
+    evidence: []
+  - name: Lab Track
+    url: https://lab-track-55119.web.app
+    repo: https://github.com/Yjnnev/Lab-Track
+    category: Business
+    tags: []
+    evidence: []
+  - name: minigit
+    url: https://github.com/YO-WHATS-UP2/minigit
+    repo: https://github.com/YO-WHATS-UP2/minigit
+    category: Education
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/YO-WHATS-UP2/minigit/commit/809c3c282af8792aed542ca99e083f0a214387ef
+        note: "Commit by a core contributor with an AI trailer (Claude Haiku 5.5); 2 of the last 34 carry one"
+        checked: 2026-12-26
+  - name: Meguri
+    url: https://zabuton-app.github.io/meguri/
+    repo: https://github.com/zabuton-app/meguri
+    category: Photos and media
+    tags: [llm-friendly-docs, funding-open]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/zabuton-app/meguri/blob/main/CLAUDE.md
+        note: "Ships CLAUDE.md for AI agents"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/zabuton-app/meguri#readme
+        note: "README links donations via Buy Me a Coffee"
+        checked: 2026-12-26
+  - name: Odyssey
+    url: https://odyssey-nine-olive.vercel.app
+    repo: https://github.com/aaliya1719/Odyssey
+    category: Productivity and file sync
+    tags: [ai-features, ai-policy-permissive]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/aaliya1719/Odyssey
+        note: "README: AI-assisted productivity and execution application"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/aaliya1719/Odyssey/blob/main/CONTRIBUTING.md
+        note: "AI-assisted contributions are accepted; contributors review and understand the generated code"
+        checked: 2026-12-26
+  - name: ratecon-reader
+    url: https://aamirtechs.github.io/ratecon-reader/
+    repo: https://github.com/aamirtechs/ratecon-reader
+    category: Business
+    tags: []
+    evidence: []
+  - name: Cutline
+    url: https://github.com/Aepzie/cutline
+    repo: https://github.com/Aepzie/cutline
+    category: Photos and media
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/Aepzie/cutline
+        note: "README: browser video editor with an MCP server for AI agents"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/Aepzie/cutline/commit/23d5b5c97e7cc08325062f6270f113e0310b576f
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 44 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/Aepzie/cutline/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: vagejs
+    url: https://vagejs.com
+    repo: https://github.com/agevenkat/vagejs
+    category: Web frameworks and runtimes
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/agevenkat/vagejs
+        note: "README: static site generator built for AI coding assistants"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/agevenkat/vagejs/commit/e3d2863a917dc021492f77015a6eab19557b2c1f
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 100 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/agevenkat/vagejs/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: MeetScribe
+    url: https://github.com/AmineChr54/MeetScribe
+    repo: https://github.com/AmineChr54/MeetScribe
+    category: Productivity and file sync
+    tags: [ai-features, ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/AmineChr54/MeetScribe
+        note: "Repo: local live meeting transcription with speaker labels"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/AmineChr54/MeetScribe/blob/main/CONTRIBUTING.md
+        note: "AI tools are fine; contributors understand and test what they submit"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/AmineChr54/MeetScribe/commit/87e32db11be035d49874ee5fc3c0934cef73ceae
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 57 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/AmineChr54/MeetScribe/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: geo-core
+    url: https://www.npmjs.com/package/@arijitgupta/geo-core
+    repo: https://github.com/ArijitGupta-in/geo-core
+    category: Libraries
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/ArijitGupta-in/geo-core/commit/1346c3bc778068779f22fbe81d0842edbe287cfe
+        note: "Commit by a core contributor with an AI trailer (Copilot); 7 of the last 32 carry one"
+        checked: 2026-12-26
+  - name: Ferrix
+    url: https://arthurlunkes.github.io/ferrix/
+    repo: https://github.com/arthurlunkes/ferrix
+    category: Web servers
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/arthurlunkes/ferrix/commit/97982d9bd61578da39de51a55583f8b0ed4bcce5
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 14 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: THD Room Finder
+    url: https://arudaev.github.io/THD-Room-Finder/
+    repo: https://github.com/arudaev/THD-Room-Finder
+    category: Education
+    tags: [llm-friendly-docs, funding-open]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/arudaev/THD-Room-Finder/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/arudaev/THD-Room-Finder/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Buy Me a Coffee"
+        checked: 2026-12-26
+  - name: unripe
+    url: https://github.com/ashfall-sh/unripe
+    repo: https://github.com/ashfall-sh/unripe
+    category: Security
+    tags: [ai-features, ai-policy-permissive]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/ashfall-sh/unripe
+        note: "README: MCP server so AI coding agents can check a version's age"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/ashfall-sh/unripe/blob/main/CONTRIBUTING.md
+        note: "AI tools are fine if the PR description says so"
+        checked: 2026-12-26
+  - name: Ito
+    url: https://atiinlabs.github.io/Ito/
+    repo: https://github.com/AtiinLabs/Ito
+    category: Photos and media
+    tags: []
+    evidence: []
+  - name: Atomity CMS
+    url: https://github.com/atomityhq/atomity-cms
+    repo: https://github.com/atomityhq/atomity-cms
+    category: Web frameworks and runtimes
+    tags: []
+    evidence: []
+  - name: Vouch
+    url: https://github.com/BaryoDev/Vouch
+    repo: https://github.com/BaryoDev/Vouch
+    category: Libraries
+    tags: []
+    evidence: []
+  - name: AI Broadcaster
+    url: https://github.com/blixvip/ai-broadcaster
+    repo: https://github.com/blixvip/ai-broadcaster
+    category: Productivity and file sync
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/blixvip/ai-broadcaster
+        note: "README: sends one message to 17 AI chats"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/blixvip/ai-broadcaster/commit/e309996c40c9fac5a1868badb79835bb367c4c47
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5); 5 of the last 20 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/blixvip/ai-broadcaster/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: GenMotion
+    url: https://github.com/blixvip/GenMotion
+    repo: https://github.com/blixvip/GenMotion
+    category: Photos and media
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/blixvip/GenMotion
+        note: "README: type an idea, get a motion-graphics video"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/blixvip/GenMotion/commit/0c6c1e035987f176987c91b1084fbb5849c5f681
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 12 of the last 35 carry one"
+        checked: 2026-12-26
+  - name: html-anime
+    url: https://blixvip.github.io/html-anime/
+    repo: https://github.com/blixvip/html-anime
+    category: Photos and media
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/blixvip/html-anime
+        note: "README: prompt an anime and your coding agent draws it in code"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/blixvip/html-anime/commit/4926b96fa416f9fe7d0763d2d4666c0cdac1887f
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 16 of the last 92 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/blixvip/html-anime/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md for AI agents"
+        checked: 2026-12-26
+  - name: MotionClone
+    url: https://motionclone.lol
+    repo: https://github.com/blixvip/MotionClone
+    category: Photos and media
+    tags: [ai-features, ai-tooling, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/blixvip/MotionClone
+        note: "README: rebuild text, shapes and animation with Codex and ChatGPT"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/blixvip/MotionClone/commit/d2692d0be6cc679db3308ccd5cfbbd5f64829bcb
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 15 of the last 82 carry one"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/blixvip/MotionClone/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Buy Me a Coffee"
+        checked: 2026-12-26
+  - name: Stick
+    url: https://blixvip.github.io/stick/
+    repo: https://github.com/blixvip/stick
+    category: Graphics and design
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/blixvip/stick/blob/main/CONTRIBUTING.md
+        note: "Coding assistants may be used; contributors review and test code an assistant wrote"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/blixvip/stick/commit/08e93c8045add86fd7055cedfa8e6e72fe231a7e
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 10 of the last 25 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/blixvip/stick/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Thumbnail Studio
+    url: https://github.com/blixvip/thumbnail-studio
+    repo: https://github.com/blixvip/thumbnail-studio
+    category: Graphics and design
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/blixvip/thumbnail-studio
+        note: "README: a thumbnail workspace with ChatGPT beside your references"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/blixvip/thumbnail-studio/commit/b29dacb9fe88f29fd2f2ee3c64367b0904a4c377
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5); 10 of the last 19 carry one"
+        checked: 2026-12-26
+  - name: Blorple
+    url: https://www.blorple.app
+    repo: https://github.com/blorpleapp/blorple
+    category: Local AI
+    tags: [ai-features, ai-tooling, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/blorpleapp/blorple
+        note: "README: offline AI chat app for Android that runs models on your phone"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/blorpleapp/blorple/commit/84a32e5448772a1ac9622d7f6179260d27e5a396
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 67 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/blorpleapp/blorple/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Buy Me a Coffee"
+        checked: 2026-12-26
+  - name: polanon
+    url: https://boromat.pl/polanon/
+    repo: https://github.com/boromat/polanon
+    category: Privacy
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/boromat/polanon
+        note: "README: reversible PII masking for LLM calls"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/boromat/polanon/blob/main/llms.txt
+        note: "Ships llms.txt for AI agents"
+        checked: 2026-12-26
+  - name: Brok
+    url: https://brokspace.org
+    repo: https://github.com/brokspace/brok
+    category: Developer tools
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/brokspace/brok
+        note: "README: local-first search, agents and skills for developers"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/brokspace/brok/commit/6b4b3ab69145a7666e02a7c27b0e7770f2b0fe0a
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 68 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/brokspace/brok/blob/staging/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: btclib-wallet
+    url: https://btclib.org/btclib-wallet/
+    repo: https://github.com/btclib-org/btclib-wallet
+    category: Cryptocurrency
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/btclib-org/btclib-wallet/commit/ca35b2a1c4744f1ff20a508b4689ca4fafb89f6f
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 91 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/btclib-org/btclib-wallet/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: projectops
+    url: https://cassiiopeia.github.io/projectops/
+    repo: https://github.com/Cassiiopeia/projectops
+    category: DevOps
+    tags: [ai-features, ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/Cassiiopeia/projectops
+        note: "README: agent skills drive the issue-to-deploy workflow"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/Cassiiopeia/projectops/blob/main/CONTRIBUTING.md
+        note: "AI tools are welcome; contributors are responsible for what they submit"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/Cassiiopeia/projectops/commit/edd937aff1103530f660531759a389c50965164e
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 8 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/Cassiiopeia/projectops/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md, llms.txt for AI agents"
+        checked: 2026-12-26
+  - name: Context Attachment Manager
+    url: https://github.com/chipfighter/context-attachment-manager
+    repo: https://github.com/chipfighter/context-attachment-manager
+    category: Developer tools
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/chipfighter/context-attachment-manager
+        note: "Repo: multimodal context management for AI agent tasks"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/chipfighter/context-attachment-manager/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: CODERCOPS Discord Bot
+    url: https://github.com/codercops/discord-bot
+    repo: https://github.com/codercops/discord-bot
+    category: Collaboration
+    tags: [ai-policy-permissive, funding-open]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/codercops/discord-bot/blob/develop/CONTRIBUTING.md
+        note: "AI tools can be used, with disclosure in the PR"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/codercops/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link, PayPal"
+        checked: 2026-12-26
+  - name: toolbelt
+    url: https://tools.codercops.com
+    repo: https://github.com/codercops/toolbelt
+    category: Developer tools
+    tags: [ai-policy-permissive, funding-open]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/codercops/toolbelt/blob/develop/CONTRIBUTING.md
+        note: "AI tools can be used, with disclosure in the PR"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/codercops/.github/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, custom link, PayPal"
+        checked: 2026-12-26
+  - name: ferrule
+    url: https://github.com/DeandreT/ferrule
+    repo: https://github.com/DeandreT/ferrule
+    category: Developer tools
+    tags: []
+    evidence: []
+  - name: onsystem
+    url: https://onsystem.vercel.app
+    repo: https://github.com/dgesteves/onsystem
+    category: Developer tools
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/dgesteves/onsystem
+        note: "README: keeps coding agents on your design system"
+        checked: 2026-12-26
+  - name: signoff-ui
+    url: https://signoff-ui.vercel.app
+    repo: https://github.com/dgesteves/signoff-ui
+    category: Libraries
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/dgesteves/signoff-ui
+        note: "README: React components for reviewing and approving agent changes"
+        checked: 2026-12-26
+  - name: PDF XSS Checker
+    url: https://www.npmjs.com/package/pdf-xss-checker
+    repo: https://github.com/DhanushNehru/pdf-xss-checker
+    category: Security
+    tags: [ai-tooling, funding-open]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/DhanushNehru/pdf-xss-checker/commit/79b508355a5230f54d23f9a6a283d1713301778d
+        note: "Commit by a core contributor with an AI trailer (Copilot); 3 of the last 33 carry one"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/DhanushNehru/pdf-xss-checker/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors, Patreon, Ko-fi, Buy Me a Coffee, thanks.dev"
+        checked: 2026-12-26
+  - name: TypeBridge
+    url: https://github.com/DHEENA0007/typebridge
+    repo: https://github.com/DHEENA0007/typebridge
+    category: Developer tools
+    tags: []
+    evidence: []
+  - name: mcp-migrate
+    url: https://dheerajjha.github.io/mcp-migrate/
+    repo: https://github.com/dheerajjha/mcp-migrate
+    category: Developer tools
+    tags: [ai-features, ai-policy-permissive]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/dheerajjha/mcp-migrate
+        note: "README: finds and fixes what an MCP spec revision breaks in your server"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/dheerajjha/mcp-migrate/blob/main/CONTRIBUTING.md
+        note: "AI-assisted contributions are fine and need no disclosure; a human must understand the change"
+        checked: 2026-12-26
+  - name: poincare-memory
+    url: https://dhruvmojila.github.io/poincare-memory
+    repo: https://github.com/dhruvmojila/poincare-memory
+    category: Libraries
+    tags: [ai-features, ai-policy-permissive]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/dhruvmojila/poincare-memory
+        note: "README: memory for LLM agents and RAG"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/dhruvmojila/poincare-memory/blob/main/CONTRIBUTING.md
+        note: "Using an AI tool is fine; contributors must have run and understood the output"
+        checked: 2026-12-26
+  - name: K.E.R.N.
+    url: https://github.com/dominikgobel/kern
+    repo: https://github.com/dominikgobel/kern
+    category: Editors
+    tags: []
+    evidence: []
+  - name: Workload Map
+    url: https://github.com/dsx-ai-factory/workload-map
+    repo: https://github.com/dsx-ai-factory/workload-map
+    category: DevOps
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/dsx-ai-factory/workload-map/blob/main/CONTRIBUTING.md
+        note: "AI-assisted contributions are allowed; AI tools may not be listed as co-authors"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/dsx-ai-factory/workload-map/blob/main/.coderabbit.yaml
+        note: "AI review or agent automation configured (.coderabbit.yaml)"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/dsx-ai-factory/workload-map/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: MetCode
+    url: https://github.com/Edwin-metcalf/MetCode
+    repo: https://github.com/Edwin-metcalf/MetCode
+    category: Developer tools
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/Edwin-metcalf/MetCode
+        note: "README: coding agents for local models and modest hardware"
+        checked: 2026-12-26
+  - name: VoltAir
+    url: https://github.com/elimu-ai/VoltAir
+    repo: https://github.com/elimu-ai/VoltAir
+    category: Education
+    tags: [ai-tooling, funding-open]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/elimu-ai/VoltAir/commit/0be88fc81946624a0163161477d99e0fdaa7a887
+        note: "Merged commit with an AI trailer (Claude Sonnet 5.6); 13 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/elimu-ai/VoltAir/blob/master/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): custom link"
+        checked: 2026-12-26
+  - name: WorldForge
+    url: https://github.com/emorgan33/worldforge
+    repo: https://github.com/emorgan33/worldforge
+    category: Games
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/emorgan33/worldforge/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: BYDLO
+    url: https://github.com/endercodezz/BYDLO
+    repo: https://github.com/endercodezz/BYDLO
+    category: VPN
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/endercodezz/BYDLO/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: solidworks-GPT-plugin
+    url: https://erfouni.ir
+    repo: https://github.com/Erfouni/solidworks-GPT-plugin
+    category: Science and engineering
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/Erfouni/solidworks-GPT-plugin
+        note: "README: installable Codex plugin for SolidWorks"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/Erfouni/solidworks-GPT-plugin/commit/bdd7e35dc1ae7f256aca4e9e1442a958a6117df9
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 5 of the last 29 carry one"
+        checked: 2026-12-26
+  - name: noCap
+    url: https://fatihserhatturan.github.io/noCap/
+    repo: https://github.com/fatihserhatturan/noCap
+    category: Audio
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/fatihserhatturan/noCap
+        note: "README: transcription with Whisper"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/fatihserhatturan/noCap/commit/9841a138ed670ee38e85931990565bbf777e3c52
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 47 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: FeatherPanel Translations
+    url: https://get.featherpanel.com
+    repo: https://github.com/featherpanel-com/translations
+    category: Server management
+    tags: []
+    evidence: []
+  - name: Soroban Starter Kit
+    url: https://github.com/Fidelis900/soroban-starter-kit
+    repo: https://github.com/Fidelis900/soroban-starter-kit
+    category: Cryptocurrency
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Fidelis900/soroban-starter-kit/commit/d028d34f728bf59d41d39138b6810b6d2416f8cb
+        note: "Merged commit with an AI trailer (Claude Opus 5.5); 3 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: "Fork, Commit, Merge"
+    url: https://forkcommitmerge.dev
+    repo: https://github.com/fork-commit-merge/fork-commit-merge
+    category: Open source practice
+    tags: [funding-open]
+    evidence:
+      - tag: funding-open
+        url: https://github.com/fork-commit-merge/fork-commit-merge/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
+  - name: Fabricator
+    url: https://fornever.github.io/Fabricator/
+    repo: https://github.com/ForNeVeR/Fabricator
+    category: DevOps
+    tags: []
+    evidence: []
+  - name: Riftward
+    url: https://github.com/Foxworks-Studios/riftward
+    repo: https://github.com/Foxworks-Studios/riftward
+    category: Games
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Foxworks-Studios/riftward/commit/0ef7deb2d0259ef0e6688e7141aeca84a918928d
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 100 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/Foxworks-Studios/riftward/blob/master/CLAUDE.md
+        note: "Ships CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: kliz
+    url: https://github.com/freddychoudja/kliz-
+    repo: https://github.com/freddychoudja/kliz-
+    category: Developer tools
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/freddychoudja/kliz-/commit/26330a2618485dd69a41b1760dfcedde8f2aa5d0
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 22 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: PatchLight
+    url: https://g4sbo.com
+    repo: https://github.com/G4SBO/PatchLight
+    category: System tools
+    tags: []
+    evidence: []
+  - name: Finite Monkey
+    url: https://github.com/gabrielvieiraf/finitemonkey
+    repo: https://github.com/gabrielvieiraf/finitemonkey
+    category: Developer tools
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/gabrielvieiraf/finitemonkey
+        note: "Repo: Claude Code hooks for coding agents"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/gabrielvieiraf/finitemonkey/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, llms.txt for AI agents"
+        checked: 2026-12-26
+  - name: ResQNet
+    url: https://res-q-net-silk.vercel.app
+    repo: https://github.com/Gautam-aman/ResQNet
+    category: Messaging
+    tags: []
+    evidence: []
+  - name: DroidDeck
+    url: https://me.gf2.in/DroidDeck/
+    repo: https://github.com/ggfto/DroidDeck
+    category: Peripherals
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/ggfto/DroidDeck/commit/7dbdd1559305fff8dc9b3e0056b7c129af49550e
+        note: "Commit by a core contributor with an AI trailer (Claude Sonnet 5.5); 1 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/ggfto/DroidDeck/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: racesift
+    url: https://github.com/GillMacedo/racesift
+    repo: https://github.com/GillMacedo/racesift
+    category: Developer tools
+    tags: [ai-features, ai-policy-permissive, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/GillMacedo/racesift
+        note: "README: a Claude Code skill and Go CLI"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/GillMacedo/racesift/blob/main/CONTRIBUTING.md
+        note: "Agents are welcome; disclose the help and review the result"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/GillMacedo/racesift/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: Drops
+    url: https://github.com/GotinhaAzul/Drops
+    repo: https://github.com/GotinhaAzul/Drops
+    category: Desktop environments
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/GotinhaAzul/Drops
+        note: "README: chat with an OpenAI-compatible model from the desktop"
+        checked: 2026-12-26
+  - name: MForce Enhanced Framework
+    url: https://goturback-public.github.io/MForce-Enhanced-Framework/
+    repo: https://github.com/GotUrBack-Public/MForce-Enhanced-Framework
+    category: Security
+    tags: [ai-policy-permissive, ai-tooling]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/GotUrBack-Public/MForce-Enhanced-Framework/blob/main/CONTRIBUTING.md
+        note: "Material AI assistance is accepted with disclosure"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/GotUrBack-Public/MForce-Enhanced-Framework/commit/00d5af153bcfd13f1a6100cb79ab771eb9da9a7b
+        note: "Merged commit with an AI trailer (Claude Opus 4.8); 6 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: citerag
+    url: https://github.com/GuiDobelin/citerag
+    repo: https://github.com/GuiDobelin/citerag
+    category: Local AI
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/GuiDobelin/citerag
+        note: "Repo: self-hostable RAG API with verifiable citations"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/GuiDobelin/citerag/commit/07f1a1032e2cc45d4c85494b88945eda50186217
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 92 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: chatflow-agent
+    url: https://chatflowagent.org
+    repo: https://github.com/GustavoBaranda/chatflow-agent
+    category: Libraries
+    tags: [ai-features, llm-friendly-docs, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/GustavoBaranda/chatflow-agent
+        note: "Repo: async multi-agent framework"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/GustavoBaranda/chatflow-agent/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/GustavoBaranda/chatflow-agent/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
+  - name: Tibyan
+    url: https://altibyan.app
+    repo: https://github.com/helalrules7/tibyan
+    category: Education
+    tags: []
+    evidence: []
+  - name: "My First Pull Request (Hexlet)"
+    url: https://ru.hexlet.io/programs/git-basics-free
+    repo: https://github.com/hexlet-components/ru-my-first-pullrequest
+    category: Open source practice
+    tags: []
+    evidence: []
+  - name: Higher-Kinded-J
+    url: https://higher-kinded-j.github.io
+    repo: https://github.com/higher-kinded-j/higher-kinded-j
+    category: Libraries
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/higher-kinded-j/higher-kinded-j/commit/2d733c781ab0b27ef2a1d84e787bca445c705c14
+        note: "Merged commit with an AI trailer (Claude Opus 5.6); 5 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/higher-kinded-j/higher-kinded-j/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: chunkcite
+    url: https://github.com/hydope/chunkcite
+    repo: https://github.com/hydope/chunkcite
+    category: Libraries
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/hydope/chunkcite
+        note: "README: chunking for RAG with verifiable citations"
+        checked: 2026-12-26
+  - name: SDLC Foundry
+    url: https://ika100.github.io/sdlc-foundry/
+    repo: https://github.com/ika100/sdlc-foundry
+    category: DevOps
+    tags: [ai-features, ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/ika100/sdlc-foundry
+        note: "README: Claude Code agents and slash commands from idea to Kubernetes"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/ika100/sdlc-foundry/blob/main/CONTRIBUTING.md
+        note: "AI-assisted contributions are welcome; contributors are responsible for what they submit"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/ika100/sdlc-foundry/commit/57adc5644e39e2914600368fdbad3facd4ca3235
+        note: "Commit by a core contributor with an AI trailer (Claude Code); 61 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/ika100/sdlc-foundry/blob/main/CLAUDE.md
+        note: "Ships CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: Taskboard
+    url: https://github.com/isaaclins/taskboard
+    repo: https://github.com/isaaclins/taskboard
+    category: Collaboration
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/isaaclins/taskboard
+        note: "README: Kanban board where every card can get its own AI browser agent"
+        checked: 2026-12-26
+  - name: JEHibernate
+    url: https://jexcellence.de
+    repo: https://github.com/JExcellence/JEHibernate
+    category: Libraries
+    tags: []
+    evidence: []
+  - name: "reader (jzheaux)"
+    url: https://github.com/jzheaux/reader
+    repo: https://github.com/jzheaux/reader
+    category: Document management
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/jzheaux/reader/commit/893b43c131e006aa053644ac3c9eeae5652e1c80
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 88 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: Spring Transactional Outbox with Kafka
+    url: https://github.com/KHolodilin/spring-transactional-outbox-kafka
+    repo: https://github.com/KHolodilin/spring-transactional-outbox-kafka
+    category: Developer tools
+    tags: []
+    evidence: []
+  - name: create-bullmq-app
+    url: https://github.com/Krrishkumar125/create-bullmq-app
+    repo: https://github.com/Krrishkumar125/create-bullmq-app
+    category: Developer tools
+    tags: []
+    evidence: []
+  - name: Agent Sandbox
+    url: https://agent-sandbox.sigs.k8s.io
+    repo: https://github.com/kubernetes-sigs/agent-sandbox
+    category: DevOps
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/kubernetes-sigs/agent-sandbox/blob/main/CONTRIBUTING.md
+        note: "Contributors using AI tools are encouraged to use the project's agent skills"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/kubernetes-sigs/agent-sandbox/blob/main/.coderabbit.yaml
+        note: "AI review or agent automation configured (.coderabbit.yaml)"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/kubernetes-sigs/agent-sandbox/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, Copilot instructions for AI agents"
+        checked: 2026-12-26
+  - name: SysKnife
+    url: https://lacs-project.github.io/sysknife/
+    repo: https://github.com/lacs-project/sysknife
+    category: Server management
+    tags: [ai-features, ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/lacs-project/sysknife
+        note: "README: Linux sysadmin MCP server"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/lacs-project/sysknife/blob/main/CONTRIBUTING.md
+        note: "AI assistants may be used; contributors read the whole diff and check its claims"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/lacs-project/sysknife/commit/f7b804385a361a15b3ea9edad49798b268914548
+        note: "Merged commit with an AI trailer (Claude Opus 5.6); 5 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/lacs-project/sysknife/blob/main/CLAUDE.md
+        note: "Ships CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: Medal Sync
+    url: https://larson-logan.github.io/medal-sync/
+    repo: https://github.com/Larson-Logan/medal-sync
+    category: Backup and storage
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Larson-Logan/medal-sync/commit/6d02427a6eb6da3467cd2fd11311d67220169872
+        note: "Commit by a core contributor with an AI trailer (Claude); 66 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: PetitePass
+    url: https://github.com/leo-aa88/PetitePass
+    repo: https://github.com/leo-aa88/PetitePass
+    category: Passwords
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/leo-aa88/PetitePass/commit/80b1b3e1f8ce8db0a211e2b2de01e83d297ac807
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 20 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/leo-aa88/PetitePass/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: KanaDojo
+    url: https://kanadojo.com
+    repo: https://github.com/lingdojo/kana-dojo
+    category: Education
+    tags: [llm-friendly-docs, funding-open]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/lingdojo/kana-dojo/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md for AI agents"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/lingdojo/kana-dojo/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Patreon, Ko-fi"
+        checked: 2026-12-26
+  - name: "Homer (Livesport)"
+    url: https://livesport.github.io/homer/
+    repo: https://github.com/livesport/homer
+    category: Developer tools
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/livesport/homer
+        note: "Repo: runs and watches Claude Code, Codex and LangGraph agents"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/livesport/homer/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: Claude HUD
+    url: https://louayzouaoui1.github.io/claude-hud/
+    repo: https://github.com/Louayzouaoui1/claude-hud
+    category: Developer tools
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/Louayzouaoui1/claude-hud
+        note: "README: heads-up display for Claude Code sessions"
+        checked: 2026-12-26
+  - name: "Create: Mob Grinding"
+    url: https://github.com/Manny-Minecraft/CreateMobGrinding
+    repo: https://github.com/Manny-Minecraft/CreateMobGrinding
+    category: Games
+    tags: [funding-open]
+    evidence:
+      - tag: funding-open
+        url: https://github.com/Manny-Minecraft/CreateMobGrinding/blob/mc1.21.1/dev/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Ko-fi"
+        checked: 2026-12-26
+  - name: Arca
+    url: https://github.com/marcovisona/arca
+    repo: https://github.com/marcovisona/arca
+    category: File management
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/marcovisona/arca/commit/9813c4610fed2325258548d62db4abb4675a3eb6
+        note: "Commit by a core contributor with an AI trailer (Claude Sonnet 5.5); 14 of the last 23 carry one"
+        checked: 2026-12-26
+  - name: MeshLive
+    url: https://github.com/MeshLive/meshlive-android
+    repo: https://github.com/MeshLive/meshlive-android
+    category: Communication
+    tags: [ai-policy-permissive, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/MeshLive/meshlive-android/blob/main/CONTRIBUTING.md
+        note: "AI-assisted contributions are welcome; substantial use is disclosed"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/MeshLive/meshlive-android/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Gearbox
+    url: https://github.com/midtownrobotics/Gearbox
+    repo: https://github.com/midtownrobotics/Gearbox
+    category: Collaboration
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/midtownrobotics/Gearbox/blob/staging/README.md
+        note: "AI-assisted PRs are welcome if the contributor has checked they work"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/midtownrobotics/Gearbox/commit/71052038ed3a5caf3696d4f26cbae771e2d59728
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 72 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/midtownrobotics/Gearbox/blob/staging/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: Moonfold
+    url: https://github.com/Mr-Dark-debug/Moonfold
+    repo: https://github.com/Mr-Dark-debug/Moonfold
+    category: Developer tools
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/Mr-Dark-debug/Moonfold
+        note: "Repo: multi-model AI coding workspace"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/Mr-Dark-debug/Moonfold/commit/7f79cfe004f76452977d33993fd8614b1ba9ab55
+        note: "Merged commit with an AI trailer (Claude Opus 5.5); 79 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/Mr-Dark-debug/Moonfold/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: zanadir
+    url: https://mustachecase.github.io
+    repo: https://github.com/MustacheCase/zanadir
+    category: Security
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/MustacheCase/zanadir/commit/daa8e4212fc46390ba5e9409e1ea79aca8c8bfb3
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 62 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/MustacheCase/zanadir/blob/main/llms.txt
+        note: "Ships llms.txt for AI agents"
+        checked: 2026-12-26
+  - name: Octoweb
+    url: https://octoweb.xyz
+    repo: https://github.com/Muvon/octoweb
+    category: Browsers
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/Muvon/octoweb
+        note: "README: AI assistant sidebar and MCP server"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/Muvon/octoweb/blob/master/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: godevtool
+    url: https://pkg.go.dev/github.com/nahaktarun/godevtool
+    repo: https://github.com/nahaktarun/godevtool
+    category: Developer tools
+    tags: []
+    evidence: []
+  - name: Nauro
+    url: https://nauro.ai/decision-system
+    repo: https://github.com/Nauro-AI/nauro
+    category: Developer tools
+    tags: [ai-features, ai-policy-permissive, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/Nauro-AI/nauro
+        note: "Repo: decision system for software built with AI"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/Nauro-AI/nauro/blob/main/CONTRIBUTING.md
+        note: "AI-assisted contributions are welcome; contributors are responsible for every line"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/Nauro-AI/nauro/blob/main/CLAUDE.md
+        note: "Ships CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: is-kit
+    url: https://is-kit.dev
+    repo: https://github.com/necoz-oss/is-kit
+    category: Libraries
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/necoz-oss/is-kit/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Netweir
+    url: https://netweir.com
+    repo: https://github.com/netweir/netweir
+    category: Libraries
+    tags: [ai-features, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/netweir/netweir
+        note: "README: MCP server for AI agents (`netweir mcp`)"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/netweir/netweir/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
+  - name: ngpdf
+    url: https://ngpdf.dev
+    repo: https://github.com/ngpdf/ngpdf
+    category: Libraries
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/ngpdf/ngpdf/blob/main/.coderabbit.yaml
+        note: "AI review or agent automation configured (.coderabbit.yaml)"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/ngpdf/ngpdf/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: kenya-regions
+    url: https://nicanor-korir.github.io/kenya-regions/
+    repo: https://github.com/nicanor-korir/kenya-regions
+    category: Libraries
+    tags: []
+    evidence: []
+  - name: NimbleBrain
+    url: https://nimblebrain.ai
+    repo: https://github.com/NimbleBrainInc/nimblebrain
+    category: Automation
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/NimbleBrainInc/nimblebrain
+        note: "README: runtime for agents and MCP apps on your own infrastructure"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/NimbleBrainInc/nimblebrain/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: nekodroid
+    url: https://docs.nekodroid.tech
+    repo: https://github.com/nishal21/NekoDroid
+    category: Virtualization
+    tags: []
+    evidence: []
+  - name: GSlider Blocks
+    url: https://wordpress.org/plugins/gslider-blocks/
+    repo: https://github.com/noruzzamans/gslider-blocks
+    category: Libraries
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/noruzzamans/gslider-blocks/blob/main/CONTRIBUTING.md
+        note: "AI-assisted contributions are welcome; contributors own and test all submitted code"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/noruzzamans/gslider-blocks/blob/main/.coderabbit.yaml
+        note: "AI review or agent automation configured (.coderabbit.yaml)"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/noruzzamans/gslider-blocks/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Claude Code notify
+    url: https://nrzz.github.io/claude-code-toolkit/
+    repo: https://github.com/nrzz/claude-code-notify
+    category: Developer tools
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/nrzz/claude-code-notify
+        note: "README: notifications for Claude Code sessions"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/nrzz/claude-code-notify/commit/d42a27d2526e2064bf3eb51769768398a5feb56b
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 13 of the last 17 carry one"
+        checked: 2026-12-26
+  - name: Claude Code cost guard
+    url: https://nrzz.github.io/claude-code-toolkit/
+    repo: https://github.com/nrzz/claude-cost-guard
+    category: Developer tools
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/nrzz/claude-cost-guard
+        note: "README: token budgets for Claude Code"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/nrzz/claude-cost-guard/commit/61102a436f37642d35bfabc1e3c78b420a54c12c
+        note: "Commit by a core contributor with an AI trailer (Claude Sonnet 5.6); 25 of the last 35 carry one"
+        checked: 2026-12-26
+  - name: tcpcat
+    url: https://tcpcat.io
+    repo: https://github.com/NycolazSec/tcpcat
+    category: Security
+    tags: [ai-features, ai-tooling, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/NycolazSec/tcpcat
+        note: "Repo: offline AI explains each open port"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/NycolazSec/tcpcat/commit/f570a5ce98966bf47745f31371bb3da121328837
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 29 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/NycolazSec/tcpcat/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): Buy Me a Coffee"
+        checked: 2026-12-26
+  - name: shamy-arabic-nlp
+    url: https://omarelshamy25x.github.io/shamy-arabic-nlp/
+    repo: https://github.com/omarelshamy25x/shamy-arabic-nlp
+    category: Libraries
+    tags: []
+    evidence: []
+  - name: Glassbeetle
+    url: https://github.com/Open-Glassbeetle/glassbeetle
+    repo: https://github.com/Open-Glassbeetle/glassbeetle
+    category: Local AI
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/Open-Glassbeetle/glassbeetle
+        note: "Repo: local-first AI agent platform"
+        checked: 2026-12-26
+  - name: OpenTelemetry Kotlin
+    url: https://opentelemetry.io
+    repo: https://github.com/open-telemetry/opentelemetry-kotlin
+    category: Monitoring
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/open-telemetry/opentelemetry-kotlin/blob/main/CONTRIBUTING.md
+        note: "AI tools may be used; contributors are responsible for every line"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/open-telemetry/opentelemetry-kotlin/commit/c13da99f705e0b1662291b2bc4613b980ddcfc69
+        note: "Merged commit with an AI trailer (Codex); 16 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/open-telemetry/opentelemetry-kotlin/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, Copilot instructions for AI agents"
+        checked: 2026-12-26
+  - name: Openapi Contributors
+    url: https://console.openapi.com
+    repo: https://github.com/openapi/contributors
+    category: Open source practice
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/openapi/contributors/commit/08fc515d03adaeced9ae29d165d8b09a188cc4f1
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 3 of the last 30 carry one"
+        checked: 2026-12-26
+  - name: OpenSlop
+    url: https://openslop.ai
+    repo: https://github.com/openslop/openslop
+    category: Photos and media
+    tags: [ai-features, ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/openslop/openslop
+        note: "README: AI production studio"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/openslop/openslop/blob/master/AI_POLICY.md
+        note: "AI tools can be used freely; contributors are responsible for what they send"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/openslop/openslop/commit/7e46a3c4cf23f37a69cb5b38c88802ab587b4e43
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.6); 96 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/openslop/openslop/blob/master/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: ModelDiff
+    url: https://github.com/OpenWave-India/modeldiff
+    repo: https://github.com/OpenWave-India/modeldiff
+    category: Local AI
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/OpenWave-India/modeldiff
+        note: "README: regression testing for local AI models"
+        checked: 2026-12-26
+  - name: Runes2P
+    url: https://osrep.github.io/Runes2P.jl/
+    repo: https://github.com/osrep/Runes2P.jl
+    category: Science and engineering
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/osrep/Runes2P.jl/commit/438e928f3bc05da3c3d568f7dee78ea2064f6ae7
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 83 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: PerfectLab Studio
+    url: https://registry.comfy.org/publishers/perfectmodelslab/nodes/comfyui-perfectlab
+    repo: https://github.com/perfectmodelslab/ComfyUI-PerfectLab
+    category: Local AI
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/perfectmodelslab/ComfyUI-PerfectLab
+        note: "README: builds AI photoshoots inside one ComfyUI node"
+        checked: 2026-12-26
+  - name: deeplocal-chat-adapter
+    url: https://github.com/petertzy/deeplocal-chat-adapter
+    repo: https://github.com/petertzy/deeplocal-chat-adapter
+    category: Local AI
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/petertzy/deeplocal-chat-adapter
+        note: "Repo: VS Code chat with local OpenAI-compatible models"
+        checked: 2026-12-26
+  - name: Markdown Reader
+    url: https://petertzy.github.io/markdown-reader/
+    repo: https://github.com/petertzy/markdown-reader
+    category: Editors
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/petertzy/markdown-reader
+        note: "README: AI-assisted writing tools"
+        checked: 2026-12-26
+  - name: PINNeAPPle
+    url: https://pinneapple-labs.github.io/PINNeAPPle/
+    repo: https://github.com/PINNeAPPle-Labs/PINNeAPPle
+    category: Science and engineering
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/PINNeAPPle-Labs/PINNeAPPle
+        note: "README: physics-informed AI toolkit"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/PINNeAPPle-Labs/PINNeAPPle/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, GEMINI.md for AI agents"
+        checked: 2026-12-26
+  - name: Pug
+    url: https://pug.sh
+    repo: https://github.com/pug-sh/pug
+    category: Monitoring
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/pug-sh/pug
+        note: "Repo: includes an MCP server"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/pug-sh/pug/blob/main/.coderabbit.yaml
+        note: "AI review or agent automation configured (.coderabbit.yaml)"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/pug-sh/pug/blob/main/CLAUDE.md
+        note: "Ships CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: PDF Handler
+    url: https://github.com/rafaelsilvabr/pdfHandler
+    repo: https://github.com/rafaelsilvabr/pdfHandler
+    category: Document management
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/rafaelsilvabr/pdfHandler/commit/5c0ef4eeba6cc029c75d734a86c54c92c0c1d2bf
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5); 7 of the last 19 carry one"
+        checked: 2026-12-26
+  - name: OpenVision
+    url: https://github.com/rayl15/OpenVision
+    repo: https://github.com/rayl15/OpenVision
+    category: Local AI
+    tags: [ai-features, ai-tooling, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/rayl15/OpenVision
+        note: "README: connects Meta Ray-Ban glasses to AI assistants, cloud or on-device"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/rayl15/OpenVision/commit/e6bed12ad6f305c364ced30038c4c5b909533278
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 87 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/rayl15/OpenVision/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
+  - name: "Open-source-practice (recodehive)"
+    url: https://github.com/recodehive/Opensource-practice
+    repo: https://github.com/recodehive/Opensource-practice
+    category: Open source practice
+    tags: []
+    evidence: []
+  - name: pdf-view.nvim
+    url: https://github.com/rohit746/pdf-view.nvim
+    repo: https://github.com/rohit746/pdf-view.nvim
+    category: Editors
+    tags: []
+    evidence: []
+  - name: claude-locator
+    url: https://scs0209.github.io/claude-locator/
+    repo: https://github.com/scs0209/claude-locator
+    category: Developer tools
+    tags: [ai-features, ai-tooling]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/scs0209/claude-locator
+        note: "README: click an element to open its source in a coding agent"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/scs0209/claude-locator/commit/637e1e0d9f4a4f543adf26b7af83f50e0e7bf7e1
+        note: "Commit by a core contributor with an AI trailer (Claude Opus 5.5); 23 of the last 26 carry one"
+        checked: 2026-12-26
+  - name: let it loop
+    url: https://sdageltc.github.io/letitloop/
+    repo: https://github.com/sdageltc/letitloop
+    category: Developer tools
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/sdageltc/letitloop/commit/232e77efbc5e854ded025186ff4c85ebdf008641
+        note: "Commit by a core contributor with an AI trailer (google-labs-jules[bot]); 1 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/sdageltc/letitloop/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: Semlith
+    url: https://semlith.com
+    repo: https://github.com/semlith/semlith
+    category: Search
+    tags: [ai-features, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/semlith/semlith
+        note: "README: local search over code and documents for AI agents"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/semlith/semlith/blob/develop/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: ERML
+    url: http://erml.sidlakhani.in
+    repo: https://github.com/sid-lakhani/erml
+    category: Libraries
+    tags: [ai-features]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/sid-lakhani/erml
+        note: "Repo: Python SDK for facial emotion recognition"
+        checked: 2026-12-26
+  - name: EclecticElectronics.com
+    url: https://www.eclecticelectronics.com
+    repo: https://github.com/stlynnxx/EclecticElectronics
+    category: Business
+    tags: [funding-open]
+    evidence:
+      - tag: funding-open
+        url: https://github.com/stlynnxx/EclecticElectronics#readme
+        note: "README links donations via Ko-fi"
+        checked: 2026-12-26
+  - name: TalebElm
+    url: https://github.com/Tawjjeh/TalebElm
+    repo: https://github.com/Tawjjeh/TalebElm
+    category: Education
+    tags: [ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/Tawjjeh/TalebElm/commit/497498d24c8e70020be8504da75dbe33d90095e6
+        note: "Merged commit with an AI trailer (Claude Opus 5.5); 7 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/Tawjjeh/TalebElm/blob/main/AGENTS.md
+        note: "Ships AGENTS.md for AI agents"
+        checked: 2026-12-26
+  - name: Terraplane
+    url: https://terraplane.io
+    repo: https://github.com/terraplane-org/terraplane
+    category: DevOps
+    tags: []
+    evidence: []
+  - name: authwarden
+    url: https://timihack.github.io/authwarden/
+    repo: https://github.com/timihack/authwarden
+    category: Identity and auth
+    tags: []
+    evidence: []
+  - name: Eonmark
+    url: https://github.com/tonianev/eonmark
+    repo: https://github.com/tonianev/eonmark
+    category: Games
+    tags: [ai-policy-permissive, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-policy-permissive
+        url: https://github.com/tonianev/eonmark/blob/main/AI_CONTRIBUTIONS.md
+        note: "AI-assisted pull requests are welcome when disclosed, reviewed and tested"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/tonianev/eonmark/commit/dd43a36ef4e897401a918d165c946bc4b97c0679
+        note: "Commit by a core contributor with an AI trailer (Claude); 6 of the last 24 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/tonianev/eonmark/blob/main/CLAUDE.md
+        note: "Ships CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: osprey
+    url: https://github.com/TSKVenkat/osprey
+    repo: https://github.com/TSKVenkat/osprey
+    category: Photos and media
+    tags: [llm-friendly-docs]
+    evidence:
+      - tag: llm-friendly-docs
+        url: https://github.com/TSKVenkat/osprey/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+  - name: TUFF
+    url: https://tuff-app.github.io
+    repo: https://github.com/tuff-app/TUFF
+    category: Local AI
+    tags: [ai-features, ai-policy-permissive, llm-friendly-docs, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/tuff-app/TUFF
+        note: "README: local AI app for the Mac"
+        checked: 2026-12-26
+      - tag: ai-policy-permissive
+        url: https://github.com/tuff-app/.github/blob/main/CONTRIBUTING.md
+        note: "Coding with AI is fine; contributors read all of the code and write comments themselves"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/tuff-app/TUFF/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/tuff-app/.github/blob/main/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
+  - name: Uttrflow
+    url: https://uttrflow.com
+    repo: https://github.com/uttrflow/uttrflow-swift
+    category: Productivity and file sync
+    tags: [ai-features, ai-tooling, llm-friendly-docs]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/uttrflow/uttrflow-swift
+        note: "README: dictation and AI suggestions in one macOS app"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/uttrflow/uttrflow-swift/blob/main/.coderabbit.yaml
+        note: "AI review or agent automation configured (.coderabbit.yaml)"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/uttrflow/uttrflow-swift/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md, Copilot instructions for AI agents"
+        checked: 2026-12-26
+  - name: Platform Helper
+    url: https://github.com/Valks-Terraria-Mods/PlatformHelper
+    repo: https://github.com/Valks-Terraria-Mods/PlatformHelper
+    category: Games
+    tags: []
+    evidence: []
+  - name: ClawMetry
+    url: https://clawmetry.com
+    repo: https://github.com/vivekchand/clawmetry
+    category: Monitoring
+    tags: [ai-features, ai-tooling, llm-friendly-docs, funding-open]
+    evidence:
+      - tag: ai-features
+        url: https://github.com/vivekchand/clawmetry
+        note: "Repo: observability for AI agents"
+        checked: 2026-12-26
+      - tag: ai-tooling
+        url: https://github.com/vivekchand/clawmetry/commit/e47f3a1f93e0ac4cddd4c231e294f98e3b9c9274
+        note: "Commit by a core contributor with an AI trailer (Claude Sonnet 5.5); 53 of the last 100 carry one"
+        checked: 2026-12-26
+      - tag: llm-friendly-docs
+        url: https://github.com/vivekchand/clawmetry/blob/main/AGENTS.md
+        note: "Ships AGENTS.md, CLAUDE.md for AI agents"
+        checked: 2026-12-26
+      - tag: funding-open
+        url: https://github.com/vivekchand/clawmetry/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
+  - name: Edit My PDF
+    url: https://editmypdf.dev
+    repo: https://github.com/vr-patel/editmypdf
+    category: Document management
+    tags: [ai-tooling]
+    evidence:
+      - tag: ai-tooling
+        url: https://github.com/vr-patel/editmypdf/commit/ecac66b396130b8c2d6d943b601bd7d5e6638772
+        note: "Commit by a core contributor with an AI trailer (Claude Fable 5.1); 53 of the last 100 carry one"
+        checked: 2026-12-26
+  - name: WeighIn
+    url: https://github.com/WeighInNG/WeighIn
+    repo: https://github.com/WeighInNG/WeighIn
+    category: Cryptocurrency
+    tags: []
+    evidence: []
+  - name: Your First Open Source Project
+    url: https://yfosp.netlify.app
+    repo: https://github.com/yfosp/start-here
+    category: Open source practice
+    tags: [funding-open]
+    evidence:
+      - tag: funding-open
+        url: https://github.com/yfosp/start-here/blob/main/.github/FUNDING.yml
+        note: "FUNDING.yml (the repo's Sponsor button): GitHub Sponsors"
+        checked: 2026-12-26
